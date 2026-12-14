@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -26,6 +26,9 @@ jobs:
           ref: main
       - name: Validate collector
         run: python3 -m py_compile nc_collect.py nc_import.py nc_tuning.py
+      # Guide JSON and class mappings are validated by the collector import.
+      - name: Validate guide mapping
+        run: python3 -c 'from nc_tuning import GUIDE; assert len(GUIDE["classes"]) == 9 and len(GUIDE["sources"]) == 5'
       - name: Collect public character snapshots
         run: python3 nc_collect.py
       - name: Save snapshots
