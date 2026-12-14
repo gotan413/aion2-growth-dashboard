@@ -5,6 +5,7 @@ import json, re, time, urllib.request, urllib.parse, urllib.error, sys, os
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from nc_import import normalize
+from nc_tuning import details as fetch_details, plan
 
 ROOT=Path(__file__).resolve().parent
 STATE=ROOT/"docs/state.json"
@@ -61,7 +62,7 @@ def collect():
     s=json.loads(STATE.read_text(encoding="utf-8"))
     if s.get("nc_paused"):print("NC access pause active; no requests");return
     hist=json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {"observations":{},"events":[]}
-    count=0; error=None
+    count=0; error=None; detail_count=0
     for name in NAMES:
         c=next(x for x in s["characters"] if x["name"]==name)
         try:
@@ -72,6 +73,20 @@ def collect():
             if n["name"]!=name or n["role"]!=c["role"]:raise ValueError("Character identity mismatch")
             n["source"]="NC 공식 홈페이지 원본 조회"
             old=c.get("nc_observation")
+            previous_detail=c.get("nc_detail")
+            full=os.environ.get("GITHUB_EVENT_NAME")!="schedule" or datetime.now(KST).hour==3
+            same_gear=old and old.get("gear")==n["gear"]
+            if full or n["power"]<500000 or not previous_detail or not same_gear:
+                detail=fetch_details(get,API,p,eq["equipment"]["equipmentList"],now)
+                detail_count+=1
+            else:
+                detail=previous_detail
+            if detail:
+                c["nc_detail"]=detail
+                n["missing"]=[x for x in n["missing"] if x!="개별 장비 조율·영각 실제 값"]
+                if any(g["sub_stats"] is None for g in detail["items"]):
+                    n["missing"].append("일부 장비 옵션 미제공")
+                n["item_details_observed_at"]=detail["observed_at"]
             c.setdefault("legacy_atool",{"power":c["power"],"updated_after":c["updated_after"],"details":c["details"]})
             c["nc_character_id"]=cid
             c["nc_observation"]=n
@@ -80,11 +95,17 @@ def collect():
             c["previous_power"]=old["power"] if old else None
             if old:
                 ch=changes(old,n)
+                if previous_detail and detail and detail["observed_at"]!=previous_detail["observed_at"]:
+                    a={g["slot"]:g for g in previous_detail["items"]};b={g["slot"]:g for g in detail["items"]}
+                    for k in sorted(a.keys()|b.keys()):
+                        for field in ("soul_bind_rate","sub_stats","magic_stones","god_stones"):
+                            v=(a.get(k) or {}).get(field);w=(b.get(k) or {}).get(field)
+                            if v!=w:ch.append({"kind":field,"target":str(k),"before":v,"after":w})
                 if ch or old["power"]!=n["power"]:
                     hist["events"].append({"name":name,"at":n["observed_at"],"before":old["power"],"after":n["power"],"delta":n["power"]-old["power"],"changes":ch,"status":"NC 관측 · 조율/최종 스탯 미확인, 개별 기여 학습 제외"})
             hist["observations"].setdefault(name,[]).append(n)
             c["power"]=n["power"];c["updated_after"]=n["observed_at"];c["last_attempt"]="NC 조회 확인"
-            c.setdefault("legacy_tasks",c.get("tasks",[]));c["tasks"]=tasks(c,n)
+            c.setdefault("legacy_tasks",c.get("tasks",[]));c["tasks"]=plan(n,detail)
             c["nc_tasks_current"]=True
             count+=1;print(name,n["power"],"OK",flush=True)
         except Exception as e:
@@ -92,8 +113,8 @@ def collect():
             c["last_attempt"]="NC 수집 중단: "+error
             s["nc_paused"]=True
             print("STOP",name,error,flush=True);break
-    s["nc_last_cycle"]=now();s["nc_count"]=count
-    s["message"]="NC 원본 조회 "+str(count)+"/7명"+(" · 중단: "+error if error else " · 기본 데이터 확인")
+    s["nc_last_cycle"]=now();s["nc_count"]=count;s["nc_detail_count"]=detail_count
+    s["message"]="NC 원본 조회 "+str(count)+"/7명"+(" · 중단: "+error if error else " · 장비 상세 "+str(detail_count)+"명 확인")
     s["paused"]=bool(error)
     s["next_run"]=None
     write(HISTORY,hist);write(STATE,s)
