@@ -24,6 +24,8 @@ jobs:
         with:
           path: docs
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Allow artifact metadata propagation
+        run: sleep 15
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
