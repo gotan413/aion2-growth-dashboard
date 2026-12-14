@@ -39,12 +39,23 @@ jobs:
           if [ -f nc_observations.json ]; then git add nc_observations.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Record NC character observations"
-            git push origin HEAD:main
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main || { git rebase --abort; exit 1; }
+              if git push origin HEAD:main; then break; fi
+              if [ "$attempt" = 3 ]; then exit 1; fi
+              sleep 5
+            done
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Allow artifact metadata propagation
+        run: sleep 15
       - name: Deploy NC data
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
