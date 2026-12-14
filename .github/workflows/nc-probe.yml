@@ -43,7 +43,7 @@ jobs:
           if not item: raise SystemExit('STOP: main hand not found')
           time.sleep(2)
           data=get('equipment/item',dict(common,**{k:item[k] for k in ('id','slotPos','enchantLevel','exceedLevel')}))
-          print('equipped item top-level fields:',sorted(data))
+          print('ITEM_SAMPLE_JSON',json.dumps({k:data.get(k) for k in ('name','soulBindRate','mainStats','subStats','subStatRandom','magicStoneStat','godStoneStat','subSkillCountMax')},ensure_ascii=False))
           for k,v in data.items():
               if isinstance(v,dict): print(k,'fields:',sorted(v))
           PY
