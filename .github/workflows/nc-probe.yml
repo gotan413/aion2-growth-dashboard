@@ -1,0 +1,49 @@
+name: NC API connectivity check
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nc-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Test public NC profile, equipment and one equipped item
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, urllib.error, time
+          base = 'https://aion2.plaync.com/api/character/'
+          common = dict(lang='ko', characterId='MZVZomoYnH1ds8JF2K_Pci13_-MAmuG69MDNYdwNKVQ=', serverId=1012)
+          def get(path, params):
+              url=base+path+'?'+urllib.parse.urlencode(params)
+              try:
+                  with urllib.request.urlopen(url,timeout=20) as r:
+                      print(path, 'HTTP', r.status)
+                      data=json.load(r)
+                      if not isinstance(data,dict): raise ValueError('Unexpected response structure')
+                      return data
+              except (urllib.error.HTTPError, urllib.error.URLError, ValueError, TimeoutError) as e:
+                  print(path, 'STOP:', str(e))
+                  raise SystemExit(1)
+          info=get('info',common)
+          p=info.get('profile') or {}
+          if p.get('characterName')!='쿠아시지' or not isinstance(p.get('combatPower'),int):
+              raise SystemExit('STOP: profile schema not verified')
+          print('profile verified; combatPower:',p['combatPower'])
+          time.sleep(2)
+          eq=get('equipment',common)
+          items=(eq.get('equipment') or {}).get('equipmentList') or []
+          if not items: raise SystemExit('STOP: equipment schema not verified')
+          print('equipment count:',len(items),'skills:',len((eq.get('skill') or {}).get('skillList') or []))
+          item=next((x for x in items if x.get('slotPos')==1),None)
+          if not item: raise SystemExit('STOP: main hand not found')
+          time.sleep(2)
+          data=get('equipment/item',dict(common,**{k:item[k] for k in ('id','slotPos','enchantLevel','exceedLevel')}))
+          print('equipped item top-level fields:',sorted(data))
+          for k,v in data.items():
+              if isinstance(v,dict): print(k,'fields:',sorted(v))
+          PY
