@@ -16,8 +16,9 @@ def details(get,api,p,rows,stamp):
         if x["slotPos"]>=41:continue
         d=get(api+"equipment/item",dict(p,**{k:x[k] for k in ("id","slotPos","enchantLevel","exceedLevel")}))
         if d.get("name")!=x["name"] or str(d.get("id"))!=str(x["id"]):raise ValueError("Equipped item identity mismatch: "+x["name"])
-        if "soulBindRate" not in d or "subStats" not in d:raise ValueError("Unknown item detail schema")
-        out.append({"slot":x["slotPos"],"slot_name":SLOTS.get(x["slotPos"],x["slotPosName"]),"name":x["name"],"level":x["enchantLevel"],"breakthrough":x["exceedLevel"],"grade":x["grade"],"soul_bind_rate":d["soulBindRate"],"sub_stats":compact(d["subStats"]),"main_stats":compact(d.get("mainStats")),"magic_stones":compact(d.get("magicStoneStat")),"god_stones":compact(d.get("godStoneStat"))})
+        if "mainStats" not in d and "subStats" not in d and "soulBindRate" not in d:raise ValueError("Unknown item detail schema: "+x["name"])
+        # Not all gear supports soul binding or tuning; missing is not zero.
+        out.append({"slot":x["slotPos"],"slot_name":SLOTS.get(x["slotPos"],x["slotPosName"]),"name":x["name"],"level":x["enchantLevel"],"breakthrough":x["exceedLevel"],"grade":x["grade"],"soul_bind_rate":d.get("soulBindRate"),"sub_stats":compact(d.get("subStats")),"main_stats":compact(d.get("mainStats")),"magic_stones":compact(d.get("magicStoneStat")),"god_stones":compact(d.get("godStoneStat"))})
     return {"observed_at":stamp(),"items":out,"expected":sum(x["slotPos"]<41 for x in rows),"source":"NC 장착 장비 상세 조회"}
 def plan(n,detail):
     if n["power"]>=500000:return [{"id":"maintain","title":"500K 주차 완료","desc":"추가 투자 없이 일일·주간 파밍 유지","priority":"완료","rank":999,"mode":"완료"}]
