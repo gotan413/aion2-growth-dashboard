@@ -60,7 +60,12 @@ def tasks(c,n):
     return t
 def collect():
     s=json.loads(STATE.read_text(encoding="utf-8"))
-    if s.get("nc_paused"):print("NC access pause active; no requests");return
+    if s.get("nc_paused"):
+        # Only resume the known parser defect, never an access denial or network error.
+        if s.get("message","").endswith("ValueError: Unknown item detail schema") and os.environ.get("GITHUB_EVENT_NAME")=="push":
+            s.pop("nc_paused",None)
+        else:
+            print("NC pause active; no requests");return
     hist=json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {"observations":{},"events":[]}
     count=0; error=None; detail_count=0
     for name in NAMES:
@@ -84,7 +89,7 @@ def collect():
             if detail:
                 c["nc_detail"]=detail
                 n["missing"]=[x for x in n["missing"] if x!="개별 장비 조율·영각 실제 값"]
-                if any(g["sub_stats"] is None for g in detail["items"]):
+                if any(g["sub_stats"] is None or g["soul_bind_rate"] is None for g in detail["items"]):
                     n["missing"].append("일부 장비 옵션 미제공")
                 n["item_details_observed_at"]=detail["observed_at"]
             c.setdefault("legacy_atool",{"power":c["power"],"updated_after":c["updated_after"],"details":c["details"]})
@@ -103,7 +108,7 @@ def collect():
                             if v!=w:ch.append({"kind":field,"target":str(k),"before":v,"after":w})
                 if ch or old["power"]!=n["power"]:
                     hist["events"].append({"name":name,"at":n["observed_at"],"before":old["power"],"after":n["power"],"delta":n["power"]-old["power"],"changes":ch,"status":"NC 관측 · 조율/최종 스탯 미확인, 개별 기여 학습 제외"})
-            hist["observations"].setdefault(name,[]).append(n)
+            hist["observations"].setdefault(name,[]).append({**n,"item_details":detail if detail and (not previous_detail or detail["observed_at"]!=previous_detail["observed_at"]) else None})
             c["power"]=n["power"];c["updated_after"]=n["observed_at"];c["last_attempt"]="NC 조회 확인"
             c.setdefault("legacy_tasks",c.get("tasks",[]));c["tasks"]=plan(n,detail)
             c["nc_tasks_current"]=True
