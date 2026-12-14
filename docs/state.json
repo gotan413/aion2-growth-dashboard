@@ -10969,7 +10969,7 @@
       },
       "updated_after": "2026-12-14 10:43:11",
       "previous_power": 861304,
-      "last_attempt": "NC 조회 확인",
+      "last_attempt": "NC 수집 중단: ValueError: Unknown item detail schema",
       "series": [
         {
           "at": "2026-12-11 21:14:39",
@@ -12493,12 +12493,14 @@
   "last_cycle": "2026-12-14T10:16:47",
   "running": false,
   "next_run": null,
-  "message": "NC 원본 조회 7/7명 · 기본 데이터 확인",
-  "paused": false,
+  "message": "NC 원본 조회 0/7명 · 중단: ValueError: Unknown item detail schema",
+  "paused": true,
   "last_attempt_at": "2026-12-14T10:16:49",
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-14 10:43:55",
-  "nc_count": 7
+  "nc_last_cycle": "2026-12-14 10:49:57",
+  "nc_count": 0,
+  "nc_paused": true,
+  "nc_detail_count": 0
 }
