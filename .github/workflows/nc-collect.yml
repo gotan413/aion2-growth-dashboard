@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -25,7 +25,7 @@ jobs:
         with:
           ref: main
       - name: Validate collector
-        run: python3 -m py_compile nc_collect.py nc_import.py
+        run: python3 -m py_compile nc_collect.py nc_import.py nc_tuning.py
       - name: Collect public character snapshots
         run: python3 nc_collect.py
       - name: Save snapshots
