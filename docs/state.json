@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-19 22:04:58",
+      "updated_after": "2026-12-19 22:53:28",
       "previous_power": 880956,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1715,7 +1715,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 22:04:58",
+        "observed_at": "2026-12-19 22:53:28",
         "name": "미아",
         "role": "호법성",
         "power": 880956,
@@ -2477,6 +2477,10 @@
         },
         {
           "at": "2026-12-19 22:04:58",
+          "power": 880956
+        },
+        {
+          "at": "2026-12-19 22:53:28",
           "power": 880956
         }
       ],
@@ -4830,7 +4834,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2026-12-19 22:05:07",
+      "updated_after": "2026-12-19 22:53:38",
       "previous_power": 440345,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -5836,7 +5840,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 22:05:07",
+        "observed_at": "2026-12-19 22:53:38",
         "name": "아이시스",
         "role": "검성",
         "power": 440345,
@@ -6141,7 +6145,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 22:05:57"
+        "item_details_observed_at": "2026-12-19 22:54:27"
       },
       "nc_series": [
         {
@@ -6571,6 +6575,10 @@
         {
           "at": "2026-12-19 22:05:07",
           "power": 440345
+        },
+        {
+          "at": "2026-12-19 22:53:38",
+          "power": 440345
         }
       ],
       "legacy_tasks": [
@@ -6658,7 +6666,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 22:05:57",
+        "observed_at": "2026-12-19 22:54:27",
         "items": [
           {
             "slot": 1,
@@ -8381,7 +8389,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-19 22:06:02",
+      "updated_after": "2026-12-19 22:54:32",
       "previous_power": 433996,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -9385,7 +9393,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 22:06:02",
+        "observed_at": "2026-12-19 22:54:32",
         "name": "고려은단",
         "role": "치유성",
         "power": 433996,
@@ -9676,7 +9684,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 22:06:51"
+        "item_details_observed_at": "2026-12-19 22:55:21"
       },
       "nc_series": [
         {
@@ -10106,6 +10114,10 @@
         {
           "at": "2026-12-19 22:06:02",
           "power": 433996
+        },
+        {
+          "at": "2026-12-19 22:54:32",
+          "power": 433996
         }
       ],
       "legacy_tasks": [
@@ -10224,7 +10236,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 22:06:51",
+        "observed_at": "2026-12-19 22:55:21",
         "items": [
           {
             "slot": 1,
@@ -11980,7 +11992,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-19 22:06:56",
+      "updated_after": "2026-12-19 22:55:25",
       "previous_power": 450929,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -12917,7 +12929,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 22:06:56",
+        "observed_at": "2026-12-19 22:55:25",
         "name": "히메지마",
         "role": "수호성",
         "power": 450929,
@@ -13222,7 +13234,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 22:07:45"
+        "item_details_observed_at": "2026-12-19 22:56:14"
       },
       "nc_series": [
         {
@@ -13652,6 +13664,10 @@
         {
           "at": "2026-12-19 22:06:56",
           "power": 450929
+        },
+        {
+          "at": "2026-12-19 22:55:25",
+          "power": 450929
         }
       ],
       "legacy_tasks": [
@@ -13739,7 +13755,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 22:07:45",
+        "observed_at": "2026-12-19 22:56:14",
         "items": [
           {
             "slot": 1,
@@ -15625,8 +15641,8 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2026-12-19 22:05:02",
-      "previous_power": 608788,
+      "updated_after": "2026-12-19 22:53:33",
+      "previous_power": 608699,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -16616,7 +16632,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 22:05:02",
+        "observed_at": "2026-12-19 22:53:33",
         "name": "올리브영",
         "role": "정령성",
         "power": 608699,
@@ -17378,6 +17394,10 @@
         },
         {
           "at": "2026-12-19 22:05:02",
+          "power": 608699
+        },
+        {
+          "at": "2026-12-19 22:53:33",
           "power": 608699
         }
       ],
@@ -19329,7 +19349,7 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2026-12-19 22:07:51",
+      "updated_after": "2026-12-19 22:56:19",
       "previous_power": 320851,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -20353,7 +20373,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 22:07:51",
+        "observed_at": "2026-12-19 22:56:19",
         "name": "안다르",
         "role": "권성",
         "power": 320851,
@@ -20637,7 +20657,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 22:08:43"
+        "item_details_observed_at": "2026-12-19 22:57:11"
       },
       "nc_series": [
         {
@@ -21067,6 +21087,10 @@
         {
           "at": "2026-12-19 22:07:51",
           "power": 320851
+        },
+        {
+          "at": "2026-12-19 22:56:19",
+          "power": 320851
         }
       ],
       "legacy_tasks": [
@@ -21169,7 +21193,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 22:08:43",
+        "observed_at": "2026-12-19 22:57:11",
         "items": [
           {
             "slot": 1,
@@ -22919,7 +22943,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-19 22:04:52",
+      "updated_after": "2026-12-19 22:53:23",
       "previous_power": 860491,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -24079,7 +24103,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 22:04:52",
+        "observed_at": "2026-12-19 22:53:23",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 860491,
@@ -24845,6 +24869,10 @@
         },
         {
           "at": "2026-12-19 22:04:52",
+          "power": 860491
+        },
+        {
+          "at": "2026-12-19 22:53:23",
           "power": 860491
         }
       ],
@@ -26821,7 +26849,7 @@
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-19 22:08:43",
+  "nc_last_cycle": "2026-12-19 22:57:11",
   "nc_count": 7,
   "nc_detail_count": 4
 }
