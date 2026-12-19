@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-19 18:52:17",
+      "updated_after": "2026-12-19 19:27:38",
       "previous_power": 880956,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1715,7 +1715,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 18:52:17",
+        "observed_at": "2026-12-19 19:27:38",
         "name": "미아",
         "role": "호법성",
         "power": 880956,
@@ -2048,7 +2048,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 12:58:16"
+        "item_details_observed_at": "2026-12-19 19:28:37"
       },
       "nc_series": [
         {
@@ -2458,6 +2458,10 @@
         {
           "at": "2026-12-19 18:52:17",
           "power": 880956
+        },
+        {
+          "at": "2026-12-19 19:27:38",
+          "power": 880956
         }
       ],
       "legacy_tasks": [
@@ -2471,7 +2475,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 12:58:16",
+        "observed_at": "2026-12-19 19:28:37",
         "items": [
           {
             "slot": 1,
@@ -4810,7 +4814,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2026-12-19 18:52:27",
+      "updated_after": "2026-12-19 19:29:45",
       "previous_power": 439853,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -5816,7 +5820,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 18:52:27",
+        "observed_at": "2026-12-19 19:29:45",
         "name": "아이시스",
         "role": "검성",
         "power": 439853,
@@ -6107,7 +6111,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 18:53:16"
+        "item_details_observed_at": "2026-12-19 19:30:34"
       },
       "nc_series": [
         {
@@ -6517,6 +6521,10 @@
         {
           "at": "2026-12-19 18:52:27",
           "power": 439853
+        },
+        {
+          "at": "2026-12-19 19:29:45",
+          "power": 439853
         }
       ],
       "legacy_tasks": [
@@ -6604,7 +6612,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 18:53:16",
+        "observed_at": "2026-12-19 19:30:34",
         "items": [
           {
             "slot": 1,
@@ -7944,7 +7952,7 @@
     {
       "name": "고려은단",
       "role": "치유성",
-      "power": 427232,
+      "power": 431025,
       "details": {
         "stats": {
           "공격력": 3341,
@@ -8327,8 +8335,8 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-19 18:53:21",
-      "previous_power": 427229,
+      "updated_after": "2026-12-19 19:30:39",
+      "previous_power": 427232,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -8814,15 +8822,6 @@
           "priority": "후보"
         },
         {
-          "id": "nc_cards_44-4",
-          "title": "기초 아르카나 강화",
-          "act": "징벌의 종 +4→+5",
-          "rank": 5,
-          "mode": "보유 재료 우선",
-          "desc": "보유 재료가 있을 때 먼저 실행. 재료 구매 전 비용 확인.",
-          "priority": "후보"
-        },
-        {
           "id": "nc_stigma_치유성",
           "title": "스티그마 부족 레벨 확인",
           "act": "증폭의 기도 17→25 · 대지의 징벌 10→25 · 유스티엘의 권능 0→23",
@@ -8834,7 +8833,7 @@
         {
           "id": "nc_passive",
           "title": "직업 핵심 패시브 보완",
-          "act": "찬란한 가호 31→36 · 대지의 은총 27→33 · 주신의 은총 20→30",
+          "act": "대지의 은총 29→33 · 주신의 은총 22→30",
           "rank": 13,
           "mode": "보유 재료·교체 시",
           "desc": "2484 클래스별 최종 목표. 500K 필수조건은 아니며 조율·아르카나 중 실제 부족한 원인을 우선 비교.",
@@ -8843,7 +8842,7 @@
         {
           "id": "nc_active_치유성",
           "title": "주력 액티브 부족 레벨 확인",
-          "act": "벽력 18→20 · 신성한 기운 18→20 · 대지의 응보 17→20",
+          "act": "재생의 빛 15→16 · 벼락 난사 14→16 · 충격 해제 8→12",
           "rank": 16,
           "mode": "보유 재료 우선",
           "desc": "가이드의 해당 직업 목표치. 현 장착·특화·샤드 및 실제 비용 확인. 2484",
@@ -9340,13 +9339,13 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 18:53:21",
+        "observed_at": "2026-12-19 19:30:39",
         "name": "고려은단",
         "role": "치유성",
-        "power": 427232,
+        "power": 431025,
         "stats": {
-          "아이템 레벨": 4442,
-          "주신 스탯": 1054
+          "아이템 레벨": 4443,
+          "주신 스탯": 1056
         },
         "stat_components": {
           "위력": 208,
@@ -9360,12 +9359,12 @@
           "환상[카이시넬]": 90,
           "생명[유스티엘]": 84,
           "시간[시엘]": 125,
-          "파괴[지켈]": 166,
+          "파괴[지켈]": 168,
           "죽음[트리니엘]": 128,
           "지혜[루미엘]": 129,
           "운명[마르쿠탄]": 72,
           "공간[이스라펠]": 82,
-          "아이템레벨": 4442
+          "아이템레벨": 4443
         },
         "gear": [
           {
@@ -9540,7 +9539,7 @@
           },
           {
             "name": "징벌의 종",
-            "level": 4,
+            "level": 5,
             "breakthrough": 0,
             "slot": 44,
             "grade": "Unique"
@@ -9575,28 +9574,28 @@
           }
         ],
         "skills": {
-          "대지의 응보": 17,
-          "심판의 번개": 17,
-          "약화의 낙인": 15,
-          "신성한 기운": 18,
-          "고통의 연쇄": 15,
+          "대지의 응보": 20,
+          "심판의 번개": 16,
+          "약화의 낙인": 14,
+          "신성한 기운": 20,
+          "고통의 연쇄": 14,
           "벼락 난사": 14,
           "재생의 빛": 15,
-          "단죄": 22,
-          "치유의 빛": 17,
-          "쾌유의 광휘": 16,
-          "벽력": 18,
+          "단죄": 16,
+          "치유의 빛": 16,
+          "쾌유의 광휘": 17,
+          "벽력": 20,
           "충격 해제": 8,
-          "따뜻한 가호": 18,
-          "주신의 가호": 8,
-          "주신의 은총": 20,
-          "치유력 강화": 16,
-          "불사의 장막": 15,
+          "따뜻한 가호": 15,
+          "주신의 가호": 6,
+          "주신의 은총": 22,
+          "치유력 강화": 15,
+          "불사의 장막": 17,
           "회복 차단": 5,
           "집중의 기도": 13,
-          "대지의 은총": 27,
-          "생존 의지": 15,
-          "찬란한 가호": 31,
+          "대지의 은총": 29,
+          "생존 의지": 14,
+          "찬란한 가호": 36,
           "권능 폭발": 10,
           "면죄": 0,
           "생명의 권능": 0,
@@ -9631,7 +9630,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 18:54:10"
+        "item_details_observed_at": "2026-12-19 19:31:28"
       },
       "nc_series": [
         {
@@ -10041,6 +10040,10 @@
         {
           "at": "2026-12-19 18:53:21",
           "power": 427232
+        },
+        {
+          "at": "2026-12-19 19:30:39",
+          "power": 431025
         }
       ],
       "legacy_tasks": [
@@ -10159,7 +10162,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 18:54:10",
+        "observed_at": "2026-12-19 19:31:28",
         "items": [
           {
             "slot": 1,
@@ -10961,7 +10964,7 @@
             "level": 10,
             "breakthrough": 0,
             "grade": "Unique",
-            "soul_bind_rate": "70",
+            "soul_bind_rate": "59.1",
             "sub_stats": [
               {
                 "id": "WeaponFixingDamage",
@@ -10970,9 +10973,9 @@
                 "added": false
               },
               {
-                "id": "HPRegen",
-                "name": "생명력 자연 회복",
-                "value": "32",
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "1.5%",
                 "added": false
               }
             ],
@@ -11029,14 +11032,8 @@
             "level": 10,
             "breakthrough": 0,
             "grade": "Unique",
-            "soul_bind_rate": "40.5",
+            "soul_bind_rate": "64.2",
             "sub_stats": [
-              {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "28",
-                "added": false
-              },
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
@@ -11044,9 +11041,9 @@
                 "added": false
               },
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "23",
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "1.8%",
                 "added": false
               }
             ],
@@ -11921,7 +11918,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-19 18:54:15",
+      "updated_after": "2026-12-19 19:31:33",
       "previous_power": 438888,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -12876,7 +12873,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 18:54:15",
+        "observed_at": "2026-12-19 19:31:33",
         "name": "히메지마",
         "role": "수호성",
         "power": 438888,
@@ -13153,7 +13150,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 18:55:04"
+        "item_details_observed_at": "2026-12-19 19:32:22"
       },
       "nc_series": [
         {
@@ -13563,6 +13560,10 @@
         {
           "at": "2026-12-19 18:54:15",
           "power": 438888
+        },
+        {
+          "at": "2026-12-19 19:31:33",
+          "power": 438888
         }
       ],
       "legacy_tasks": [
@@ -13650,7 +13651,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 18:55:04",
+        "observed_at": "2026-12-19 19:32:22",
         "items": [
           {
             "slot": 1,
@@ -15499,7 +15500,7 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2026-12-19 18:52:22",
+      "updated_after": "2026-12-19 19:28:42",
       "previous_power": 608788,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -16490,7 +16491,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 18:52:22",
+        "observed_at": "2026-12-19 19:28:42",
         "name": "올리브영",
         "role": "정령성",
         "power": 608788,
@@ -16823,7 +16824,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-17 11:23:00"
+        "item_details_observed_at": "2026-12-19 19:29:40"
       },
       "nc_series": [
         {
@@ -17233,6 +17234,10 @@
         {
           "at": "2026-12-19 18:52:22",
           "power": 608788
+        },
+        {
+          "at": "2026-12-19 19:28:42",
+          "power": 608788
         }
       ],
       "legacy_tasks": [
@@ -17246,7 +17251,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-17 11:23:00",
+        "observed_at": "2026-12-19 19:29:40",
         "items": [
           {
             "slot": 1,
@@ -19183,8 +19188,8 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2026-12-19 18:55:09",
-      "previous_power": 313897,
+      "updated_after": "2026-12-19 19:32:27",
+      "previous_power": 320851,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -20207,7 +20212,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 18:55:09",
+        "observed_at": "2026-12-19 19:32:27",
         "name": "안다르",
         "role": "권성",
         "power": 320851,
@@ -20491,7 +20496,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-19 18:56:01"
+        "item_details_observed_at": "2026-12-19 19:33:18"
       },
       "nc_series": [
         {
@@ -20901,6 +20906,10 @@
         {
           "at": "2026-12-19 18:55:09",
           "power": 320851
+        },
+        {
+          "at": "2026-12-19 19:32:27",
+          "power": 320851
         }
       ],
       "legacy_tasks": [
@@ -21003,7 +21012,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-19 18:56:01",
+        "observed_at": "2026-12-19 19:33:18",
         "items": [
           {
             "slot": 1,
@@ -22753,7 +22762,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-19 18:52:12",
+      "updated_after": "2026-12-19 19:26:35",
       "previous_power": 860491,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -23913,7 +23922,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-19 18:52:12",
+        "observed_at": "2026-12-19 19:26:35",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 860491,
@@ -24246,7 +24255,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-17 11:20:46"
+        "item_details_observed_at": "2026-12-19 19:27:33"
       },
       "nc_series": [
         {
@@ -24660,6 +24669,10 @@
         {
           "at": "2026-12-19 18:52:12",
           "power": 860491
+        },
+        {
+          "at": "2026-12-19 19:26:35",
+          "power": 860491
         }
       ],
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pci13_-MAmuG69MDNYdwNKVQ=",
@@ -24674,7 +24687,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-17 11:20:46",
+        "observed_at": "2026-12-19 19:27:33",
         "items": [
           {
             "slot": 1,
@@ -26629,13 +26642,13 @@
   "last_cycle": "2026-12-14T10:16:47",
   "running": false,
   "next_run": null,
-  "message": "NC 원본 조회 7/7명 · 장비 상세 4명 확인",
+  "message": "NC 원본 조회 7/7명 · 장비 상세 7명 확인",
   "paused": false,
   "last_attempt_at": "2026-12-14T10:16:49",
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-19 18:56:01",
+  "nc_last_cycle": "2026-12-19 19:33:18",
   "nc_count": 7,
-  "nc_detail_count": 4
+  "nc_detail_count": 7
 }
