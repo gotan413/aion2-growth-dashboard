@@ -533,8 +533,8 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-20 08:44:00",
-      "previous_power": 897341,
+      "updated_after": "2026-12-20 10:17:10",
+      "previous_power": 897541,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -1715,7 +1715,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-20 08:44:00",
+        "observed_at": "2026-12-20 10:17:10",
         "name": "미아",
         "role": "호법성",
         "power": 897541,
@@ -2521,6 +2521,10 @@
         },
         {
           "at": "2026-12-20 08:44:00",
+          "power": 897541
+        },
+        {
+          "at": "2026-12-20 10:17:10",
           "power": 897541
         }
       ],
@@ -4526,7 +4530,7 @@
     {
       "name": "아이시스",
       "role": "검성",
-      "power": 440361,
+      "power": 443249,
       "details": {
         "stats": {
           "공격력": 3567,
@@ -4886,7 +4890,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2026-12-20 08:44:10",
+      "updated_after": "2026-12-20 10:18:18",
       "previous_power": 440361,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -5892,12 +5896,12 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-20 08:44:10",
+        "observed_at": "2026-12-20 10:18:18",
         "name": "아이시스",
         "role": "검성",
-        "power": 440361,
+        "power": 443249,
         "stats": {
-          "아이템 레벨": 4615,
+          "아이템 레벨": 4617,
           "주신 스탯": 1028
         },
         "stat_components": {
@@ -5917,7 +5921,7 @@
           "지혜[루미엘]": 93,
           "운명[마르쿠탄]": 80,
           "공간[이스라펠]": 84,
-          "아이템레벨": 4615
+          "아이템레벨": 4617
         },
         "gear": [
           {
@@ -6055,10 +6059,10 @@
           },
           {
             "name": "계시의 아뮬렛",
-            "level": 9,
+            "level": 0,
             "breakthrough": 0,
             "slot": 22,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
             "name": "드라코닉 펜던트",
@@ -6197,7 +6201,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-20 08:44:59"
+        "item_details_observed_at": "2026-12-20 10:19:07"
       },
       "nc_series": [
         {
@@ -6671,6 +6675,10 @@
         {
           "at": "2026-12-20 08:44:10",
           "power": 440361
+        },
+        {
+          "at": "2026-12-20 10:18:18",
+          "power": 443249
         }
       ],
       "legacy_tasks": [
@@ -6758,7 +6766,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-20 08:44:59",
+        "observed_at": "2026-12-20 10:19:07",
         "items": [
           {
             "slot": 1,
@@ -8012,34 +8020,40 @@
             "slot": 22,
             "slot_name": "아뮬렛",
             "name": "계시의 아뮬렛",
-            "level": 9,
+            "level": 0,
             "breakthrough": 0,
-            "grade": "Unique",
+            "grade": "Epic",
             "soul_bind_rate": "100",
             "sub_stats": null,
             "main_stats": [
               {
                 "id": "DefensePierce",
                 "name": "관통",
-                "value": "700",
-                "extra": "270"
+                "value": "1000",
+                "extra": "0"
               },
               {
                 "id": "SealStoneAddDamage",
                 "name": "봉혼석 추가 피해",
-                "value": "40",
-                "extra": "27"
+                "value": "70",
+                "extra": "0"
               },
               {
                 "id": "AmplifyWeaponDamage",
                 "name": "무기 피해 증폭",
-                "value": "10%",
+                "value": "12.5%",
                 "extra": "0%"
               },
               {
                 "id": "Perfect",
                 "name": "완벽",
-                "value": "5%",
+                "value": "7%",
+                "extra": "0%"
+              },
+              {
+                "id": "HardHit",
+                "name": "강타",
+                "value": "2%",
                 "extra": "0%"
               }
             ],
@@ -8481,7 +8495,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-20 08:45:04",
+      "updated_after": "2026-12-20 10:19:12",
       "previous_power": 433996,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -9485,7 +9499,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-20 08:45:04",
+        "observed_at": "2026-12-20 10:19:12",
         "name": "고려은단",
         "role": "치유성",
         "power": 433996,
@@ -9776,7 +9790,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-20 08:45:53"
+        "item_details_observed_at": "2026-12-20 10:20:01"
       },
       "nc_series": [
         {
@@ -10250,6 +10264,10 @@
         {
           "at": "2026-12-20 08:45:04",
           "power": 433996
+        },
+        {
+          "at": "2026-12-20 10:19:12",
+          "power": 433996
         }
       ],
       "legacy_tasks": [
@@ -10368,7 +10386,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-20 08:45:53",
+        "observed_at": "2026-12-20 10:20:01",
         "items": [
           {
             "slot": 1,
@@ -12124,7 +12142,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-20 08:45:58",
+      "updated_after": "2026-12-20 10:20:06",
       "previous_power": 450929,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -13061,7 +13079,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-20 08:45:58",
+        "observed_at": "2026-12-20 10:20:06",
         "name": "히메지마",
         "role": "수호성",
         "power": 450929,
@@ -13366,7 +13384,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-20 08:46:47"
+        "item_details_observed_at": "2026-12-20 10:20:54"
       },
       "nc_series": [
         {
@@ -13840,6 +13858,10 @@
         {
           "at": "2026-12-20 08:45:58",
           "power": 450929
+        },
+        {
+          "at": "2026-12-20 10:20:06",
+          "power": 450929
         }
       ],
       "legacy_tasks": [
@@ -13927,7 +13949,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-20 08:46:47",
+        "observed_at": "2026-12-20 10:20:54",
         "items": [
           {
             "slot": 1,
@@ -15285,7 +15307,7 @@
     {
       "name": "올리브영",
       "role": "정령성",
-      "power": 608699,
+      "power": 624404,
       "details": {
         "stats": {
           "공격력": 5677,
@@ -15813,7 +15835,7 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2026-12-20 08:44:05",
+      "updated_after": "2026-12-20 10:17:15",
       "previous_power": 608699,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -16804,18 +16826,18 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-20 08:44:05",
+        "observed_at": "2026-12-20 10:17:15",
         "name": "올리브영",
         "role": "정령성",
-        "power": 608699,
+        "power": 624404,
         "stats": {
-          "아이템 레벨": 5360,
+          "아이템 레벨": 5492,
           "주신 스탯": 1127
         },
         "stat_components": {
           "위력": 243,
           "민첩": 113,
-          "지식": 201,
+          "지식": 157,
           "체력": 55,
           "정확": 241,
           "의지": 109,
@@ -16829,7 +16851,7 @@
           "지혜[루미엘]": 144,
           "운명[마르쿠탄]": 84,
           "공간[이스라펠]": 84,
-          "아이템레벨": 5360
+          "아이템레벨": 5492
         },
         "gear": [
           {
@@ -17005,7 +17027,7 @@
             "level": 0,
             "breakthrough": 0,
             "slot": 9,
-            "grade": "Legend"
+            "grade": "Unique"
           }
         ],
         "cards": [
@@ -17081,28 +17103,28 @@
           }
         ],
         "skills": {
-          "냉기 충격": 14,
-          "화염 전소": 18,
-          "소환: 불의 정령": 19,
+          "냉기 충격": 16,
+          "화염 전소": 20,
+          "소환: 불의 정령": 20,
           "소환: 물의 정령": 17,
-          "협공: 저주": 14,
+          "협공: 저주": 15,
           "연속 난사": 15,
-          "소환: 땅의 정령": 13,
-          "공간 지배": 16,
+          "소환: 땅의 정령": 14,
+          "공간 지배": 14,
           "소환: 바람의 정령": 14,
           "영혼의 절규": 15,
-          "원소 융합": 18,
+          "원소 융합": 20,
           "충격 해제": 5,
-          "정령 타격": 25,
+          "정령 타격": 29,
           "정령 보호": 7,
           "정령 강림": 15,
           "침식": 17,
           "정령 회생": 15,
-          "정신 집중": 20,
+          "정신 집중": 21,
           "연속 역류": 15,
           "정령 교감": 14,
           "회생의 계약": 5,
-          "원소 결집": 23,
+          "원소 결집": 27,
           "협공: 파멸의 공세": 21,
           "강화: 정령의 가호": 25,
           "불길의 축복": 20,
@@ -17119,9 +17141,9 @@
         },
         "deva": {
           "네자칸": 121,
-          "지켈": 116,
+          "지켈": 115,
           "바이젤": 105,
-          "트리니엘": 87,
+          "트리니엘": 89,
           "루미엘": 100,
           "아리엘": 152,
           "아스펠": 47,
@@ -17137,7 +17159,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-20 04:00:16"
+        "item_details_observed_at": "2026-12-20 10:18:13"
       },
       "nc_series": [
         {
@@ -17611,6 +17633,10 @@
         {
           "at": "2026-12-20 08:44:05",
           "power": 608699
+        },
+        {
+          "at": "2026-12-20 10:17:15",
+          "power": 624404
         }
       ],
       "legacy_tasks": [
@@ -17624,7 +17650,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-20 04:00:16",
+        "observed_at": "2026-12-20 10:18:13",
         "items": [
           {
             "slot": 1,
@@ -17633,7 +17659,7 @@
             "level": 20,
             "breakthrough": 3,
             "grade": "Epic",
-            "soul_bind_rate": "100",
+            "soul_bind_rate": "83.4",
             "sub_stats": [
               {
                 "id": "STR",
@@ -17664,6 +17690,12 @@
                 "name": "무기 피해 증폭",
                 "value": "17.2%",
                 "added": false
+              },
+              {
+                "id": "AdditionalHitRate",
+                "name": "다단 히트 적중",
+                "value": "9.8%",
+                "added": true
               }
             ],
             "main_stats": [
@@ -17740,7 +17772,7 @@
             "level": 20,
             "breakthrough": 3,
             "grade": "Epic",
-            "soul_bind_rate": "100",
+            "soul_bind_rate": "83.4",
             "sub_stats": [
               {
                 "id": "STR",
@@ -17771,6 +17803,12 @@
                 "name": "무기 피해 증폭",
                 "value": "12.9%",
                 "added": false
+              },
+              {
+                "id": "AdditionalHitRate",
+                "name": "다단 히트 적중",
+                "value": "7.3%",
+                "added": true
               }
             ],
             "main_stats": [
@@ -17855,21 +17893,9 @@
                 "added": false
               },
               {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "25",
-                "added": false
-              },
-              {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "47",
-                "added": false
-              },
-              {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "29",
+                "id": "HardHit",
+                "name": "강타",
+                "value": "1.7%",
                 "added": false
               }
             ],
@@ -17887,7 +17913,36 @@
                 "extra": "300"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+50",
+                "grade": "Legend",
+                "slotPos": 0
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+10",
+                "grade": "Legend",
+                "slotPos": 1
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
+                "slotPos": 2
+              },
+              {
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "+50",
+                "grade": "Legend",
+                "slotPos": 3
+              }
+            ],
             "god_stones": null
           },
           {
@@ -17912,12 +17967,6 @@
                 "added": false
               },
               {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "23",
-                "added": false
-              },
-              {
                 "id": "Perfect",
                 "name": "완벽",
                 "value": "4.2%",
@@ -17938,7 +17987,36 @@
                 "extra": "300"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+160",
+                "grade": "Unique",
+                "slotPos": 0
+              },
+              {
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+30",
+                "grade": "Rare",
+                "slotPos": 1
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
+                "grade": "Legend",
+                "slotPos": 2
+              },
+              {
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+30",
+                "grade": "Rare",
+                "slotPos": 3
+              }
+            ],
             "god_stones": null
           },
           {
@@ -17963,21 +18041,9 @@
                 "added": false
               },
               {
-                "id": "IronWall",
-                "name": "철벽",
-                "value": "5.3%",
-                "added": false
-              },
-              {
                 "id": "HardHit",
                 "name": "강타",
                 "value": "2.1%",
-                "added": false
-              },
-              {
-                "id": "AmplifyHpHealGet",
-                "name": "받는 치유량",
-                "value": "23.3%",
                 "added": false
               }
             ],
@@ -18050,21 +18116,9 @@
                 "added": false
               },
               {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "20",
-                "added": false
-              },
-              {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "33",
-                "added": false
-              },
-              {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "22",
+                "id": "DamageRatio",
+                "name": "공격력 증가",
+                "value": "1.7%",
                 "added": false
               }
             ],
@@ -18082,7 +18136,36 @@
                 "extra": "300"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 0
+              },
+              {
+                "id": "AmplifyWeaponDamage",
+                "name": "무기 피해 증폭",
+                "value": "+10",
+                "grade": "Rare",
+                "slotPos": 1
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+7",
+                "grade": "Rare",
+                "slotPos": 2
+              },
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+160",
+                "grade": "Unique",
+                "slotPos": 3
+              }
+            ],
             "god_stones": null
           },
           {
@@ -18507,7 +18590,43 @@
                 "extra": "200"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "AmplifyBackAttack",
+                "name": "후방 피해 증폭",
+                "value": "+10",
+                "grade": "Rare",
+                "slotPos": 0
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+3",
+                "grade": "Rare",
+                "slotPos": 1
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
+                "grade": "Legend",
+                "slotPos": 2
+              },
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+160",
+                "grade": "Unique",
+                "slotPos": 3
+              },
+              {
+                "id": "Evasion",
+                "name": "추가 회피",
+                "value": "+10",
+                "grade": "Legend",
+                "slotPos": 4
+              }
+            ],
             "god_stones": null
           },
           {
@@ -18517,30 +18636,18 @@
             "level": 15,
             "breakthrough": 5,
             "grade": "Unique",
-            "soul_bind_rate": "42.8",
+            "soul_bind_rate": "100",
             "sub_stats": [
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "16",
+                "value": "21",
                 "added": false
               },
               {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "15",
-                "added": false
-              },
-              {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "34",
-                "added": false
-              },
-              {
-                "id": "INT",
-                "name": "지식",
-                "value": "24",
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "1.9%",
                 "added": false
               }
             ],
@@ -18558,7 +18665,36 @@
                 "extra": "150"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 0
+              },
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+50",
+                "grade": "Rare",
+                "slotPos": 1
+              },
+              {
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+10",
+                "grade": "Legend",
+                "slotPos": 2
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+10",
+                "grade": "Legend",
+                "slotPos": 3
+              }
+            ],
             "god_stones": null
           },
           {
@@ -18568,36 +18704,12 @@
             "level": 20,
             "breakthrough": 3,
             "grade": "Epic",
-            "soul_bind_rate": "31.9",
+            "soul_bind_rate": "82",
             "sub_stats": [
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
                 "value": "11",
-                "added": false
-              },
-              {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "15",
-                "added": false
-              },
-              {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "34",
-                "added": false
-              },
-              {
-                "id": "INT",
-                "name": "지식",
-                "value": "20",
-                "added": false
-              },
-              {
-                "id": "MPMax",
-                "name": "정신력",
-                "value": "56",
                 "added": false
               }
             ],
@@ -18615,7 +18727,43 @@
                 "extra": "200"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+7",
+                "grade": "Rare",
+                "slotPos": 0
+              },
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "+10",
+                "grade": "Legend",
+                "slotPos": 1
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
+                "grade": "Legend",
+                "slotPos": 2
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+10",
+                "grade": "Legend",
+                "slotPos": 3
+              },
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+160",
+                "grade": "Unique",
+                "slotPos": 4
+              }
+            ],
             "god_stones": null
           },
           {
@@ -18625,33 +18773,8 @@
             "level": 15,
             "breakthrough": 5,
             "grade": "Unique",
-            "soul_bind_rate": "22.5",
-            "sub_stats": [
-              {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "9",
-                "added": false
-              },
-              {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "15",
-                "added": false
-              },
-              {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "20",
-                "added": false
-              },
-              {
-                "id": "ArmorEvasion",
-                "name": "회피",
-                "value": "17",
-                "added": false
-              }
-            ],
+            "soul_bind_rate": "100",
+            "sub_stats": null,
             "main_stats": [
               {
                 "id": "WeaponFixingDamage",
@@ -18666,7 +18789,36 @@
                 "extra": "150"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+30",
+                "grade": "Rare",
+                "slotPos": 0
+              },
+              {
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 1
+              },
+              {
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "+30",
+                "grade": "Rare",
+                "slotPos": 2
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 3
+              }
+            ],
             "god_stones": null
           },
           {
@@ -18816,7 +18968,43 @@
                 "extra": "200"
               }
             ],
-            "magic_stones": null,
+            "magic_stones": [
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "+7",
+                "grade": "Rare",
+                "slotPos": 0
+              },
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+50",
+                "grade": "Rare",
+                "slotPos": 1
+              },
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+160",
+                "grade": "Unique",
+                "slotPos": 2
+              },
+              {
+                "id": "AmplifyCriticalDamage",
+                "name": "치명타 피해 증폭",
+                "value": "+10",
+                "grade": "Rare",
+                "slotPos": 3
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
+                "slotPos": 4
+              }
+            ],
             "god_stones": null
           },
           {
@@ -19173,26 +19361,38 @@
             "name": "드라코닉 펜던트",
             "level": 0,
             "breakthrough": 0,
-            "grade": "Legend",
+            "grade": "Unique",
             "soul_bind_rate": "100",
             "sub_stats": null,
             "main_stats": [
               {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "10",
+                "extra": "0"
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "10",
+                "extra": "0"
+              },
+              {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "200",
+                "value": "300",
                 "extra": "0"
               },
               {
                 "id": "FixingDamage",
                 "name": "추가 공격력",
-                "value": "50",
+                "value": "100",
                 "extra": "0"
               },
               {
                 "id": "Defense",
                 "name": "추가 방어력",
-                "value": "500",
+                "value": "1000",
                 "extra": "0"
               }
             ],
@@ -19561,7 +19761,7 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2026-12-20 08:46:52",
+      "updated_after": "2026-12-20 10:21:00",
       "previous_power": 320851,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -20585,7 +20785,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-20 08:46:52",
+        "observed_at": "2026-12-20 10:21:00",
         "name": "안다르",
         "role": "권성",
         "power": 320851,
@@ -20869,7 +21069,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-20 08:47:43"
+        "item_details_observed_at": "2026-12-20 10:21:52"
       },
       "nc_series": [
         {
@@ -21343,6 +21543,10 @@
         {
           "at": "2026-12-20 08:46:52",
           "power": 320851
+        },
+        {
+          "at": "2026-12-20 10:21:00",
+          "power": 320851
         }
       ],
       "legacy_tasks": [
@@ -21445,7 +21649,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-20 08:47:43",
+        "observed_at": "2026-12-20 10:21:52",
         "items": [
           {
             "slot": 1,
@@ -23195,7 +23399,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-20 08:43:56",
+      "updated_after": "2026-12-20 10:17:05",
       "previous_power": 860491,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -24355,7 +24559,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-20 08:43:56",
+        "observed_at": "2026-12-20 10:17:05",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 860491,
@@ -25165,6 +25369,10 @@
         },
         {
           "at": "2026-12-20 08:43:56",
+          "power": 860491
+        },
+        {
+          "at": "2026-12-20 10:17:05",
           "power": 860491
         }
       ],
@@ -27135,13 +27343,13 @@
   "last_cycle": "2026-12-14T10:16:47",
   "running": false,
   "next_run": null,
-  "message": "NC 원본 조회 7/7명 · 장비 상세 4명 확인",
+  "message": "NC 원본 조회 7/7명 · 장비 상세 5명 확인",
   "paused": false,
   "last_attempt_at": "2026-12-14T10:16:49",
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-20 08:47:43",
+  "nc_last_cycle": "2026-12-20 10:21:52",
   "nc_count": 7,
-  "nc_detail_count": 4
+  "nc_detail_count": 5
 }
