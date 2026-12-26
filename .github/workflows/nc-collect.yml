@@ -2,7 +2,7 @@ name: NC character refresh
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/nc-collect.yml', 'docs/index.html', 'nc_collect.py']
+    paths: ['.github/workflows/nc-collect.yml']
   workflow_dispatch:
   schedule:
     - cron: '17 * * * *'
