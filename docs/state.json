@@ -4954,6 +4954,2221 @@
         ],
         "expected": 25,
         "source": "NC 장착 장비 상세 조회"
+      },
+      "nc_gear_history": {
+        "from": "2026-12-14 10:43:18",
+        "events": [
+          {
+            "at": "2026-12-26 10:23:12",
+            "before": 901012,
+            "after": 667497,
+            "delta": -233515,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "빛나는 응룡왕의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "용암 심장의 투구",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "용암 심장의 견갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "용암 심장의 각반",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "해방된 백야의 장화",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 10,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 12,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "용암 심장의 망토",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 49
+          },
+          {
+            "at": "2026-12-25 12:05:50",
+            "before": 906720,
+            "after": 901012,
+            "delta": -5708,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "용암 심장의 결계",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 7
+          },
+          {
+            "at": "2026-12-24 15:04:02",
+            "before": 901713,
+            "after": 905099,
+            "delta": 3386,
+            "changes": [
+              {
+                "slot": 12,
+                "before": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 12,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 12,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 2
+          },
+          {
+            "at": "2026-12-24 00:08:03",
+            "before": 665760,
+            "after": 901713,
+            "delta": 235953,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "용암 심장의 결계",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 투구",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 견갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 각반",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "해방된 백야의 장화",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 10,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 12,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 망토",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 49
+          },
+          {
+            "at": "2026-12-23 22:21:38",
+            "before": 896001,
+            "after": 665760,
+            "delta": -230241,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "용암 심장의 결계",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "용암 심장의 투구",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "용암 심장의 견갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "용암 심장의 각반",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "해방된 백야의 장화",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 10,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 12,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "용암 심장의 망토",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 49
+          },
+          {
+            "at": "2026-12-20 23:59:46",
+            "before": 663592,
+            "after": 899162,
+            "delta": 235570,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "용암 심장의 결계",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 투구",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 견갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 각반",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "해방된 백야의 장화",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 10,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 12,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 망토",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 49
+          },
+          {
+            "at": "2026-12-20 23:04:18",
+            "before": 897541,
+            "after": 663592,
+            "delta": -233949,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "용암 심장의 결계",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "용암 심장의 투구",
+                  "level": 11,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "용암 심장의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "용암 심장의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "해방된 백야의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 10,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 12,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 17,
+                "before": {
+                  "name": "고결의 허리띠",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 17,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "고결의 허리띠",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 17,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "용암 심장의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 49
+          },
+          {
+            "at": "2026-12-20 01:53:33",
+            "before": 887321,
+            "after": 897341,
+            "delta": 10020,
+            "changes": [
+              {
+                "slot": 7,
+                "before": {
+                  "name": "용암 심장의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 3
+          },
+          {
+            "at": "2026-12-20 00:49:46",
+            "before": 803655,
+            "after": 887321,
+            "delta": 83666,
+            "changes": [
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 11,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": null,
+                "after": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 10,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 12,
+                "before": null,
+                "after": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 12,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 12
+          },
+          {
+            "at": "2026-12-19 23:49:44",
+            "before": 880956,
+            "after": 803655,
+            "delta": -77301,
+            "changes": [
+              {
+                "slot": 10,
+                "before": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 10,
+                  "grade": "Epic"
+                },
+                "after": null
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 2,
+                  "slot": 12,
+                  "grade": "Epic"
+                },
+                "after": null
+              }
+            ],
+            "other_changes": 11
+          },
+          {
+            "at": "2026-12-19 12:57:17",
+            "before": 859398,
+            "after": 873456,
+            "delta": 14058,
+            "changes": [
+              {
+                "slot": 1,
+                "before": {
+                  "name": "빛나는 응룡왕의 법봉",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 1,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "빛나는 창룡왕의 법봉",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 1,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 7
+          },
+          {
+            "at": "2026-12-19 05:53:53",
+            "before": 855279,
+            "after": 859398,
+            "delta": 4119,
+            "changes": [
+              {
+                "slot": 23,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 1
+          },
+          {
+            "at": "2026-12-16 10:30:06",
+            "before": 637893,
+            "after": 850756,
+            "delta": 212863,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "용암 심장의 결계",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 투구",
+                  "level": 11,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "해방된 백야의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 10,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 2,
+                  "slot": 12,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 53
+          },
+          {
+            "at": "2026-12-15 23:02:57",
+            "before": 850756,
+            "after": 637893,
+            "delta": -212863,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "용암 심장의 결계",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "용암 심장의 투구",
+                  "level": 11,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "용암 심장의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "용암 심장의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "용암 심장의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "해방된 백야의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 4,
+                  "slot": 10,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 2,
+                  "slot": 12,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "용암 심장의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 53
+          }
+        ]
       }
     },
     {
@@ -9177,6 +11392,120 @@
         ],
         "expected": 23,
         "source": "NC 장착 장비 상세 조회"
+      },
+      "nc_gear_history": {
+        "from": "2026-12-14 10:43:33",
+        "events": [
+          {
+            "at": "2026-12-26 02:51:22",
+            "before": 429138,
+            "after": 471577,
+            "delta": 42439,
+            "changes": [
+              {
+                "slot": 18,
+                "before": null,
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 9,
+                  "breakthrough": 0,
+                  "slot": 18,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 20,
+                "before": null,
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 9,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 10
+          },
+          {
+            "at": "2026-12-20 10:18:18",
+            "before": 440361,
+            "after": 443249,
+            "delta": 2888,
+            "changes": [
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 9,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 1
+          },
+          {
+            "at": "2026-12-19 19:49:10",
+            "before": 439853,
+            "after": 440095,
+            "delta": 242,
+            "changes": [
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 9,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 1
+          },
+          {
+            "at": "2026-12-18 02:51:45",
+            "before": 377781,
+            "after": 378204,
+            "delta": 423,
+            "changes": [
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 2
+          }
+        ]
       }
     },
     {
@@ -13401,6 +15730,137 @@
         ],
         "expected": 23,
         "source": "NC 장착 장비 상세 조회"
+      },
+      "nc_gear_history": {
+        "from": "2026-12-14 10:43:40",
+        "events": [
+          {
+            "at": "2026-12-26 02:52:21",
+            "before": 463896,
+            "after": 465460,
+            "delta": 1564,
+            "changes": [
+              {
+                "slot": 20,
+                "before": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 13,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 1
+          },
+          {
+            "at": "2026-12-26 01:58:15",
+            "before": 436868,
+            "after": 463896,
+            "delta": 27028,
+            "changes": [
+              {
+                "slot": 18,
+                "before": null,
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 13,
+                  "breakthrough": 0,
+                  "slot": 18,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 20,
+                "before": null,
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 7
+          },
+          {
+            "at": "2026-12-25 00:04:43",
+            "before": 436626,
+            "after": 436868,
+            "delta": 242,
+            "changes": [
+              {
+                "slot": 19,
+                "before": {
+                  "name": "두르바티의 망토",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "깨어난 알투라돈의 망토",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 5
+          },
+          {
+            "at": "2026-12-24 22:22:11",
+            "before": 435204,
+            "after": 436626,
+            "delta": 1422,
+            "changes": [
+              {
+                "slot": 4,
+                "before": {
+                  "name": "두르바티의 견갑",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "깨어난 알투라돈의 견갑",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "고뇌하는 바카르마의 귀걸이",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 11,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "흩어진 광휘의 귀걸이",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 11,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 8
+          }
+        ]
       }
     },
     {
@@ -17470,6 +19930,248 @@
         ],
         "expected": 23,
         "source": "NC 장착 장비 상세 조회"
+      },
+      "nc_gear_history": {
+        "from": "2026-12-14 10:43:48",
+        "events": [
+          {
+            "at": "2026-12-26 10:26:18",
+            "before": 475477,
+            "after": 501351,
+            "delta": 25874,
+            "changes": [
+              {
+                "slot": 1,
+                "before": {
+                  "name": "나트하라의 검",
+                  "level": 15,
+                  "breakthrough": 2,
+                  "slot": 1,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "아티엘의 검",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 1,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 2,
+                "before": {
+                  "name": "누아쿰의 가더",
+                  "level": 15,
+                  "breakthrough": 2,
+                  "slot": 2,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "누아쿰의 가더",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 2,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "흩어진 광휘의 목걸이",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 10,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "아티엘의 목걸이",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 10,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 15,
+                "before": {
+                  "name": "심연의 팔찌",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 15,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "루드라의 팔찌",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 15,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 16,
+                "before": {
+                  "name": "심연의 팔찌",
+                  "level": 13,
+                  "breakthrough": 0,
+                  "slot": 16,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "루드라의 팔찌",
+                  "level": 9,
+                  "breakthrough": 0,
+                  "slot": 16,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 18,
+                "before": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 18,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 18,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 20,
+                "before": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 34
+          },
+          {
+            "at": "2026-12-26 08:50:42",
+            "before": 470505,
+            "after": 475477,
+            "delta": 4972,
+            "changes": [
+              {
+                "slot": 18,
+                "before": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 18,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 18,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 20,
+                "before": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 1
+          },
+          {
+            "at": "2026-12-26 07:55:12",
+            "before": 460865,
+            "after": 470505,
+            "delta": 9640,
+            "changes": [
+              {
+                "slot": 20,
+                "before": null,
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 14
+          },
+          {
+            "at": "2026-12-26 04:04:29",
+            "before": 452210,
+            "after": 460865,
+            "delta": 8655,
+            "changes": [
+              {
+                "slot": 18,
+                "before": null,
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 18,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 6
+          },
+          {
+            "at": "2026-12-19 21:34:37",
+            "before": 445983,
+            "after": 450929,
+            "delta": 4946,
+            "changes": [
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 5
+          }
+        ]
       }
     },
     {
@@ -22086,6 +24788,63 @@
         ],
         "expected": 25,
         "source": "NC 장착 장비 상세 조회"
+      },
+      "nc_gear_history": {
+        "from": "2026-12-14 10:43:26",
+        "events": [
+          {
+            "at": "2026-12-21 00:53:27",
+            "before": 625039,
+            "after": 627833,
+            "delta": 2794,
+            "changes": [
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 1
+          },
+          {
+            "at": "2026-12-20 10:17:15",
+            "before": 608699,
+            "after": 624404,
+            "delta": 15705,
+            "changes": [
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Legend"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 36
+          }
+        ]
       }
     },
     {
@@ -26099,6 +28858,511 @@
         ],
         "expected": 22,
         "source": "NC 장착 장비 상세 조회"
+      },
+      "nc_gear_history": {
+        "from": "2026-12-14 10:43:55",
+        "events": [
+          {
+            "at": "2026-12-26 04:05:26",
+            "before": 339875,
+            "after": 344565,
+            "delta": 4690,
+            "changes": [
+              {
+                "slot": 4,
+                "before": {
+                  "name": "심연의 견갑",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "두르바티의 견갑",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "검은 발톱의 장화",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Legend"
+                },
+                "after": {
+                  "name": "두르바티의 장화",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 12,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 12,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "천상의 계승자 반지",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 13,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 반지",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 13,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "천상의 계승자 반지",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 14,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 반지",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 14,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 9
+          },
+          {
+            "at": "2026-12-21 00:03:37",
+            "before": 334794,
+            "after": 340278,
+            "delta": 5484,
+            "changes": [
+              {
+                "slot": 1,
+                "before": {
+                  "name": "천상의 계승자 권갑",
+                  "level": 11,
+                  "breakthrough": 0,
+                  "slot": 1,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 권갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 1,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 2,
+                "before": {
+                  "name": "누아쿰의 가더",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 2,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "누아쿰의 가더",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 2,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Legend"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "천상의 계승자 목걸이",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 10,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 목걸이",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 10,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 11,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 11,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "타락한 심판관의 망토",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Legend"
+                },
+                "after": {
+                  "name": "임계의 망토",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Legend"
+                }
+              }
+            ],
+            "other_changes": 9
+          },
+          {
+            "at": "2026-12-20 23:08:01",
+            "before": 320851,
+            "after": 334794,
+            "delta": 13943,
+            "changes": [
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Legend"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 8,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Legend"
+                }
+              }
+            ],
+            "other_changes": 13
+          },
+          {
+            "at": "2026-12-19 18:55:09",
+            "before": 313897,
+            "after": 320851,
+            "delta": 6954,
+            "changes": [
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Rare"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Legend"
+                }
+              }
+            ],
+            "other_changes": 22
+          },
+          {
+            "at": "2026-12-19 08:50:11",
+            "before": 305727,
+            "after": 313706,
+            "delta": 7979,
+            "changes": [
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 1,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Rare"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Rare"
+                }
+              }
+            ],
+            "other_changes": 17
+          },
+          {
+            "at": "2026-12-19 07:53:41",
+            "before": 302628,
+            "after": 305727,
+            "delta": 3099,
+            "changes": [
+              {
+                "slot": 9,
+                "before": null,
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 1,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Rare"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "격돌의 룬",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 3,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 13
+          },
+          {
+            "at": "2026-12-18 00:04:35",
+            "before": 295844,
+            "after": 302029,
+            "delta": 6185,
+            "changes": [
+              {
+                "slot": 4,
+                "before": {
+                  "name": "바크론의 견갑",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "심연의 견갑",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 27
+          },
+          {
+            "at": "2026-12-17 00:59:20",
+            "before": 294210,
+            "after": 295844,
+            "delta": 1634,
+            "changes": [
+              {
+                "slot": 3,
+                "before": {
+                  "name": "바카르마의 투구",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "두르바티의 투구",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "타락한 심판관의 각반",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Legend"
+                },
+                "after": {
+                  "name": "두르바티의 각반",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 16
+          },
+          {
+            "at": "2026-12-16 19:30:41",
+            "before": 178577,
+            "after": 281564,
+            "delta": 102987,
+            "changes": [
+              {
+                "slot": 1,
+                "before": {
+                  "name": "천상의 계승자 권갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 1,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 권갑",
+                  "level": 11,
+                  "breakthrough": 0,
+                  "slot": 1,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "천상의 계승자 목걸이",
+                  "level": 3,
+                  "breakthrough": 0,
+                  "slot": 10,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 목걸이",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 10,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 3,
+                  "breakthrough": 0,
+                  "slot": 11,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 11,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 3,
+                  "breakthrough": 0,
+                  "slot": 12,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 귀걸이",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 12,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "천상의 계승자 반지",
+                  "level": 3,
+                  "breakthrough": 0,
+                  "slot": 13,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 반지",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 13,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "천상의 계승자 반지",
+                  "level": 3,
+                  "breakthrough": 0,
+                  "slot": 14,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "천상의 계승자 반지",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 14,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 10
+          }
+        ]
       }
     },
     {
@@ -31087,6 +34351,37 @@
         ],
         "expected": 25,
         "source": "NC 장착 장비 상세 조회"
+      },
+      "nc_gear_history": {
+        "from": "2026-12-14 10:43:11",
+        "events": [
+          {
+            "at": "2026-12-25 05:56:49",
+            "before": 827252,
+            "after": 866178,
+            "delta": 38926,
+            "changes": [
+              {
+                "slot": 7,
+                "before": {
+                  "name": "용암 심장의 장갑",
+                  "level": 20,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 20,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 6
+          }
+        ]
       }
     }
   ],
