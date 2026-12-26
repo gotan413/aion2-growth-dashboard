@@ -342,7 +342,7 @@ function equipGroups(cs){
 function equipBySlot(c){return new Map((c.nc_observation?.gear||[]).map(g=>[g.slot,g]))}
 function equipGrade(g){let grade=g?.grade;return grade?'<span class="gear-grade grade-'+esc(Object.hasOwn(equipmentGrades,grade)?grade:"Unknown")+'">'+esc(equipmentGrades[grade]||grade)+'</span>':""}
 function equipValues(g){return (Number.isFinite(g.level)?"+"+g.level+"강":"강화 미확인")+" · "+(Number.isFinite(g.breakthrough)?g.breakthrough+"돌":"돌파 미확인")}
-function equipText(g){return g?g.name+" ("+equipValues(g)+")":"미착용"}
+function equipText(g){return g?g.name+" ("+(g.grade?(equipmentGrades[g.grade]||g.grade)+" · ":"")+equipValues(g)+")":"미착용"}
 function equipCandidate(c,slot,g){
  if(!c.nc_observation||!Number.isFinite(c.power)||c.power>=500000)return "";
  if(!g)return [18,20,25,26].includes(slot)?"빈 특수 슬롯 · 저가 확보 검토":"";
@@ -370,8 +370,8 @@ function equipHistory(c){
  const data=c.nc_gear_history;
  if(!data)return '<p class="gear-status">NC 장비 변경 이력 생성 대기 · 다음 데이터 게시 후 표시</p>';
  if(!Array.isArray(data.events)||!data.events.length)return '<p class="gear-status">'+esc(data.from||"NC 관측 시작")+' 이후 확인된 장비 변경 없음</p>';
- const label=ch=>!ch.before?"장착":!ch.after?"해제":ch.before.name!==ch.after.name?"교체":((ch.before.level!==ch.after.level&&ch.before.breakthrough!==ch.after.breakthrough)?"강화·돌파":ch.before.level!==ch.after.level?"강화":ch.before.breakthrough!==ch.after.breakthrough?"돌파":"장비 정보 변경");
- return '<p class="gear-status">NC 관측 간 비교 · 최근 '+data.events.length+'건 · 전투력은 전체 변화량이며 개별 장비 기여 아님.</p>'+data.events.map(e=>'<div class="gear-event"><div class="gear-event-title"><strong>'+esc(e.at)+'</strong><b class="'+(e.delta>=0?"green":"negative")+'">'+esc(delta(e.delta))+'</b></div><ul>'+e.changes.map(ch=>'<li><b>'+esc(equipLabel(Number(ch.slot)))+' · '+esc(label(ch))+'</b><span class="gear-diff">'+esc(equipText(ch.before))+' → '+esc(equipText(ch.after))+'</span></li>').join("")+'</ul><small>'+esc(fmt(e.before))+' → '+esc(fmt(e.after))+' 투력'+(e.other_changes?' · 다른 관측 변화 '+e.other_changes+'건':'')+'</small></div>').join("");
+ const label=ch=>!ch.before?"장착":!ch.after?"해제":ch.before.name!==ch.after.name?"교체":ch.before.grade!==ch.after.grade?"등급 변경":((ch.before.level!==ch.after.level&&ch.before.breakthrough!==ch.after.breakthrough)?"강화·돌파 단계 변화":ch.before.level!==ch.after.level?(ch.after.level>ch.before.level?"강화 단계 상승":"강화 단계 하락"):ch.before.breakthrough!==ch.after.breakthrough?(ch.after.breakthrough>ch.before.breakthrough?"돌파 단계 상승":"돌파 단계 하락"):"장비 정보 변경");
+ return '<p class="gear-status">NC 관측 간 비교 · 최근 '+data.events.length+'건 · 전투력은 전체 변화량이며 개별 장비 기여 아님. 동명 장비 교체 여부는 구분 불가.</p>'+data.events.map(e=>'<div class="gear-event"><div class="gear-event-title"><strong>'+esc(e.at)+'</strong><b class="'+(e.delta>=0?"green":"negative")+'">'+esc(delta(e.delta))+'</b></div><ul>'+e.changes.map(ch=>'<li><b>'+esc(equipLabel(Number(ch.slot)))+' · '+esc(label(ch))+'</b><span class="gear-diff">'+esc(equipText(ch.before))+' → '+esc(equipText(ch.after))+'</span></li>').join("")+'</ul><small>'+esc(fmt(e.before))+' → '+esc(fmt(e.after))+' 투력'+(e.other_changes?' · 다른 관측 변화 '+e.other_changes+'건':'')+'</small></div>').join("");
 }
 let equipmentCompareHTML="";
 function renderEquipmentCompare(cs){
