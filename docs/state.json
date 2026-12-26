@@ -3,7 +3,7 @@
     {
       "name": "미아",
       "role": "호법성",
-      "power": 667497,
+      "power": 901012,
       "details": {
         "stats": {
           "공격력": 7852,
@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-26 22:07:50",
+      "updated_after": "2026-12-26 22:55:50",
       "previous_power": 667497,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1027,23 +1027,6 @@
       },
       "tasks": [
         {
-          "id": "m1_special_22_905d30ff6f",
-          "title": "아뮬렛 유지·강화 비교",
-          "act": "격전의 아뮬렛 +2 · 현재 세팅 목적 확인 후 +10 후보",
-          "rank": 6,
-          "mode": "현재 세팅 목적 확인",
-          "desc": "동명/다른 전투 세팅 선택을 확인하고 PvE·PvP 목적에 맞춰 비교. 특정 장비 교체를 지시하지 않음.",
-          "priority": "비교",
-          "phase": "short",
-          "slots": [
-            22
-          ],
-          "slot_notes": {
-            "22": "+10 또는 목적별 세팅 비교"
-          },
-          "source": "https://m.inven.co.kr/webzine/wznews.php?idx=324029"
-        },
-        {
           "id": "m1_special_grade_d6d51993c5",
           "title": "특수 장비 등급 비교",
           "act": "인장1 순례자의 인장 +12 / 0돌 · 인장2 순례자의 인장 +12 / 0돌",
@@ -1080,6 +1063,19 @@
           "source": "https://m.inven.co.kr/webzine/wznews.php?idx=324029"
         },
         {
+          "id": "m1_skill_passive_f1152d6436",
+          "title": "직업 핵심 패시브 목표 비교",
+          "act": "충격 적중 25→32 · 고취의 주문 17→23",
+          "rank": 12,
+          "mode": "보유 재료·유효 옵션 보호",
+          "desc": "직업별 확인된 기존 가이드 목표. 실제 장착·스킬 특화·샤드·아르카나·조율의 동일 효과 중복 없이 검토. 데미지·생존 목적에 따라 우선순위 조정.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [],
+          "slot_notes": {},
+          "source": "https://m.inven.co.kr/board/aion2/6444/2484"
+        },
+        {
           "id": "m1_inner_b1c7d44b23",
           "title": "내실·타이틀·데바니온 점검",
           "act": "주신 스탯 1230 · 타이틀 429/490 · 보유 재료와 미완료 항목 확인",
@@ -1093,54 +1089,12 @@
           "source": null
         },
         {
-          "id": "m1_accessory_transition_608f726ba6",
-          "title": "공격 장신구 영웅 전환 비교",
-          "act": "목걸이 끝없는 혈투의 목걸이 +15 / 3돌 · 귀걸이1 끝없는 혈투의 귀걸이 +15 / 3돌 · 귀걸이2 끝없는 혈투의 귀걸이 +15 / 3돌 · 반지1 끝없는 혈투의 반지 +15 / 3돌 · 반지2 끝없는 혈투의 반지 +15 / 3돌",
-          "rank": 15,
-          "mode": "파밍·교체 견적",
-          "desc": "원정/성역 획득 후보와 현 장비의 강화·돌파·유효 옵션을 함께 비교. 유일 고돌 장비가 영웅 저강화보다 나을 수 있어 등급만으로 즉시 교체하지 않음. 가능한 계승 및 비용 별도 확인.",
-          "priority": "비교",
-          "phase": "short",
-          "slots": [
-            10,
-            11,
-            12,
-            13,
-            14
-          ],
-          "slot_notes": {
-            "10": "현 장비 유지 vs 영웅 교체",
-            "11": "현 장비 유지 vs 영웅 교체",
-            "12": "현 장비 유지 vs 영웅 교체",
-            "13": "현 장비 유지 vs 영웅 교체",
-            "14": "현 장비 유지 vs 영웅 교체"
-          },
-          "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=104668"
-        },
-        {
-          "id": "m1_tune_2_8a3ffbc94d",
-          "title": "가더 공격 조율 검토",
-          "act": "가디언 군단장의 가더 · 부족 피해 증폭",
-          "rank": 17,
-          "mode": "유효 줄 보호·비용 확인",
-          "desc": "검증된 무기·가더 공격 옵션 후보. 조율 가능한 옵션 및 잠금·재료 비용 확인 후 한 줄씩 실측. 기존 핵심 옵션 제거 금지.",
-          "priority": "비교",
-          "phase": "mid",
-          "slots": [
-            2
-          ],
-          "slot_notes": {
-            "2": "공격 조율 부족 옵션 확인"
-          },
-          "source": "https://www.inven.co.kr/board/aion2/6444/2458"
-        },
-        {
-          "id": "m1_armor_transition_a1caf1eb09",
-          "title": "방어구 영웅 전환 비교",
-          "act": "투구 끝없는 혈투의 투구 +10 / 0돌 · 견갑 끝없는 혈투의 견갑 +10 / 0돌 · 흉갑 끝없는 혈투의 흉갑 +10 / 0돌 · 각반 끝없는 혈투의 각반 +10 / 0돌 · 장갑 끝없는 혈투의 장갑 +10 / 0돌 · 장화 끝없는 혈투의 장화 +10 / 0돌 · 망토 끝없는 혈투의 망토 +10 / 0돌",
-          "rank": 18,
-          "mode": "파밍·교체 견적",
-          "desc": "원정/성역 획득 후보와 현 장비의 강화·돌파·유효 옵션을 함께 비교. 유일 고돌 장비가 영웅 저강화보다 나을 수 있어 등급만으로 즉시 교체하지 않음. 가능한 계승 및 비용 별도 확인.",
+          "id": "m1_armor_enhance_94031e195c",
+          "title": "방어구 영웅 강화 비교",
+          "act": "투구 +12→+15 · 견갑 +12→+15 · 흉갑 +12→+15 · 각반 +12→+15 · 장갑 +12→+15 · 장화 +12→+15 · 망토 +12→+15",
+          "rank": 16,
+          "mode": "장기 유지 장비만",
+          "desc": "영웅 장비는 +20 강화가 가능한 장비가 있으며, 이 과제는 교체하지 않을 장비의 중간 목표 비교다. 아이템 레벨별 강화비 계산기와 실제 보유 재료를 확인. 장비별 예외 및 강화 가능 범위 확인.",
           "priority": "비교",
           "phase": "short",
           "slots": [
@@ -1153,28 +1107,15 @@
             19
           ],
           "slot_notes": {
-            "3": "현 장비 유지 vs 영웅 교체",
-            "4": "현 장비 유지 vs 영웅 교체",
-            "5": "현 장비 유지 vs 영웅 교체",
-            "6": "현 장비 유지 vs 영웅 교체",
-            "7": "현 장비 유지 vs 영웅 교체",
-            "8": "현 장비 유지 vs 영웅 교체",
-            "19": "현 장비 유지 vs 영웅 교체"
+            "3": "유지 영웅 +15 비교",
+            "4": "유지 영웅 +15 비교",
+            "5": "유지 영웅 +15 비교",
+            "6": "유지 영웅 +15 비교",
+            "7": "유지 영웅 +15 비교",
+            "8": "유지 영웅 +15 비교",
+            "19": "유지 영웅 +15 비교"
           },
           "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=104668"
-        },
-        {
-          "id": "m1_skill_passive_8df2b43ea9",
-          "title": "직업 핵심 패시브 목표 비교",
-          "act": "바람의 약속 30→36 · 충격 적중 21→32 · 공격 준비 25→29 · 고취의 주문 17→23",
-          "rank": 19,
-          "mode": "보유 재료·유효 옵션 보호",
-          "desc": "직업별 확인된 기존 가이드 목표. 실제 장착·스킬 특화·샤드·아르카나·조율의 동일 효과 중복 없이 검토. 데미지·생존 목적에 따라 우선순위 조정.",
-          "priority": "비교",
-          "phase": "short",
-          "slots": [],
-          "slot_notes": {},
-          "source": "https://m.inven.co.kr/board/aion2/6444/2484"
         },
         {
           "id": "m1_bind_1_81fe234e3d",
@@ -1194,9 +1135,9 @@
           "source": "https://www.inven.co.kr/board/aion2/6444/2458"
         },
         {
-          "id": "m1_bind_2_ef4a28c481",
+          "id": "m1_bind_2_ca5018a1f0",
           "title": "가더 영각 보완 비교",
-          "act": "가디언 군단장의 가더 · 영각 22.3%",
+          "act": "빛나는 응룡왕의 가더 · 영각 87.7%",
           "rank": 20,
           "mode": "재료·비용 확인",
           "desc": "영각 수치가 100% 미만인 현재 장비만 표시. 실제 성장량은 다음 관측으로 확인.",
@@ -1206,7 +1147,7 @@
             2
           ],
           "slot_notes": {
-            "2": "영각 22.3% · 비교"
+            "2": "영각 87.7% · 비교"
           },
           "source": "https://www.inven.co.kr/board/aion2/6444/2458"
         },
@@ -1241,9 +1182,9 @@
           "source": "https://m.inven.co.kr/webzine/wznews.php?idx=323129"
         },
         {
-          "id": "m1_profile_e9bc88c5a1",
+          "id": "m1_profile_08344f4918",
           "title": "날개·펫·만신전 성장 확인",
-          "act": "날개 황혼을 두른 날개 · 펫 달님",
+          "act": "날개 카이시넬의 날개 · 펫 달님",
           "rank": 40,
           "mode": "수동 확인",
           "desc": "장착 이름만 확인된 항목. 보유 효과와 성장 수치 및 비용을 게임 내에서 확인. 임의의 전투력 증가량을 합산하지 않음.",
@@ -1252,6 +1193,25 @@
           "slots": [],
           "slot_notes": {},
           "source": null
+        },
+        {
+          "id": "m1_highbreak_8e4c3cfb0a",
+          "title": "무기·가더 6~7돌 후순위 비교",
+          "act": "무기 빛나는 창룡왕의 법봉 +20 / 5돌 · 가더 빛나는 응룡왕의 가더 +20 / 5돌 · 다음 1단계만 검토",
+          "rank": 80,
+          "mode": "고비용 · 마지막 후보",
+          "desc": "7돌파 확장 이후 추가 재료 수급이 필요. 하위 단계 강화·내실·교체 대비 키나 효율을 실측한 뒤 검토. 기본 경로에 합산하지 않음.",
+          "priority": "비교",
+          "phase": "long",
+          "slots": [
+            1,
+            2
+          ],
+          "slot_notes": {
+            "1": "6~7돌 고비용 후순위",
+            "2": "6~7돌 고비용 후순위"
+          },
+          "source": "https://m.inven.co.kr/webzine/wznews.php?idx=323129"
         }
       ],
       "growth_events": [
@@ -1934,21 +1894,21 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-26 22:07:50",
+        "observed_at": "2026-12-26 22:55:50",
         "name": "미아",
         "role": "호법성",
-        "power": 667497,
+        "power": 901012,
         "stats": {
-          "아이템 레벨": 5694,
+          "아이템 레벨": 6348,
           "주신 스탯": 1230
         },
         "stat_components": {
-          "위력": 298,
+          "위력": 312,
           "민첩": 113,
           "지식": 159,
           "체력": 113,
-          "정확": 234,
-          "의지": 128,
+          "정확": 310,
+          "의지": 110,
           "정의[네자칸]": 55,
           "자유[바이젤]": 118,
           "환상[카이시넬]": 114,
@@ -1959,7 +1919,7 @@
           "지혜[루미엘]": 154,
           "운명[마르쿠탄]": 109,
           "공간[이스라펠]": 98,
-          "아이템레벨": 5694
+          "아이템레벨": 6348
         },
         "gear": [
           {
@@ -1970,60 +1930,60 @@
             "grade": "Epic"
           },
           {
-            "name": "가디언 군단장의 가더",
+            "name": "빛나는 응룡왕의 가더",
             "level": 20,
             "breakthrough": 5,
             "slot": 2,
             "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 흉갑",
-            "level": 10,
+            "name": "용암 심장의 흉갑",
+            "level": 12,
             "breakthrough": 0,
             "slot": 5,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 각반",
-            "level": 10,
+            "name": "용암 심장의 각반",
+            "level": 12,
             "breakthrough": 0,
             "slot": 6,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 투구",
-            "level": 10,
+            "name": "용암 심장의 투구",
+            "level": 12,
             "breakthrough": 0,
             "slot": 3,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 견갑",
-            "level": 10,
+            "name": "용암 심장의 견갑",
+            "level": 12,
             "breakthrough": 0,
             "slot": 4,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 장갑",
-            "level": 10,
+            "name": "해방된 백야의 장갑",
+            "level": 12,
             "breakthrough": 0,
             "slot": 7,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 장화",
-            "level": 10,
+            "name": "해방된 백야의 장화",
+            "level": 12,
             "breakthrough": 0,
             "slot": 8,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 망토",
-            "level": 10,
+            "name": "용암 심장의 망토",
+            "level": 12,
             "breakthrough": 0,
             "slot": 19,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
             "name": "고결의 허리띠",
@@ -2033,39 +1993,39 @@
             "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 목걸이",
-            "level": 15,
-            "breakthrough": 3,
+            "name": "빛나는 응룡왕의 목걸이",
+            "level": 20,
+            "breakthrough": 5,
             "slot": 10,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 귀걸이",
-            "level": 15,
-            "breakthrough": 3,
+            "name": "응룡왕의 귀걸이",
+            "level": 20,
+            "breakthrough": 5,
             "slot": 11,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 귀걸이",
-            "level": 15,
-            "breakthrough": 3,
+            "name": "빛나는 응룡왕의 귀걸이",
+            "level": 20,
+            "breakthrough": 5,
             "slot": 12,
-            "grade": "Unique"
+            "grade": "Epic"
           },
           {
-            "name": "끝없는 혈투의 반지",
-            "level": 15,
-            "breakthrough": 3,
-            "slot": 13,
-            "grade": "Unique"
-          },
-          {
-            "name": "끝없는 혈투의 반지",
-            "level": 15,
-            "breakthrough": 3,
+            "name": "빛나는 응룡왕의 반지",
+            "level": 20,
+            "breakthrough": 5,
             "slot": 14,
-            "grade": "Unique"
+            "grade": "Epic"
+          },
+          {
+            "name": "빛나는 응룡왕의 반지",
+            "level": 20,
+            "breakthrough": 5,
+            "slot": 13,
+            "grade": "Epic"
           },
           {
             "name": "침식된 잔영의 팔찌",
@@ -2110,22 +2070,22 @@
             "grade": "Legend"
           },
           {
-            "name": "전념의 룬",
-            "level": 5,
-            "breakthrough": 0,
-            "slot": 23,
-            "grade": "Special"
-          },
-          {
-            "name": "전념의 룬",
-            "level": 6,
+            "name": "격돌의 룬",
+            "level": 7,
             "breakthrough": 0,
             "slot": 24,
             "grade": "Special"
           },
           {
-            "name": "격전의 아뮬렛",
-            "level": 2,
+            "name": "격돌의 룬",
+            "level": 7,
+            "breakthrough": 0,
+            "slot": 23,
+            "grade": "Special"
+          },
+          {
+            "name": "계시의 아뮬렛",
+            "level": 10,
             "breakthrough": 0,
             "slot": 22,
             "grade": "Epic"
@@ -2212,8 +2172,8 @@
         ],
         "skills": {
           "격파쇄": 20,
-          "백열격": 16,
-          "돌진 격파": 15,
+          "백열격": 17,
+          "돌진 격파": 16,
           "타격쇄": 15,
           "암격쇄": 20,
           "질풍 난무": 16,
@@ -2223,16 +2183,16 @@
           "파동격": 14,
           "회전격": 20,
           "충격 해제": 14,
-          "생명의 축복": 19,
+          "생명의 축복": 17,
           "십자 방어": 6,
           "보호진": 15,
           "고취의 주문": 17,
-          "공격 준비": 25,
-          "충격 적중": 21,
-          "격노의 주문": 6,
-          "대지의 약속": 17,
-          "생존 의지": 10,
-          "바람의 약속": 30,
+          "공격 준비": 31,
+          "충격 적중": 25,
+          "격노의 주문": 5,
+          "대지의 약속": 16,
+          "생존 의지": 9,
+          "바람의 약속": 36,
           "멸화": 0,
           "불패의 진언": 25,
           "집중 방어": 20,
@@ -2261,13 +2221,13 @@
         "title_count": 429,
         "title_total": 490,
         "pet": "달님",
-        "wing": "황혼을 두른 날개",
+        "wing": "카이시넬의 날개",
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-26 10:24:11"
+        "item_details_observed_at": "2026-12-26 22:56:47"
       },
       "nc_series": [
         {
@@ -3297,6 +3257,10 @@
         {
           "at": "2026-12-26 22:07:50",
           "power": 667497
+        },
+        {
+          "at": "2026-12-26 22:55:50",
+          "power": 901012
         }
       ],
       "legacy_tasks": [
@@ -3310,7 +3274,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-26 10:24:11",
+        "observed_at": "2026-12-26 22:56:47",
         "items": [
           {
             "slot": 1,
@@ -3446,40 +3410,46 @@
           {
             "slot": 2,
             "slot_name": "가더",
-            "name": "가디언 군단장의 가더",
+            "name": "빛나는 응룡왕의 가더",
             "level": 20,
             "breakthrough": 5,
             "grade": "Epic",
-            "soul_bind_rate": "22.3",
+            "soul_bind_rate": "87.7",
             "sub_stats": [
               {
                 "id": "STR",
                 "name": "위력",
-                "value": "62",
+                "value": "76",
                 "added": false
               },
               {
                 "id": "CombatSpeed",
                 "name": "전투 속도",
-                "value": "10.3%",
+                "value": "11.9%",
+                "added": false
+              },
+              {
+                "id": "AGI",
+                "name": "정확",
+                "value": "76",
+                "added": false
+              },
+              {
+                "id": "AmplifyAllDamage",
+                "name": "피해 증폭",
+                "value": "4.8%",
                 "added": false
               },
               {
                 "id": "AdditionalHitRate",
                 "name": "다단 히트 적중",
-                "value": "7.7%",
+                "value": "8.5%",
                 "added": false
               },
               {
                 "id": "AmplifyWeaponDamage",
                 "name": "무기 피해 증폭",
-                "value": "11.8%",
-                "added": false
-              },
-              {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "26",
+                "value": "11.7%",
                 "added": false
               }
             ],
@@ -3487,7 +3457,7 @@
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "136",
+                "value": "144",
                 "extra": "350"
               },
               {
@@ -3503,83 +3473,76 @@
                 "extra": "0"
               },
               {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
-                "value": "10%",
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
+                "value": "5%",
                 "extra": "0%"
               }
             ],
             "magic_stones": [
               {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "+10",
-                "grade": "Unique",
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+50",
+                "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "PvPCritical",
-                "name": "PVP 치명타",
-                "value": "+14",
+                "id": "Evasion",
+                "name": "추가 회피",
+                "value": "+7",
                 "grade": "Rare",
                 "slotPos": 1
               },
               {
-                "id": "PvPEvasion",
-                "name": "PVP 회피",
-                "value": "+14",
-                "grade": "Rare",
+                "id": "Block",
+                "name": "막기",
+                "value": "+15",
+                "grade": "Legend",
                 "slotPos": 2
               },
               {
-                "id": "PvPCritical",
-                "name": "PVP 치명타",
-                "value": "+30",
-                "grade": "Unique",
+                "id": "AmplifyFrontBackAttack",
+                "name": "전후방 피해 증폭",
+                "value": "+10",
+                "grade": "Rare",
                 "slotPos": 3
               },
               {
-                "id": "PvPCriticalResist",
-                "name": "PVP 치명타 저항",
-                "value": "+20",
-                "grade": "Legend",
+                "id": "AmplifyFrontBackAttack",
+                "name": "전후방 피해 증폭",
+                "value": "+100",
+                "grade": "Unique",
                 "slotPos": 4
               }
             ],
-            "god_stones": [
-              {
-                "name": "신석: 비다르의 존엄",
-                "grade": "Legend",
-                "desc": "공격 시, 2% 확률로 3초 동안 마비 부여\n효과 발동 쿨타임 : 5초\n동일한 신석을 여러 개 착용 시 한 개의 효과만 적용됩니다.",
-                "slotPos": 0
-              }
-            ]
+            "god_stones": null
           },
           {
             "slot": 5,
             "slot_name": "흉갑",
-            "name": "끝없는 혈투의 흉갑",
-            "level": 10,
+            "name": "용암 심장의 흉갑",
+            "level": 12,
             "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "35.8",
+            "grade": "Epic",
+            "soul_bind_rate": "86.8",
             "sub_stats": [
-              {
-                "id": "HardHit",
-                "name": "강타",
-                "value": "1.3%",
-                "added": false
-              },
               {
                 "id": "AmplifyAllDamage",
                 "name": "피해 증폭",
-                "value": "9.4%",
+                "value": "15.9%",
                 "added": false
               },
               {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "35",
+                "id": "DefenseRatio",
+                "name": "방어력 증가",
+                "value": "3.5%",
+                "added": false
+              },
+              {
+                "id": "HardHit",
+                "name": "강타",
+                "value": "2.1%",
                 "added": false
               }
             ],
@@ -3587,50 +3550,51 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "431",
-                "extra": "250"
+                "value": "632",
+                "extra": "330"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "246",
-                "extra": "200"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
-                "value": "5%",
-                "extra": "0%"
+                "value": "361",
+                "extra": "240"
               }
             ],
             "magic_stones": [
               {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "+8",
-                "grade": "Legend",
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+50",
+                "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "PvPAccuracy",
-                "name": "PVP 명중",
-                "value": "+18",
-                "grade": "Rare",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
+                "grade": "Legend",
                 "slotPos": 1
               },
               {
-                "id": "PvPDamageDefense",
-                "name": "PVP 방어력",
-                "value": "+80",
-                "grade": "Rare",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
                 "slotPos": 2
               },
               {
-                "id": "MPMax",
-                "name": "정신력",
-                "value": "+23",
-                "grade": "Common",
+                "id": "Block",
+                "name": "막기",
+                "value": "+10",
+                "grade": "Rare",
                 "slotPos": 3
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
+                "grade": "Legend",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -3638,28 +3602,34 @@
           {
             "slot": 6,
             "slot_name": "각반",
-            "name": "끝없는 혈투의 각반",
-            "level": 10,
+            "name": "용암 심장의 각반",
+            "level": 12,
             "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "40.7",
+            "grade": "Epic",
+            "soul_bind_rate": "100",
             "sub_stats": [
               {
-                "id": "IronWall",
-                "name": "철벽",
-                "value": "3.5%",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "28",
                 "added": false
               },
               {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "26",
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "5.8%",
                 "added": false
               },
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "23",
+                "id": "DamageRatio",
+                "name": "공격력 증가",
+                "value": "2.4%",
+                "added": false
+              },
+              {
+                "id": "DecreaseDamage",
+                "name": "피해 내성",
+                "value": "13.3%",
                 "added": false
               }
             ],
@@ -3667,50 +3637,51 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "323",
-                "extra": "250"
+                "value": "474",
+                "extra": "330"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "185",
-                "extra": "200"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
-                "value": "5%",
-                "extra": "0%"
+                "value": "271",
+                "extra": "240"
               }
             ],
             "magic_stones": [
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "+9",
-                "grade": "Common",
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+30",
+                "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+4",
-                "grade": "Common",
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "+50",
+                "grade": "Legend",
                 "slotPos": 1
               },
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+16",
-                "grade": "Legend",
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+15",
+                "grade": "Unique",
                 "slotPos": 2
               },
               {
-                "id": "PvPDamageDefense",
-                "name": "PVP 방어력",
-                "value": "+150",
-                "grade": "Legend",
+                "id": "AmplifyCriticalDamage",
+                "name": "치명타 피해 증폭",
+                "value": "+100",
+                "grade": "Unique",
                 "slotPos": 3
+              },
+              {
+                "id": "Block",
+                "name": "막기",
+                "value": "+10",
+                "grade": "Rare",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -3718,28 +3689,28 @@
           {
             "slot": 3,
             "slot_name": "투구",
-            "name": "끝없는 혈투의 투구",
-            "level": 10,
+            "name": "용암 심장의 투구",
+            "level": 12,
             "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "47",
+            "grade": "Epic",
+            "soul_bind_rate": "100",
             "sub_stats": [
-              {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "21",
-                "added": false
-              },
               {
                 "id": "DamageRatio",
                 "name": "공격력 증가",
-                "value": "1.4%",
+                "value": "2.4%",
                 "added": false
               },
               {
-                "id": "IronWall",
-                "name": "철벽",
-                "value": "3.5%",
+                "id": "AmplifyHpHealGet",
+                "name": "받는 치유량",
+                "value": "25.9%",
+                "added": false
+              },
+              {
+                "id": "HardHit",
+                "name": "강타",
+                "value": "2.4%",
                 "added": false
               }
             ],
@@ -3747,50 +3718,51 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "270",
-                "extra": "250"
+                "value": "395",
+                "extra": "330"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "154",
-                "extra": "200"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
-                "value": "5%",
-                "extra": "0%"
+                "value": "226",
+                "extra": "240"
               }
             ],
             "magic_stones": [
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+8",
+                "id": "Block",
+                "name": "막기",
+                "value": "+10",
                 "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "+9",
-                "grade": "Common",
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+15",
+                "grade": "Unique",
                 "slotPos": 1
               },
               {
-                "id": "CriticalResist",
-                "name": "치명타 저항",
-                "value": "+9",
-                "grade": "Rare",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
                 "slotPos": 2
               },
               {
-                "id": "PvPCriticalResist",
-                "name": "PVP 치명타 저항",
-                "value": "+26",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
                 "grade": "Legend",
                 "slotPos": 3
+              },
+              {
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+50",
+                "grade": "Legend",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -3798,34 +3770,28 @@
           {
             "slot": 4,
             "slot_name": "견갑",
-            "name": "끝없는 혈투의 견갑",
-            "level": 10,
+            "name": "용암 심장의 견갑",
+            "level": 12,
             "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "18",
+            "grade": "Epic",
+            "soul_bind_rate": "100",
             "sub_stats": [
               {
-                "id": "WeaponAccuracy",
-                "name": "명중",
+                "id": "AmplifyCriticalDamage",
+                "name": "치명타 피해 증폭",
+                "value": "18.8%",
+                "added": false
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
                 "value": "23",
                 "added": false
               },
               {
-                "id": "AmplifyCriticalDamage",
-                "name": "치명타 피해 증폭",
-                "value": "11.3%",
-                "added": false
-              },
-              {
-                "id": "IronWall",
-                "name": "철벽",
-                "value": "3.3%",
-                "added": false
-              },
-              {
-                "id": "DamageRatio",
-                "name": "공격력 증가",
-                "value": "1.4%",
+                "id": "DefenseRatio",
+                "name": "방어력 증가",
+                "value": "3.5%",
                 "added": false
               }
             ],
@@ -3833,50 +3799,51 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "270",
-                "extra": "250"
+                "value": "395",
+                "extra": "330"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "154",
-                "extra": "200"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
-                "value": "5%",
-                "extra": "0%"
+                "value": "226",
+                "extra": "240"
               }
             ],
             "magic_stones": [
               {
-                "id": "PvPBlock",
-                "name": "PVP 막기",
-                "value": "+18",
+                "id": "AmplifyAllDamage",
+                "name": "피해 증폭",
+                "value": "+10",
                 "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+4",
-                "grade": "Common",
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+7",
+                "grade": "Rare",
                 "slotPos": 1
               },
               {
-                "id": "Accuracy",
-                "name": "추가 명중",
-                "value": "+6",
-                "grade": "Common",
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+50",
+                "grade": "Rare",
                 "slotPos": 2
               },
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+8",
-                "grade": "Rare",
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+100",
+                "grade": "Legend",
                 "slotPos": 3
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -3884,34 +3851,28 @@
           {
             "slot": 7,
             "slot_name": "장갑",
-            "name": "끝없는 혈투의 장갑",
-            "level": 10,
+            "name": "해방된 백야의 장갑",
+            "level": 12,
             "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "24.2",
+            "grade": "Epic",
+            "soul_bind_rate": "100",
             "sub_stats": [
               {
-                "id": "WIS",
-                "name": "의지",
-                "value": "18",
-                "added": false
-              },
-              {
-                "id": "AbnormalResistance",
-                "name": "상태이상 저항",
-                "value": "3.8%",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "23",
                 "added": false
               },
               {
                 "id": "CombatSpeed",
                 "name": "전투 속도",
-                "value": "6.2%",
+                "value": "11.7%",
                 "added": false
               },
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "19",
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "6.4%",
                 "added": false
               }
             ],
@@ -3919,50 +3880,51 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "216",
-                "extra": "250"
+                "value": "399",
+                "extra": "330"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "123",
-                "extra": "200"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
-                "value": "5%",
-                "extra": "0%"
+                "value": "228",
+                "extra": "240"
               }
             ],
             "magic_stones": [
               {
-                "id": "HPMax",
-                "name": "생명력",
-                "value": "+80",
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+7",
                 "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "PvPCriticalResist",
-                "name": "PVP 치명타 저항",
-                "value": "+18",
-                "grade": "Rare",
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+15",
+                "grade": "Unique",
                 "slotPos": 1
               },
               {
                 "id": "MPMax",
                 "name": "정신력",
-                "value": "+65",
+                "value": "+50",
                 "grade": "Legend",
                 "slotPos": 2
               },
               {
-                "id": "PvPCritical",
-                "name": "PVP 치명타",
-                "value": "+26",
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+50",
                 "grade": "Legend",
                 "slotPos": 3
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -3970,28 +3932,28 @@
           {
             "slot": 8,
             "slot_name": "장화",
-            "name": "끝없는 혈투의 장화",
-            "level": 10,
+            "name": "해방된 백야의 장화",
+            "level": 12,
             "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "32.9",
+            "grade": "Epic",
+            "soul_bind_rate": "100",
             "sub_stats": [
               {
-                "id": "IronWall",
-                "name": "철벽",
-                "value": "3.3%",
+                "id": "MoveSpeed",
+                "name": "이동 속도",
+                "value": "29.4%",
                 "added": false
               },
               {
-                "id": "Restoration",
-                "name": "재생",
-                "value": "3.5%",
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "6.4%",
                 "added": false
               },
               {
-                "id": "DefenseRatio",
-                "name": "방어력 증가",
-                "value": "2%",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "23",
                 "added": false
               }
             ],
@@ -3999,50 +3961,51 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "216",
-                "extra": "250"
+                "value": "399",
+                "extra": "330"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "123",
-                "extra": "200"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
-                "value": "5%",
-                "extra": "0%"
+                "value": "228",
+                "extra": "240"
               }
             ],
             "magic_stones": [
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+8",
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+7",
                 "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "PvPAccuracy",
-                "name": "PVP 명중",
-                "value": "+18",
-                "grade": "Rare",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
                 "slotPos": 1
               },
               {
-                "id": "ArmorDefense",
-                "name": "방어력",
-                "value": "+40",
-                "grade": "Rare",
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+10",
+                "grade": "Legend",
                 "slotPos": 2
               },
               {
-                "id": "MPMax",
-                "name": "정신력",
-                "value": "+40",
-                "grade": "Rare",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
                 "slotPos": 3
+              },
+              {
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+7",
+                "grade": "Rare",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -4050,79 +4013,86 @@
           {
             "slot": 19,
             "slot_name": "망토",
-            "name": "끝없는 혈투의 망토",
-            "level": 10,
+            "name": "용암 심장의 망토",
+            "level": 12,
             "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "60.7",
+            "grade": "Epic",
+            "soul_bind_rate": "100",
             "sub_stats": [
               {
-                "id": "DecreaseCriticalDamage",
-                "name": "치명타 피해 내성",
-                "value": "10.7%",
+                "id": "DamageRatio",
+                "name": "공격력 증가",
+                "value": "2.4%",
                 "added": false
               },
               {
-                "id": "CriticalDamageDefense",
-                "name": "치명타 방어력",
-                "value": "83",
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "5.8%",
                 "added": false
               },
               {
-                "id": "Restoration",
-                "name": "재생",
-                "value": "3.6%",
+                "id": "HardHit",
+                "name": "강타",
+                "value": "2.4%",
                 "added": false
+              },
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "20",
+                "added": true
               }
             ],
             "main_stats": [
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "216",
-                "extra": "250"
+                "value": "316",
+                "extra": "330"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "123",
-                "extra": "200"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
-                "value": "5%",
-                "extra": "0%"
+                "value": "181",
+                "extra": "240"
               }
             ],
             "magic_stones": [
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "+9",
-                "grade": "Common",
+                "id": "AmplifyWeaponDamage",
+                "name": "무기 피해 증폭",
+                "value": "+100",
+                "grade": "Unique",
                 "slotPos": 0
               },
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+8",
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+30",
                 "grade": "Rare",
                 "slotPos": 1
               },
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "+2",
-                "grade": "Common",
+                "value": "+5",
+                "grade": "Legend",
                 "slotPos": 2
               },
               {
-                "id": "PvPCriticalResist",
-                "name": "PVP 치명타 저항",
-                "value": "+18",
-                "grade": "Rare",
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+50",
+                "grade": "Legend",
                 "slotPos": 3
+              },
+              {
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+50",
+                "grade": "Legend",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -4174,60 +4144,86 @@
           {
             "slot": 10,
             "slot_name": "목걸이",
-            "name": "끝없는 혈투의 목걸이",
-            "level": 15,
-            "breakthrough": 3,
-            "grade": "Unique",
+            "name": "빛나는 응룡왕의 목걸이",
+            "level": 20,
+            "breakthrough": 5,
+            "grade": "Epic",
             "soul_bind_rate": "100",
-            "sub_stats": null,
+            "sub_stats": [
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "28",
+                "added": false
+              },
+              {
+                "id": "DamageRatio",
+                "name": "공격력 증가",
+                "value": "1.2%",
+                "added": false
+              },
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "31",
+                "added": false
+              }
+            ],
             "main_stats": [
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "88",
-                "extra": "75"
+                "value": "115",
+                "extra": "100"
               },
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "308",
-                "extra": "150"
+                "value": "403",
+                "extra": "200"
               },
               {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
-                "value": "5%",
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
+                "value": "2.5%",
                 "extra": "0%"
               }
             ],
             "magic_stones": [
               {
-                "id": "PvPDamageDefense",
-                "name": "PVP 방어력",
-                "value": "+80",
-                "grade": "Rare",
+                "id": "Critical",
+                "name": "치명타",
+                "value": "+15",
+                "grade": "Unique",
                 "slotPos": 0
               },
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+8",
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+7",
                 "grade": "Rare",
                 "slotPos": 1
               },
               {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+4",
-                "grade": "Common",
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+30",
+                "grade": "Rare",
                 "slotPos": 2
               },
               {
-                "id": "PvPAccuracy",
-                "name": "PVP 명중",
-                "value": "+26",
-                "grade": "Legend",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
                 "slotPos": 3
+              },
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
+                "grade": "Legend",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -4235,60 +4231,86 @@
           {
             "slot": 11,
             "slot_name": "귀걸이1",
-            "name": "끝없는 혈투의 귀걸이",
-            "level": 15,
-            "breakthrough": 3,
-            "grade": "Unique",
+            "name": "응룡왕의 귀걸이",
+            "level": 20,
+            "breakthrough": 5,
+            "grade": "Epic",
             "soul_bind_rate": "100",
-            "sub_stats": null,
+            "sub_stats": [
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "24",
+                "added": false
+              },
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "27",
+                "added": false
+              },
+              {
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "2.4%",
+                "added": false
+              }
+            ],
             "main_stats": [
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "66",
-                "extra": "75"
+                "value": "82",
+                "extra": "100"
               },
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "231",
-                "extra": "150"
+                "value": "286",
+                "extra": "200"
               },
               {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
-                "value": "5%",
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
+                "value": "2.5%",
                 "extra": "0%"
               }
             ],
             "magic_stones": [
               {
-                "id": "PvPCritical",
-                "name": "PVP 치명타",
-                "value": "+12",
-                "grade": "Common",
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+7",
+                "grade": "Rare",
                 "slotPos": 0
+              },
+              {
+                "id": "Evasion",
+                "name": "추가 회피",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 1
+              },
+              {
+                "id": "AmplifyFrontBackAttack",
+                "name": "전후방 피해 증폭",
+                "value": "+100",
+                "grade": "Unique",
+                "slotPos": 2
+              },
+              {
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+100",
+                "grade": "Legend",
+                "slotPos": 3
               },
               {
                 "id": "CriticalResist",
                 "name": "치명타 저항",
-                "value": "+9",
-                "grade": "Rare",
-                "slotPos": 1
-              },
-              {
-                "id": "PvPBlock",
-                "name": "PVP 막기",
-                "value": "+18",
-                "grade": "Rare",
-                "slotPos": 2
-              },
-              {
-                "id": "PvPAccuracy",
-                "name": "PVP 명중",
-                "value": "+12",
-                "grade": "Common",
-                "slotPos": 3
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -4296,77 +4318,28 @@
           {
             "slot": 12,
             "slot_name": "귀걸이2",
-            "name": "끝없는 혈투의 귀걸이",
-            "level": 15,
-            "breakthrough": 3,
-            "grade": "Unique",
-            "soul_bind_rate": "100",
-            "sub_stats": null,
-            "main_stats": [
-              {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "66",
-                "extra": "75"
-              },
-              {
-                "id": "ArmorDefense",
-                "name": "방어력",
-                "value": "231",
-                "extra": "150"
-              },
-              {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
-                "value": "5%",
-                "extra": "0%"
-              }
-            ],
-            "magic_stones": [
-              {
-                "id": "PvPCriticalResist",
-                "name": "PVP 치명타 저항",
-                "value": "+18",
-                "grade": "Rare",
-                "slotPos": 0
-              },
-              {
-                "id": "PvPCritical",
-                "name": "PVP 치명타",
-                "value": "+12",
-                "grade": "Common",
-                "slotPos": 1
-              },
-              {
-                "id": "PvPAddDamage",
-                "name": "PVP 공격력",
-                "value": "+4",
-                "grade": "Common",
-                "slotPos": 2
-              },
-              {
-                "id": "PvPBlock",
-                "name": "PVP 막기",
-                "value": "+18",
-                "grade": "Rare",
-                "slotPos": 3
-              }
-            ],
-            "god_stones": null
-          },
-          {
-            "slot": 13,
-            "slot_name": "반지1",
-            "name": "끝없는 혈투의 반지",
-            "level": 15,
-            "breakthrough": 3,
-            "grade": "Unique",
+            "name": "빛나는 응룡왕의 귀걸이",
+            "level": 20,
+            "breakthrough": 5,
+            "grade": "Epic",
             "soul_bind_rate": "100",
             "sub_stats": [
               {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "28",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "24",
+                "added": false
+              },
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "27",
+                "added": false
+              },
+              {
+                "id": "Perfect",
+                "name": "완벽",
+                "value": "2.4%",
                 "added": false
               }
             ],
@@ -4374,50 +4347,57 @@
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "44",
-                "extra": "75"
+                "value": "86",
+                "extra": "100"
               },
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "154",
-                "extra": "150"
+                "value": "302",
+                "extra": "200"
               },
               {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
-                "value": "5%",
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
+                "value": "2.5%",
                 "extra": "0%"
               }
             ],
             "magic_stones": [
               {
-                "id": "Accuracy",
-                "name": "추가 명중",
-                "value": "+9",
-                "grade": "Rare",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
                 "slotPos": 0
               },
               {
-                "id": "PvPCriticalResist",
-                "name": "PVP 치명타 저항",
-                "value": "+18",
-                "grade": "Rare",
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+160",
+                "grade": "Unique",
                 "slotPos": 1
               },
               {
-                "id": "PvPBlock",
-                "name": "PVP 막기",
-                "value": "+18",
-                "grade": "Rare",
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "+50",
+                "grade": "Legend",
                 "slotPos": 2
               },
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "+13",
-                "grade": "Rare",
+                "id": "MPMax",
+                "name": "정신력",
+                "value": "+80",
+                "grade": "Unique",
                 "slotPos": 3
+              },
+              {
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "+100",
+                "grade": "Unique",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -4425,16 +4405,16 @@
           {
             "slot": 14,
             "slot_name": "반지2",
-            "name": "끝없는 혈투의 반지",
-            "level": 15,
-            "breakthrough": 3,
-            "grade": "Unique",
+            "name": "빛나는 응룡왕의 반지",
+            "level": 20,
+            "breakthrough": 5,
+            "grade": "Epic",
             "soul_bind_rate": "100",
             "sub_stats": [
               {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "28",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "20",
                 "added": false
               }
             ],
@@ -4442,50 +4422,132 @@
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "44",
-                "extra": "75"
+                "value": "58",
+                "extra": "100"
               },
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "154",
-                "extra": "150"
+                "value": "201",
+                "extra": "200"
               },
               {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
-                "value": "5%",
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
+                "value": "2.5%",
                 "extra": "0%"
               }
             ],
             "magic_stones": [
               {
-                "id": "PvPCritical",
-                "name": "PVP 치명타",
-                "value": "+18",
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "+30",
                 "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "PvPAccuracy",
-                "name": "PVP 명중",
-                "value": "+18",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+10",
+                "grade": "Unique",
+                "slotPos": 1
+              },
+              {
+                "id": "Accuracy",
+                "name": "추가 명중",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 2
+              },
+              {
+                "id": "Critical",
+                "name": "치명타",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 3
+              },
+              {
+                "id": "Block",
+                "name": "막기",
+                "value": "+10",
+                "grade": "Rare",
+                "slotPos": 4
+              }
+            ],
+            "god_stones": null
+          },
+          {
+            "slot": 13,
+            "slot_name": "반지1",
+            "name": "빛나는 응룡왕의 반지",
+            "level": 20,
+            "breakthrough": 5,
+            "grade": "Epic",
+            "soul_bind_rate": "100",
+            "sub_stats": [
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "20",
+                "added": false
+              }
+            ],
+            "main_stats": [
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "58",
+                "extra": "100"
+              },
+              {
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "201",
+                "extra": "200"
+              },
+              {
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
+                "value": "2.5%",
+                "extra": "0%"
+              }
+            ],
+            "magic_stones": [
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+15",
+                "grade": "Unique",
+                "slotPos": 0
+              },
+              {
+                "id": "CriticalResist",
+                "name": "치명타 저항",
+                "value": "+7",
                 "grade": "Rare",
                 "slotPos": 1
               },
               {
-                "id": "PvPBlock",
-                "name": "PVP 막기",
-                "value": "+12",
-                "grade": "Common",
+                "id": "AmplifyAllDamage",
+                "name": "피해 증폭",
+                "value": "+100",
+                "grade": "Unique",
                 "slotPos": 2
               },
               {
-                "id": "PvPBlock",
-                "name": "PVP 막기",
-                "value": "+12",
-                "grade": "Common",
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+50",
+                "grade": "Rare",
                 "slotPos": 3
+              },
+              {
+                "id": "Block",
+                "name": "막기",
+                "value": "+20",
+                "grade": "Unique",
+                "slotPos": 4
               }
             ],
             "god_stones": null
@@ -5013,10 +5075,10 @@
             "god_stones": null
           },
           {
-            "slot": 23,
-            "slot_name": "룬1",
-            "name": "전념의 룬",
-            "level": 5,
+            "slot": 24,
+            "slot_name": "룬2",
+            "name": "격돌의 룬",
+            "level": 7,
             "breakthrough": 0,
             "grade": "Special",
             "soul_bind_rate": "100",
@@ -5026,13 +5088,13 @@
                 "id": "CombatSpeed",
                 "name": "전투 속도",
                 "value": "1%",
-                "extra": "0%"
+                "extra": "1%"
               },
               {
                 "id": "DefensePierce",
                 "name": "관통",
                 "value": "100",
-                "extra": "50"
+                "extra": "150"
               },
               {
                 "id": "AdditionalHitRate",
@@ -5041,32 +5103,26 @@
                 "extra": "0%"
               },
               {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
-                "value": "0.5%",
-                "extra": "1.5%"
-              },
-              {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
                 "value": "0.5%",
                 "extra": "2.5%"
               },
               {
-                "id": "PvPAccuracy",
-                "name": "PVP 명중",
-                "value": "0",
-                "extra": "150"
+                "id": "PvEDecreaseDamage",
+                "name": "PVE 피해 내성",
+                "value": "0.5%",
+                "extra": "3.5%"
               }
             ],
             "magic_stones": null,
             "god_stones": null
           },
           {
-            "slot": 24,
-            "slot_name": "룬2",
-            "name": "전념의 룬",
-            "level": 6,
+            "slot": 23,
+            "slot_name": "룬1",
+            "name": "격돌의 룬",
+            "level": 7,
             "breakthrough": 0,
             "grade": "Special",
             "soul_bind_rate": "100",
@@ -5076,13 +5132,13 @@
                 "id": "CombatSpeed",
                 "name": "전투 속도",
                 "value": "1%",
-                "extra": "0%"
+                "extra": "1%"
               },
               {
                 "id": "DefensePierce",
                 "name": "관통",
                 "value": "100",
-                "extra": "100"
+                "extra": "150"
               },
               {
                 "id": "AdditionalHitRate",
@@ -5091,22 +5147,16 @@
                 "extra": "0%"
               },
               {
-                "id": "PvPAmplifyDamage",
-                "name": "PVP 피해 증폭",
+                "id": "PvEAmplifyDamage",
+                "name": "PVE 피해 증폭",
                 "value": "0.5%",
-                "extra": "2%"
+                "extra": "2.5%"
               },
               {
-                "id": "PvPDecreaseDamage",
-                "name": "PVP 피해 내성",
+                "id": "PvEDecreaseDamage",
+                "name": "PVE 피해 내성",
                 "value": "0.5%",
-                "extra": "3%"
-              },
-              {
-                "id": "PvPAccuracy",
-                "name": "PVP 명중",
-                "value": "0",
-                "extra": "200"
+                "extra": "3.5%"
               }
             ],
             "magic_stones": null,
@@ -5115,8 +5165,8 @@
           {
             "slot": 22,
             "slot_name": "아뮬렛",
-            "name": "격전의 아뮬렛",
-            "level": 2,
+            "name": "계시의 아뮬렛",
+            "level": 10,
             "breakthrough": 0,
             "grade": "Epic",
             "soul_bind_rate": "100",
@@ -5126,18 +5176,18 @@
                 "id": "DefensePierce",
                 "name": "관통",
                 "value": "1000",
-                "extra": "60"
+                "extra": "300"
               },
               {
                 "id": "SealStoneAddDamage",
                 "name": "봉혼석 추가 피해",
                 "value": "70",
-                "extra": "6"
+                "extra": "30"
               },
               {
-                "id": "PvPAmplifyWeaponDamage",
-                "name": "PVP 무기 피해 증폭",
-                "value": "25%",
+                "id": "AmplifyWeaponDamage",
+                "name": "무기 피해 증폭",
+                "value": "12.5%",
                 "extra": "0%"
               },
               {
@@ -5213,6 +5263,287 @@
       "nc_gear_history": {
         "from": "2026-12-14 10:43:18",
         "events": [
+          {
+            "at": "2026-12-26 22:55:50",
+            "before": 667497,
+            "after": 901012,
+            "delta": 233515,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "가디언 군단장의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 3,
+                "before": {
+                  "name": "끝없는 혈투의 투구",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 투구",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 3,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 4,
+                "before": {
+                  "name": "끝없는 혈투의 견갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 견갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 5,
+                "before": {
+                  "name": "끝없는 혈투의 흉갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 흉갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 6,
+                "before": {
+                  "name": "끝없는 혈투의 각반",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 각반",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 6,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 7,
+                "before": {
+                  "name": "끝없는 혈투의 장갑",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "해방된 백야의 장갑",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 7,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 8,
+                "before": {
+                  "name": "끝없는 혈투의 장화",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "해방된 백야의 장화",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 8,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 10,
+                "before": {
+                  "name": "끝없는 혈투의 목걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 10,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 목걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 10,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 11,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 11,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 11,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 12,
+                "before": {
+                  "name": "끝없는 혈투의 귀걸이",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 12,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 귀걸이",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 12,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 13,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 13,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 13,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 14,
+                "before": {
+                  "name": "끝없는 혈투의 반지",
+                  "level": 15,
+                  "breakthrough": 3,
+                  "slot": 14,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "빛나는 응룡왕의 반지",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 14,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 19,
+                "before": {
+                  "name": "끝없는 혈투의 망토",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "용암 심장의 망토",
+                  "level": 12,
+                  "breakthrough": 0,
+                  "slot": 19,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "격전의 아뮬렛",
+                  "level": 2,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 10,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 23,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 23,
+                  "grade": "Special"
+                }
+              },
+              {
+                "slot": 24,
+                "before": {
+                  "name": "전념의 룬",
+                  "level": 6,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                },
+                "after": {
+                  "name": "격돌의 룬",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 24,
+                  "grade": "Special"
+                }
+              }
+            ],
+            "other_changes": 49
+          },
           {
             "at": "2026-12-26 10:23:12",
             "before": 901012,
@@ -7789,7 +8120,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2026-12-26 22:08:00",
+      "updated_after": "2026-12-26 22:56:57",
       "previous_power": 483663,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -8804,7 +9135,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-26 22:08:00",
+        "observed_at": "2026-12-26 22:56:57",
         "name": "아이시스",
         "role": "검성",
         "power": 483663,
@@ -9123,7 +9454,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-26 22:08:53"
+        "item_details_observed_at": "2026-12-26 22:57:49"
       },
       "nc_series": [
         {
@@ -10153,6 +10484,10 @@
         {
           "at": "2026-12-26 22:08:00",
           "power": 483663
+        },
+        {
+          "at": "2026-12-26 22:56:57",
+          "power": 483663
         }
       ],
       "legacy_tasks": [
@@ -10240,7 +10575,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-26 22:08:53",
+        "observed_at": "2026-12-26 22:57:49",
         "items": [
           {
             "slot": 1,
@@ -12282,8 +12617,8 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-26 22:08:58",
-      "previous_power": 465460,
+      "updated_after": "2026-12-26 22:57:54",
+      "previous_power": 466657,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -13286,7 +13621,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-26 22:08:58",
+        "observed_at": "2026-12-26 22:57:54",
         "name": "고려은단",
         "role": "치유성",
         "power": 466657,
@@ -13591,7 +13926,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-26 22:09:50"
+        "item_details_observed_at": "2026-12-26 22:58:45"
       },
       "nc_series": [
         {
@@ -14621,6 +14956,10 @@
         {
           "at": "2026-12-26 22:08:58",
           "power": 466657
+        },
+        {
+          "at": "2026-12-26 22:57:54",
+          "power": 466657
         }
       ],
       "legacy_tasks": [
@@ -14739,7 +15078,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-26 22:09:50",
+        "observed_at": "2026-12-26 22:58:45",
         "items": [
           {
             "slot": 1,
@@ -16641,7 +16980,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-26 22:09:55",
+      "updated_after": "2026-12-26 22:58:50",
       "previous_power": 501649,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -17709,7 +18048,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-26 22:09:55",
+        "observed_at": "2026-12-26 22:58:50",
         "name": "히메지마",
         "role": "수호성",
         "power": 501649,
@@ -19057,6 +19396,10 @@
         },
         {
           "at": "2026-12-26 22:09:55",
+          "power": 501649
+        },
+        {
+          "at": "2026-12-26 22:58:50",
           "power": 501649
         }
       ],
@@ -21440,7 +21783,7 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2026-12-26 22:07:55",
+      "updated_after": "2026-12-26 22:56:52",
       "previous_power": 655005,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -22712,7 +23055,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-26 22:07:55",
+        "observed_at": "2026-12-26 22:56:52",
         "name": "올리브영",
         "role": "정령성",
         "power": 655005,
@@ -24074,6 +24417,10 @@
         },
         {
           "at": "2026-12-26 22:07:55",
+          "power": 655005
+        },
+        {
+          "at": "2026-12-26 22:56:52",
           "power": 655005
         }
       ],
@@ -26275,7 +26622,7 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2026-12-26 22:10:00",
+      "updated_after": "2026-12-26 22:58:55",
       "previous_power": 357259,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -27299,7 +27646,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-26 22:10:00",
+        "observed_at": "2026-12-26 22:58:55",
         "name": "안다르",
         "role": "권성",
         "power": 357259,
@@ -27583,7 +27930,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-26 22:10:50"
+        "item_details_observed_at": "2026-12-26 22:59:45"
       },
       "nc_series": [
         {
@@ -28613,6 +28960,10 @@
         {
           "at": "2026-12-26 22:10:00",
           "power": 357259
+        },
+        {
+          "at": "2026-12-26 22:58:55",
+          "power": 357259
         }
       ],
       "legacy_tasks": [
@@ -28715,7 +29066,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-26 22:10:50",
+        "observed_at": "2026-12-26 22:59:45",
         "items": [
           {
             "slot": 1,
@@ -31006,7 +31357,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-26 22:07:46",
+      "updated_after": "2026-12-26 22:55:46",
       "previous_power": 866178,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -32388,7 +32739,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-26 22:07:46",
+        "observed_at": "2026-12-26 22:55:46",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 866178,
@@ -33754,6 +34105,10 @@
         },
         {
           "at": "2026-12-26 22:07:46",
+          "power": 866178
+        },
+        {
+          "at": "2026-12-26 22:55:46",
           "power": 866178
         }
       ],
@@ -35761,15 +36116,15 @@
   "last_cycle": "2026-12-14T10:16:47",
   "running": false,
   "next_run": null,
-  "message": "NC 원본 조회 7/7명 · 장비 상세 3명 확인",
+  "message": "NC 원본 조회 7/7명 · 장비 상세 4명 확인",
   "paused": false,
   "last_attempt_at": "2026-12-14T10:16:49",
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-26 22:10:50",
+  "nc_last_cycle": "2026-12-26 22:59:45",
   "nc_count": 7,
-  "nc_detail_count": 3,
+  "nc_detail_count": 4,
   "target_power": 1000000,
   "milestones": [
     400000,
