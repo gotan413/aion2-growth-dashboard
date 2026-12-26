@@ -46,7 +46,7 @@ def changes(old,new):
         if old.get(field)!=new.get(field):out.append({"kind":field,"target":field,"before":old.get(field),"after":new.get(field)})
     return out
 def tasks(c,n):
-    if n["power"]>=500000:return [{"id":"maintain","title":"500K 주차 완료","desc":"추가 투자 없이 일일·주간 파밍 유지","priority":"완료"}]
+    if n["power"]>=1000000:return [{"id":"maintain","title":"1M 목표 달성","desc":"추가 성장 추천 중단 · 유지 관리","priority":"완료"}]
     t=[]
     def add(i,title,desc,priority="후보"):t.append(dict(id=i,title=title,desc=desc,priority=priority))
     cards=n["cards"]
@@ -86,8 +86,15 @@ def gear_history_only():
     state=json.loads(STATE.read_text(encoding="utf-8"))
     hist=json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {"observations":{},"events":[]}
     publish_gear_history(state,hist)
+    state["target_power"]=1000000
+    state["milestones"]=[400000,500000,700000,850000,1000000]
+    # Rebuild recommendations from cached NC snapshots when UI/goal changes; no network requests.
+    for c in state["characters"]:
+        if c.get("nc_observation"):
+            c["tasks"]=plan(c["nc_observation"],c.get("nc_detail"))
+            c["nc_tasks_current"]=True
     write(STATE,state)
-    print("Updated compact NC equipment history without network requests",flush=True)
+    print("Updated NC equipment history and growth recommendations without network requests",flush=True)
 
 def collect():
     s=json.loads(STATE.read_text(encoding="utf-8"))
@@ -112,7 +119,14 @@ def collect():
             previous_detail=c.get("nc_detail")
             full=os.environ.get("GITHUB_EVENT_NAME")!="schedule" or datetime.now(KST).hour==3
             same_gear=old and old.get("gear")==n["gear"]
-            if full or n["power"]<500000 or not previous_detail or not same_gear:
+            # Active 500K–1M characters need fresh tuning evidence even when equipment is unchanged.
+            # Keep the existing hourly schedule and request pacing; refresh their detail at most every 12h absent changes.
+            try:
+                detail_hours=(datetime.strptime(n["observed_at"],"%Y-%m-%d %H:%M:%S")-datetime.strptime(previous_detail["observed_at"],"%Y-%m-%d %H:%M:%S")).total_seconds()/3600
+            except (TypeError,ValueError,KeyError):
+                detail_hours=float("inf")
+            active_detail_due=500000<=n["power"]<1000000 and detail_hours>=12
+            if full or n["power"]<500000 or active_detail_due or not previous_detail or not same_gear:
                 detail=fetch_details(get,API,p,eq["equipment"]["equipmentList"],now)
                 detail_count+=1
             else:
