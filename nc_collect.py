@@ -58,6 +58,37 @@ def tasks(c,n):
     add("god","주신 스탯 점검","현재 "+str(n["stats"]["주신 스탯"])+" · 무료 내실 후보")
     add("nc_tuning_check","조율·영각 세부값 확인","NC 기본 조회에는 미포함. 과거 조율 기록은 참고만 하고 재조율 전 확인")
     return t
+
+def publish_gear_history(state,hist,limit=15):
+    """Compact NC-only equipment events for the public dashboard; no additional API calls."""
+    obs=hist.get("observations",{})
+    by_name={c["name"]:[] for c in state["characters"]}
+    for event in reversed(hist.get("events",[])):
+        name=event.get("name")
+        if name not in by_name or len(by_name[name])>=limit:continue
+        equipment=[x for x in event.get("changes",[]) if x.get("kind")=="gear"]
+        if not equipment:continue
+        rows=[]
+        for x in equipment:
+            before,after=x.get("before"),x.get("after")
+            try:slot=int(x["target"])
+            except (KeyError,ValueError,TypeError):continue
+            if not (isinstance(before,dict) or isinstance(after,dict)):continue
+            rows.append({"slot":slot,"before":before,"after":after})
+        if not rows:continue
+        by_name[name].append({"at":event["at"],"before":event["before"],"after":event["after"],"delta":event["delta"],"changes":rows,"other_changes":len(event.get("changes",[]))-len(equipment)})
+    for c in state["characters"]:
+        prior=obs.get(c["name"],[])
+        if not prior and not c.get("nc_observation"):continue
+        c["nc_gear_history"]={"from":prior[0].get("observed_at") if prior else c.get("nc_observation",{}).get("observed_at"),"events":by_name[c["name"]]}
+
+def gear_history_only():
+    state=json.loads(STATE.read_text(encoding="utf-8"))
+    hist=json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {"observations":{},"events":[]}
+    publish_gear_history(state,hist)
+    write(STATE,state)
+    print("Updated compact NC equipment history without network requests",flush=True)
+
 def collect():
     s=json.loads(STATE.read_text(encoding="utf-8"))
     if s.get("nc_paused"):
@@ -122,6 +153,9 @@ def collect():
     s["message"]="NC 원본 조회 "+str(count)+"/7명"+(" · 중단: "+error if error else " · 장비 상세 "+str(detail_count)+"명 확인")
     s["paused"]=bool(error)
     s["next_run"]=None
+    publish_gear_history(s,hist)
     write(HISTORY,hist);write(STATE,s)
     print(s["message"],flush=True)
-if __name__=="__main__":collect()
+if __name__=="__main__":
+    if "--gear-history-only" in sys.argv:gear_history_only()
+    else:collect()
