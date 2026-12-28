@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-29 00:06:27",
+      "updated_after": "2026-12-29 01:05:00",
       "previous_power": 908681,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1894,7 +1894,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 00:06:27",
+        "observed_at": "2026-12-29 01:05:00",
         "name": "미아",
         "role": "호법성",
         "power": 908681,
@@ -2227,7 +2227,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-28 12:07:18"
+        "item_details_observed_at": "2026-12-29 01:05:59"
       },
       "nc_series": [
         {
@@ -3429,6 +3429,10 @@
         {
           "at": "2026-12-29 00:06:27",
           "power": 908681
+        },
+        {
+          "at": "2026-12-29 01:05:00",
+          "power": 908681
         }
       ],
       "legacy_tasks": [
@@ -3442,7 +3446,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-28 12:07:18",
+        "observed_at": "2026-12-29 01:05:59",
         "items": [
           {
             "slot": 1,
@@ -8288,7 +8292,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2026-12-29 00:06:37",
+      "updated_after": "2026-12-29 01:06:09",
       "previous_power": 485644,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -9303,7 +9307,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 00:06:37",
+        "observed_at": "2026-12-29 01:06:09",
         "name": "아이시스",
         "role": "검성",
         "power": 485644,
@@ -9622,7 +9626,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-29 00:07:30"
+        "item_details_observed_at": "2026-12-29 01:07:04"
       },
       "nc_series": [
         {
@@ -10824,6 +10828,10 @@
         {
           "at": "2026-12-29 00:06:37",
           "power": 485644
+        },
+        {
+          "at": "2026-12-29 01:06:09",
+          "power": 485644
         }
       ],
       "legacy_tasks": [
@@ -10911,7 +10919,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-29 00:07:30",
+        "observed_at": "2026-12-29 01:07:04",
         "items": [
           {
             "slot": 1,
@@ -12992,7 +13000,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-29 00:07:35",
+      "updated_after": "2026-12-29 01:07:09",
       "previous_power": 466736,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -13987,7 +13995,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 00:07:35",
+        "observed_at": "2026-12-29 01:07:09",
         "name": "고려은단",
         "role": "치유성",
         "power": 466736,
@@ -14306,7 +14314,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-29 00:08:29"
+        "item_details_observed_at": "2026-12-29 01:08:03"
       },
       "nc_series": [
         {
@@ -15508,6 +15516,10 @@
         {
           "at": "2026-12-29 00:07:35",
           "power": 466736
+        },
+        {
+          "at": "2026-12-29 01:07:09",
+          "power": 466736
         }
       ],
       "legacy_tasks": [
@@ -15626,7 +15638,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-29 00:08:29",
+        "observed_at": "2026-12-29 01:08:03",
         "items": [
           {
             "slot": 1,
@@ -17528,7 +17540,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-29 00:08:34",
+      "updated_after": "2026-12-29 01:08:08",
       "previous_power": 502349,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -18596,7 +18608,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 00:08:34",
+        "observed_at": "2026-12-29 01:08:08",
         "name": "히메지마",
         "role": "수호성",
         "power": 502349,
@@ -20116,6 +20128,10 @@
         },
         {
           "at": "2026-12-29 00:08:34",
+          "power": 502349
+        },
+        {
+          "at": "2026-12-29 01:08:08",
           "power": 502349
         }
       ],
@@ -22499,7 +22515,7 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2026-12-29 00:06:32",
+      "updated_after": "2026-12-29 01:06:04",
       "previous_power": 667141,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -23771,7 +23787,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 00:06:32",
+        "observed_at": "2026-12-29 01:06:04",
         "name": "올리브영",
         "role": "정령성",
         "power": 667141,
@@ -25305,6 +25321,10 @@
         },
         {
           "at": "2026-12-29 00:06:32",
+          "power": 667141
+        },
+        {
+          "at": "2026-12-29 01:06:04",
           "power": 667141
         }
       ],
@@ -27207,7 +27227,7 @@
     {
       "name": "안다르",
       "role": "권성",
-      "power": 370479,
+      "power": 377993,
       "details": {
         "stats": {
           "공격력": 1685,
@@ -27561,8 +27581,8 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2026-12-29 00:08:39",
-      "previous_power": 370062,
+      "updated_after": "2026-12-29 01:08:13",
+      "previous_power": 370479,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -28072,7 +28092,7 @@
         {
           "id": "nc_passive",
           "title": "직업 핵심 패시브 보완",
-          "act": "위세 20→36 · 폭주 증폭 20→34 · 충격 적중 18→27",
+          "act": "위세 21→36 · 폭주 증폭 21→34 · 충격 적중 18→27",
           "rank": 13,
           "mode": "보유 재료·교체 시",
           "desc": "2484 클래스별 최종 목표. 500K 필수조건은 아니며 조율·아르카나 중 실제 부족한 원인을 우선 비교.",
@@ -28207,7 +28227,7 @@
         {
           "id": "gate",
           "title": "400K 이후 추가 아르카나",
-          "act": "400K까지 29,521 · 입장 조건 확인",
+          "act": "400K까지 22,007 · 입장 조건 확인",
           "rank": 999,
           "mode": "잠김",
           "desc": "400K 목표를 먼저 달성.",
@@ -28585,12 +28605,12 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 00:08:39",
+        "observed_at": "2026-12-29 01:08:13",
         "name": "안다르",
         "role": "권성",
-        "power": 370479,
+        "power": 377993,
         "stats": {
-          "아이템 레벨": 4028,
+          "아이템 레벨": 4114,
           "주신 스탯": 928
         },
         "stat_components": {
@@ -28610,7 +28630,7 @@
           "지혜[루미엘]": 132,
           "운명[마르쿠탄]": 45,
           "공간[이스라펠]": 86,
-          "아이템레벨": 4028
+          "아이템레벨": 4114
         },
         "gear": [
           {
@@ -28681,7 +28701,7 @@
             "level": 0,
             "breakthrough": 0,
             "slot": 17,
-            "grade": "Legend"
+            "grade": "Unique"
           },
           {
             "name": "천상의 계승자 목걸이",
@@ -28755,7 +28775,7 @@
           },
           {
             "name": "계시의 아뮬렛",
-            "level": 0,
+            "level": 7,
             "breakthrough": 0,
             "slot": 22,
             "grade": "Unique"
@@ -28825,16 +28845,16 @@
           "폭렬권": 24,
           "승천타": 15,
           "충격 해제": 3,
-          "정신 전환": 16,
+          "정신 전환": 17,
           "전선 유지": 9,
-          "정면 돌파": 15,
-          "위세": 20,
-          "폭주 증폭": 20,
+          "정면 돌파": 16,
+          "위세": 21,
+          "폭주 증폭": 21,
           "충격 적중": 18,
-          "충격타": 6,
-          "거대한 분노": 16,
+          "충격타": 8,
+          "거대한 분노": 17,
           "회생의 계약": 4,
-          "경량화": 13,
+          "경량화": 15,
           "공파참": 20,
           "집중 막기": 25,
           "순보": 0,
@@ -28850,17 +28870,17 @@
           "영역 소환": 0
         },
         "deva": {
-          "네자칸": 83,
-          "지켈": 77,
+          "네자칸": 90,
+          "지켈": 88,
           "바이젤": 87,
-          "트리니엘": 67,
+          "트리니엘": 78,
           "루미엘": 61,
           "아리엘": 152,
           "아스펠": 47,
           "마르쿠탄": 152,
           "유스티엘": 152
         },
-        "title_count": 283,
+        "title_count": 301,
         "title_total": 490,
         "pet": "달님",
         "wing": "어둠의 장막 날개",
@@ -28869,7 +28889,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-29 00:09:31"
+        "item_details_observed_at": "2026-12-29 01:09:05"
       },
       "nc_series": [
         {
@@ -30071,6 +30091,10 @@
         {
           "at": "2026-12-29 00:08:39",
           "power": 370479
+        },
+        {
+          "at": "2026-12-29 01:08:13",
+          "power": 377993
         }
       ],
       "legacy_tasks": [
@@ -30173,7 +30197,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-29 00:09:31",
+        "observed_at": "2026-12-29 01:09:05",
         "items": [
           {
             "slot": 1,
@@ -30658,26 +30682,32 @@
             "name": "고결의 허리띠",
             "level": 0,
             "breakthrough": 0,
-            "grade": "Legend",
+            "grade": "Unique",
             "soul_bind_rate": "100",
             "sub_stats": null,
             "main_stats": [
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "200",
+                "value": "500",
                 "extra": "0"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "600",
+                "value": "1100",
                 "extra": "0"
               },
               {
                 "id": "HpPotionRate",
                 "name": "생명력 물약 회복 증가",
-                "value": "20%",
+                "value": "30%",
+                "extra": "0%"
+              },
+              {
+                "id": "Restoration",
+                "name": "재생",
+                "value": "5%",
                 "extra": "0%"
               }
             ],
@@ -31330,7 +31360,7 @@
             "slot": 22,
             "slot_name": "아뮬렛",
             "name": "계시의 아뮬렛",
-            "level": 0,
+            "level": 7,
             "breakthrough": 0,
             "grade": "Unique",
             "soul_bind_rate": "100",
@@ -31340,13 +31370,13 @@
                 "id": "DefensePierce",
                 "name": "관통",
                 "value": "700",
-                "extra": "0"
+                "extra": "210"
               },
               {
                 "id": "SealStoneAddDamage",
                 "name": "봉혼석 추가 피해",
                 "value": "40",
-                "extra": "0"
+                "extra": "21"
               },
               {
                 "id": "AmplifyWeaponDamage",
@@ -31415,6 +31445,49 @@
       "nc_gear_history": {
         "from": "2026-12-14 10:43:55",
         "events": [
+          {
+            "at": "2026-12-29 01:08:13",
+            "before": 370479,
+            "after": 377993,
+            "delta": 7514,
+            "changes": [
+              {
+                "slot": 17,
+                "before": {
+                  "name": "고결의 허리띠",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 17,
+                  "grade": "Legend"
+                },
+                "after": {
+                  "name": "고결의 허리띠",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 17,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 22,
+                "before": {
+                  "name": "계시의 아뮬렛",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "계시의 아뮬렛",
+                  "level": 7,
+                  "breakthrough": 0,
+                  "slot": 22,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 12
+          },
           {
             "at": "2026-12-27 12:06:20",
             "before": 363743,
@@ -32504,7 +32577,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-29 00:06:22",
+      "updated_after": "2026-12-29 01:04:54",
       "previous_power": 867312,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -33886,7 +33959,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 00:06:22",
+        "observed_at": "2026-12-29 01:04:54",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 867312,
@@ -35424,6 +35497,10 @@
         },
         {
           "at": "2026-12-29 00:06:22",
+          "power": 867312
+        },
+        {
+          "at": "2026-12-29 01:04:54",
           "power": 867312
         }
       ],
@@ -37431,15 +37508,15 @@
   "last_cycle": "2026-12-14T10:16:47",
   "running": false,
   "next_run": null,
-  "message": "NC 원본 조회 7/7명 · 장비 상세 3명 확인",
+  "message": "NC 원본 조회 7/7명 · 장비 상세 4명 확인",
   "paused": false,
   "last_attempt_at": "2026-12-14T10:16:49",
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-29 00:09:31",
+  "nc_last_cycle": "2026-12-29 01:09:05",
   "nc_count": 7,
-  "nc_detail_count": 3,
+  "nc_detail_count": 4,
   "target_power": 1000000,
   "milestones": [
     400000,
