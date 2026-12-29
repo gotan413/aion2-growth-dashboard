@@ -24,12 +24,15 @@ def normalize(info,eq,observed_at):
     return {"source":"NC official profile (owner supplied)","observed_at":observed_at,"name":p["characterName"],"role":p["className"],"power":p["combatPower"],
        "stats":{"아이템 레벨":by["ItemLevel"]["value"],"주신 스탯":sum(by[k]["value"] for k in GODS)},
        "stat_components":{x["name"]:x["value"] for x in stat},
+       "item_icons":{str(x["slotPos"]):x["icon"] for x in rows if isinstance(x.get("icon"),str)},
+       "stat_effects":{x["name"]:x.get("statSecondList") for x in stat if isinstance(x.get("statSecondList"),list)},
        "gear":[item(x) for x in rows if x["slotPos"]<41],
        "cards":[item(x) for x in rows if x["slotPos"]>=41],
        "skills":{x["name"]:x["skillLevel"] for x in skills},
        "deva":{x["name"]:x["openNodeCount"] for x in info["daevanion"]["boardList"]},
        "title_count":info["title"]["ownedCount"],"title_total":info["title"]["totalCount"],
        "pet":eq["petwing"]["pet"]["name"],"wing":eq["petwing"]["wing"]["name"],
+       "pet_info":{k:eq["petwing"]["pet"].get(k) for k in ("level","icon")},"wing_info":{k:eq["petwing"]["wing"].get(k) for k in ("enchantLevel","grade","icon")},
        "missing":["개별 장비 조율·영각 실제 값","최종 공격력·피증·무피증·전속·강타","스티그마 샤드"]}
 def apply(state,n):
     c=next(c for c in state["characters"] if c["name"]==n["name"])
