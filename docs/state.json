@@ -3,7 +3,7 @@
     {
       "name": "미아",
       "role": "호법성",
-      "power": 908681,
+      "power": 909506,
       "details": {
         "stats": {
           "공격력": 7852,
@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-29 08:56:28",
+      "updated_after": "2026-12-29 11:07:00",
       "previous_power": 908681,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1894,12 +1894,12 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 08:56:28",
+        "observed_at": "2026-12-29 11:07:00",
         "name": "미아",
         "role": "호법성",
-        "power": 908681,
+        "power": 909506,
         "stats": {
-          "아이템 레벨": 6360,
+          "아이템 레벨": 6364,
           "주신 스탯": 1230
         },
         "stat_components": {
@@ -1919,7 +1919,7 @@
           "지혜[루미엘]": 154,
           "운명[마르쿠탄]": 109,
           "공간[이스라펠]": 98,
-          "아이템레벨": 6360
+          "아이템레벨": 6364
         },
         "gear": [
           {
@@ -3465,6 +3465,10 @@
         {
           "at": "2026-12-29 08:56:28",
           "power": 908681
+        },
+        {
+          "at": "2026-12-29 11:07:00",
+          "power": 909506
         }
       ],
       "legacy_tasks": [
@@ -8324,7 +8328,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2026-12-29 08:56:38",
+      "updated_after": "2026-12-29 11:07:10",
       "previous_power": 485644,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -9339,7 +9343,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 08:56:38",
+        "observed_at": "2026-12-29 11:07:10",
         "name": "아이시스",
         "role": "검성",
         "power": 485644,
@@ -9658,7 +9662,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-29 08:57:32"
+        "item_details_observed_at": "2026-12-29 11:08:03"
       },
       "nc_series": [
         {
@@ -10896,6 +10900,10 @@
         {
           "at": "2026-12-29 08:56:38",
           "power": 485644
+        },
+        {
+          "at": "2026-12-29 11:07:10",
+          "power": 485644
         }
       ],
       "legacy_tasks": [
@@ -10983,7 +10991,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-29 08:57:32",
+        "observed_at": "2026-12-29 11:08:03",
         "items": [
           {
             "slot": 1,
@@ -13064,7 +13072,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-29 08:57:37",
+      "updated_after": "2026-12-29 11:08:07",
       "previous_power": 466736,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -14059,7 +14067,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 08:57:37",
+        "observed_at": "2026-12-29 11:08:07",
         "name": "고려은단",
         "role": "치유성",
         "power": 466736,
@@ -14378,7 +14386,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-29 08:58:31"
+        "item_details_observed_at": "2026-12-29 11:09:00"
       },
       "nc_series": [
         {
@@ -15616,6 +15624,10 @@
         {
           "at": "2026-12-29 08:57:37",
           "power": 466736
+        },
+        {
+          "at": "2026-12-29 11:08:07",
+          "power": 466736
         }
       ],
       "legacy_tasks": [
@@ -15734,7 +15746,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-29 08:58:31",
+        "observed_at": "2026-12-29 11:09:00",
         "items": [
           {
             "slot": 1,
@@ -17285,7 +17297,7 @@
     {
       "name": "히메지마",
       "role": "수호성",
-      "power": 502349,
+      "power": 503371,
       "details": {
         "stats": {
           "공격력": 3318,
@@ -17636,7 +17648,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-29 08:58:36",
+      "updated_after": "2026-12-29 11:09:05",
       "previous_power": 502349,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -18088,9 +18100,9 @@
       },
       "tasks": [
         {
-          "id": "m1_cards_7c63c61451",
+          "id": "m1_cards_1fe1c53e94",
           "title": "보유 아르카나 +5 보완",
-          "act": "수호의 모래시계 +0→+5 · 불굴의 주사위 +0→+5 · 불굴의 등불 +0→+5",
+          "act": "불굴의 주사위 +0→+5 · 불굴의 등불 +0→+5",
           "rank": 2,
           "mode": "보유 재료 우선",
           "desc": "기존 아르카나 세트와 주요 스킬 옵션을 보존. 재연성 및 구매는 별도 판단.",
@@ -18247,9 +18259,9 @@
           "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=104668"
         },
         {
-          "id": "m1_armor_transition_7840367bc1",
+          "id": "m1_armor_transition_17b6de7aad",
           "title": "방어구 영웅 전환 비교",
-          "act": "투구 깨어난 알투라돈의 투구 +5 / 0돌 · 견갑 깨어난 알투라돈의 견갑 +5 / 0돌 · 흉갑 나트하라의 흉갑 +5 / 0돌 · 각반 깨어난 알투라돈의 각반 +5 / 0돌 · 장갑 나트하라의 장갑 +5 / 0돌 · 장화 나트하라의 장화 +5 / 0돌 · 망토 깨어난 알투라돈의 망토 +5 / 0돌",
+          "act": "투구 깨어난 알투라돈의 투구 +5 / 0돌 · 견갑 바실루스의 견갑 +5 / 0돌 · 흉갑 나트하라의 흉갑 +5 / 0돌 · 각반 깨어난 알투라돈의 각반 +5 / 0돌 · 장갑 나트하라의 장갑 +5 / 0돌 · 장화 나트하라의 장화 +5 / 0돌 · 망토 깨어난 알투라돈의 망토 +5 / 0돌",
           "rank": 18,
           "mode": "파밍·교체 견적",
           "desc": "원정/성역 획득 후보와 현 장비의 강화·돌파·유효 옵션을 함께 비교. 유일 고돌 장비가 영웅 저강화보다 나을 수 있어 등급만으로 즉시 교체하지 않음. 가능한 계승 및 비용 별도 확인.",
@@ -18704,12 +18716,12 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 08:58:36",
+        "observed_at": "2026-12-29 11:09:05",
         "name": "히메지마",
         "role": "수호성",
-        "power": 502349,
+        "power": 503371,
         "stats": {
-          "아이템 레벨": 5015,
+          "아이템 레벨": 5023,
           "주신 스탯": 1106
         },
         "stat_components": {
@@ -18729,7 +18741,7 @@
           "지혜[루미엘]": 135,
           "운명[마르쿠탄]": 80,
           "공간[이스라펠]": 86,
-          "아이템레벨": 5015
+          "아이템레벨": 5023
         },
         "gear": [
           {
@@ -18768,7 +18780,7 @@
             "grade": "Unique"
           },
           {
-            "name": "깨어난 알투라돈의 견갑",
+            "name": "바실루스의 견갑",
             "level": 5,
             "breakthrough": 0,
             "slot": 4,
@@ -18946,7 +18958,7 @@
           },
           {
             "name": "수호의 모래시계",
-            "level": 0,
+            "level": 5,
             "breakthrough": 0,
             "slot": 48,
             "grade": "Unique"
@@ -19023,7 +19035,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-29 03:01:33"
+        "item_details_observed_at": "2026-12-29 11:09:57"
       },
       "nc_series": [
         {
@@ -20261,6 +20273,10 @@
         {
           "at": "2026-12-29 08:58:36",
           "power": 502349
+        },
+        {
+          "at": "2026-12-29 11:09:05",
+          "power": 503371
         }
       ],
       "legacy_tasks": [
@@ -20348,7 +20364,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-29 03:01:33",
+        "observed_at": "2026-12-29 11:09:57",
         "items": [
           {
             "slot": 1,
@@ -20719,7 +20735,7 @@
           {
             "slot": 4,
             "slot_name": "견갑",
-            "name": "깨어난 알투라돈의 견갑",
+            "name": "바실루스의 견갑",
             "level": 5,
             "breakthrough": 0,
             "grade": "Unique",
@@ -20728,13 +20744,13 @@
               {
                 "id": "AmplifyCriticalDamage",
                 "name": "치명타 피해 증폭",
-                "value": "14%",
+                "value": "14.4%",
                 "added": false
               },
               {
                 "id": "DamageRatio",
                 "name": "공격력 증가",
-                "value": "1.7%",
+                "value": "1.8%",
                 "added": false
               }
             ],
@@ -20742,43 +20758,43 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "309",
+                "value": "334",
                 "extra": "100"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "177",
+                "value": "191",
                 "extra": "100"
               }
             ],
             "magic_stones": [
               {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "+10",
-                "grade": "Legend",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+4",
+                "grade": "Rare",
                 "slotPos": 0
               },
               {
-                "id": "Accuracy",
-                "name": "추가 명중",
-                "value": "+15",
-                "grade": "Unique",
+                "id": "Critical",
+                "name": "치명타",
+                "value": "+6",
+                "grade": "Common",
                 "slotPos": 1
               },
               {
-                "id": "Accuracy",
-                "name": "추가 명중",
-                "value": "+7",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+4",
                 "grade": "Rare",
                 "slotPos": 2
               },
               {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "+10",
-                "grade": "Legend",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+4",
+                "grade": "Rare",
                 "slotPos": 3
               }
             ],
@@ -21847,6 +21863,32 @@
         "from": "2026-12-14 10:43:48",
         "events": [
           {
+            "at": "2026-12-29 11:09:05",
+            "before": 502349,
+            "after": 503371,
+            "delta": 1022,
+            "changes": [
+              {
+                "slot": 4,
+                "before": {
+                  "name": "깨어난 알투라돈의 견갑",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "바실루스의 견갑",
+                  "level": 5,
+                  "breakthrough": 0,
+                  "slot": 4,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 4
+          },
+          {
             "at": "2026-12-26 18:55:36",
             "before": 501351,
             "after": 501649,
@@ -22115,7 +22157,7 @@
     {
       "name": "올리브영",
       "role": "정령성",
-      "power": 667141,
+      "power": 672728,
       "details": {
         "stats": {
           "공격력": 5677,
@@ -22643,7 +22685,7 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2026-12-29 08:56:33",
+      "updated_after": "2026-12-29 11:07:05",
       "previous_power": 667141,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -23089,19 +23131,6 @@
         "coverage": "확인된 가이드 일부 + 부위별 적용 제안; 슬롯/등급/비용 별도 확인"
       },
       "tasks": [
-        {
-          "id": "m1_cards_8ec6c49ba0",
-          "title": "보유 아르카나 +5 보완",
-          "act": "수호의 열쇠 +0→+5 · 수호의 모래시계 +0→+5 · 불굴의 등불 +0→+5",
-          "rank": 2,
-          "mode": "보유 재료 우선",
-          "desc": "기존 아르카나 세트와 주요 스킬 옵션을 보존. 재연성 및 구매는 별도 판단.",
-          "priority": "비교",
-          "phase": "short",
-          "slots": [],
-          "slot_notes": {},
-          "source": "https://m.inven.co.kr/board/aion2/6444/2484"
-        },
         {
           "id": "m1_special_22_fa4aea29c1",
           "title": "아뮬렛 영웅 +10 비교",
@@ -23915,12 +23944,12 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 08:56:33",
+        "observed_at": "2026-12-29 11:07:05",
         "name": "올리브영",
         "role": "정령성",
-        "power": 667141,
+        "power": 672728,
         "stats": {
-          "아이템 레벨": 5667,
+          "아이템 레벨": 5682,
           "주신 스탯": 1127
         },
         "stat_components": {
@@ -23940,7 +23969,7 @@
           "지혜[루미엘]": 144,
           "운명[마르쿠탄]": 84,
           "공간[이스라펠]": 84,
-          "아이템레벨": 5667
+          "아이템레벨": 5682
         },
         "gear": [
           {
@@ -24164,14 +24193,14 @@
           },
           {
             "name": "수호의 열쇠",
-            "level": 0,
+            "level": 5,
             "breakthrough": 0,
             "slot": 47,
             "grade": "Unique"
           },
           {
             "name": "수호의 모래시계",
-            "level": 0,
+            "level": 5,
             "breakthrough": 0,
             "slot": 48,
             "grade": "Unique"
@@ -24185,7 +24214,7 @@
           },
           {
             "name": "불굴의 등불",
-            "level": 0,
+            "level": 5,
             "breakthrough": 0,
             "slot": 50,
             "grade": "Unique"
@@ -25486,6 +25515,10 @@
         {
           "at": "2026-12-29 08:56:33",
           "power": 667141
+        },
+        {
+          "at": "2026-12-29 11:07:05",
+          "power": 672728
         }
       ],
       "legacy_tasks": [
@@ -27387,7 +27420,7 @@
     {
       "name": "안다르",
       "role": "권성",
-      "power": 379454,
+      "power": 386976,
       "details": {
         "stats": {
           "공격력": 1685,
@@ -27741,8 +27774,8 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2026-12-29 08:58:41",
-      "previous_power": 377993,
+      "updated_after": "2026-12-29 11:10:01",
+      "previous_power": 379454,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -28252,7 +28285,7 @@
         {
           "id": "nc_passive",
           "title": "직업 핵심 패시브 보완",
-          "act": "위세 21→36 · 폭주 증폭 21→34 · 충격 적중 18→27",
+          "act": "위세 21→36 · 폭주 증폭 22→34 · 충격 적중 18→27",
           "rank": 13,
           "mode": "보유 재료·교체 시",
           "desc": "2484 클래스별 최종 목표. 500K 필수조건은 아니며 조율·아르카나 중 실제 부족한 원인을 우선 비교.",
@@ -28306,7 +28339,7 @@
         {
           "id": "nc_empty_special",
           "title": "빈 특수 장비 슬롯 확인",
-          "act": "브로치2 / 인장1 / 인장2",
+          "act": "인장1 / 인장2",
           "rank": 28,
           "mode": "파밍·가격 비교",
           "desc": "직접 제작/파밍과 거래소 가격 비교. 세공 선투자 금지.",
@@ -28387,7 +28420,7 @@
         {
           "id": "gate",
           "title": "400K 이후 추가 아르카나",
-          "act": "400K까지 20,546 · 입장 조건 확인",
+          "act": "400K까지 13,024 · 입장 조건 확인",
           "rank": 999,
           "mode": "잠김",
           "desc": "400K 목표를 먼저 달성.",
@@ -28765,12 +28798,12 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 08:58:41",
+        "observed_at": "2026-12-29 11:10:01",
         "name": "안다르",
         "role": "권성",
-        "power": 379454,
+        "power": 386976,
         "stats": {
-          "아이템 레벨": 4146,
+          "아이템 레벨": 4308,
           "주신 스탯": 928
         },
         "stat_components": {
@@ -28778,7 +28811,7 @@
           "민첩": 113,
           "지식": 159,
           "체력": 64,
-          "정확": 65,
+          "정확": 88,
           "의지": 144,
           "정의[네자칸]": 54,
           "자유[바이젤]": 76,
@@ -28790,7 +28823,7 @@
           "지혜[루미엘]": 132,
           "운명[마르쿠탄]": 45,
           "공간[이스라펠]": 86,
-          "아이템레벨": 4146
+          "아이템레벨": 4308
         },
         "gear": [
           {
@@ -28913,6 +28946,13 @@
             "grade": "Unique"
           },
           {
+            "name": "칼드릭스의 브로치",
+            "level": 0,
+            "breakthrough": 0,
+            "slot": 20,
+            "grade": "Unique"
+          },
+          {
             "name": "순례자의 브로치",
             "level": 12,
             "breakthrough": 0,
@@ -29000,20 +29040,20 @@
           "연환권": 18,
           "태풍 연타": 15,
           "회전각": 16,
-          "지면 강타": 16,
+          "지면 강타": 17,
           "철산고": 15,
           "폭렬권": 24,
           "승천타": 15,
-          "충격 해제": 3,
+          "충격 해제": 5,
           "정신 전환": 17,
           "전선 유지": 9,
           "정면 돌파": 16,
           "위세": 21,
-          "폭주 증폭": 21,
+          "폭주 증폭": 22,
           "충격 적중": 18,
           "충격타": 8,
           "거대한 분노": 17,
-          "회생의 계약": 4,
+          "회생의 계약": 5,
           "경량화": 15,
           "공파참": 20,
           "집중 막기": 25,
@@ -29030,10 +29070,10 @@
           "영역 소환": 0
         },
         "deva": {
-          "네자칸": 90,
-          "지켈": 88,
-          "바이젤": 96,
-          "트리니엘": 78,
+          "네자칸": 94,
+          "지켈": 93,
+          "바이젤": 100,
+          "트리니엘": 92,
           "루미엘": 68,
           "아리엘": 152,
           "아스펠": 47,
@@ -29049,7 +29089,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-29 08:59:33"
+        "item_details_observed_at": "2026-12-29 11:10:54"
       },
       "nc_series": [
         {
@@ -30287,6 +30327,10 @@
         {
           "at": "2026-12-29 08:58:41",
           "power": 379454
+        },
+        {
+          "at": "2026-12-29 11:10:01",
+          "power": 386976
         }
       ],
       "legacy_tasks": [
@@ -30389,7 +30433,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-29 08:59:33",
+        "observed_at": "2026-12-29 11:10:54",
         "items": [
           {
             "slot": 1,
@@ -31413,6 +31457,57 @@
             "god_stones": null
           },
           {
+            "slot": 20,
+            "slot_name": "브로치2",
+            "name": "칼드릭스의 브로치",
+            "level": 0,
+            "breakthrough": 0,
+            "grade": "Unique",
+            "soul_bind_rate": "23.1",
+            "sub_stats": [
+              {
+                "id": "WeaponAccuracy",
+                "name": "명중",
+                "value": "22",
+                "added": false
+              },
+              {
+                "id": "BlockPierce",
+                "name": "막기 관통",
+                "value": "22",
+                "added": false
+              },
+              {
+                "id": "AGI",
+                "name": "정확",
+                "value": "23",
+                "added": false
+              },
+              {
+                "id": "Block",
+                "name": "막기",
+                "value": "17",
+                "added": false
+              }
+            ],
+            "main_stats": [
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "85",
+                "extra": "0"
+              },
+              {
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "297",
+                "extra": "0"
+              }
+            ],
+            "magic_stones": null,
+            "god_stones": null
+          },
+          {
             "slot": 18,
             "slot_name": "브로치1",
             "name": "순례자의 브로치",
@@ -31631,12 +31726,32 @@
             "god_stones": null
           }
         ],
-        "expected": 22,
+        "expected": 23,
         "source": "NC 장착 장비 상세 조회"
       },
       "nc_gear_history": {
         "from": "2026-12-14 10:43:55",
         "events": [
+          {
+            "at": "2026-12-29 11:10:01",
+            "before": 379454,
+            "after": 386976,
+            "delta": 7522,
+            "changes": [
+              {
+                "slot": 20,
+                "before": null,
+                "after": {
+                  "name": "칼드릭스의 브로치",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 20,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 12
+          },
           {
             "at": "2026-12-29 08:58:41",
             "before": 377993,
@@ -32795,7 +32910,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-29 08:55:23",
+      "updated_after": "2026-12-29 11:06:56",
       "previous_power": 867312,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -34177,7 +34292,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-29 08:55:23",
+        "observed_at": "2026-12-29 11:06:56",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 867312,
@@ -35751,6 +35866,10 @@
         },
         {
           "at": "2026-12-29 08:55:23",
+          "power": 867312
+        },
+        {
+          "at": "2026-12-29 11:06:56",
           "power": 867312
         }
       ],
@@ -37764,7 +37883,7 @@
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-29 08:59:33",
+  "nc_last_cycle": "2026-12-29 11:10:54",
   "nc_count": 7,
   "nc_detail_count": 4,
   "target_power": 1000000,
