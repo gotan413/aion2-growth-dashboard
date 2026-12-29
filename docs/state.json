@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-30 04:15:17",
+      "updated_after": "2026-12-30 05:06:32",
       "previous_power": 906952,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1894,7 +1894,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-30 04:15:17",
+        "observed_at": "2026-12-30 05:06:32",
         "name": "미아",
         "role": "호법성",
         "power": 906952,
@@ -1920,6 +1920,106 @@
           "운명[마르쿠탄]": 109,
           "공간[이스라펠]": 98,
           "아이템레벨": 6364
+        },
+        "item_icons": {
+          "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0117_T05.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_011.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Torso.png",
+          "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Pants.png",
+          "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png",
+          "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Shoulder.png",
+          "7": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Gloves.png",
+          "8": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Boots.png",
+          "19": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png",
+          "17": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png",
+          "10": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0025.png",
+          "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0025.png",
+          "12": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0025.png",
+          "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0025.png",
+          "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0025.png",
+          "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png",
+          "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "25": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png",
+          "26": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png",
+          "24": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "22": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png",
+          "9": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png",
+          "41": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
+          "42": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
+          "43": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+          "44": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+          "45": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
+          "46": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+          "47": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png",
+          "48": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png",
+          "49": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png",
+          "50": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        },
+        "stat_effects": {
+          "위력": [
+            "공격력 증가 +31.2%"
+          ],
+          "민첩": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ],
+          "지식": [
+            "상태이상 적중 +15.9%"
+          ],
+          "체력": [
+            "생명력 증가 +11.3%"
+          ],
+          "정확": [
+            "명중 증가 +31%",
+            "치명타 증가 +31%"
+          ],
+          "의지": [
+            "상태이상 저항 +11%"
+          ],
+          "정의[네자칸]": [
+            "방어력 증가 +5.5%",
+            "완벽 +5.5%"
+          ],
+          "자유[바이젤]": [
+            "명중 증가 +11.8%",
+            "회피 증가 +11.8%"
+          ],
+          "환상[카이시넬]": [
+            "재시전 시간 -11.4%",
+            "철벽 관통 +11.4%"
+          ],
+          "생명[유스티엘]": [
+            "생명력 증가 +8.9%",
+            "재생 +8.9%"
+          ],
+          "시간[시엘]": [
+            "전투 속도 +17%",
+            "강타 저항 +17%"
+          ],
+          "파괴[지켈]": [
+            "공격력 증가 +17.5%",
+            "완벽 저항 +17.5%"
+          ],
+          "죽음[트리니엘]": [
+            "치명타 증가 +14.8%",
+            "재생 관통 +14.8%"
+          ],
+          "지혜[루미엘]": [
+            "정신력 소모량 -15.4%",
+            "강타 +15.4%"
+          ],
+          "운명[마르쿠탄]": [
+            "정신력 증가 +10.9%",
+            "철벽 +10.9%"
+          ],
+          "공간[이스라펠]": [
+            "이동 속도 +9.8%",
+            "막기 증가 +9.8%"
+          ]
         },
         "gear": [
           {
@@ -2222,6 +2322,15 @@
         "title_total": 490,
         "pet": "달님",
         "wing": "카이시넬의 날개",
+        "pet_info": {
+          "level": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Pajama_01.png"
+        },
+        "wing_info": {
+          "enchantLevel": 0,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_039.png"
+        },
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
@@ -3516,6 +3625,10 @@
         },
         {
           "at": "2026-12-30 04:15:17",
+          "power": 906952
+        },
+        {
+          "at": "2026-12-30 05:06:32",
           "power": 906952
         }
       ],
@@ -8376,7 +8489,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2026-12-30 04:15:26",
+      "updated_after": "2026-12-30 05:06:42",
       "previous_power": 486743,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -9391,7 +9504,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-30 04:15:26",
+        "observed_at": "2026-12-30 05:06:42",
         "name": "아이시스",
         "role": "검성",
         "power": 486743,
@@ -9417,6 +9530,104 @@
           "운명[마르쿠탄]": 83,
           "공간[이스라펠]": 84,
           "아이템레벨": 4879
+        },
+        "item_icons": {
+          "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GS_0115_T05.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_BlueBreathIsle.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Torso.png",
+          "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Pants.png",
+          "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Helmet.png",
+          "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Shoulder.png",
+          "7": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Gloves.png",
+          "8": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Boots.png",
+          "19": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Cape.png",
+          "17": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
+          "10": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Beads_03.png",
+          "12": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png",
+          "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0043.png",
+          "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png",
+          "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png",
+          "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png",
+          "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "24": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "22": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png",
+          "9": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png",
+          "41": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
+          "42": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
+          "43": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+          "44": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+          "45": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
+          "46": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+          "47": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png",
+          "48": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png",
+          "49": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png",
+          "50": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        },
+        "stat_effects": {
+          "위력": [
+            "공격력 증가 +27.1%"
+          ],
+          "민첩": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ],
+          "지식": [
+            "상태이상 적중 +15.9%"
+          ],
+          "체력": [
+            "생명력 증가 +5.5%"
+          ],
+          "정확": [
+            "명중 증가 +19.1%",
+            "치명타 증가 +19.1%"
+          ],
+          "의지": [
+            "상태이상 저항 +11%"
+          ],
+          "정의[네자칸]": [
+            "방어력 증가 +8%",
+            "완벽 +8%"
+          ],
+          "자유[바이젤]": [
+            "명중 증가 +10.6%",
+            "회피 증가 +10.6%"
+          ],
+          "환상[카이시넬]": [
+            "재시전 시간 -6.1%",
+            "철벽 관통 +6.1%"
+          ],
+          "생명[유스티엘]": [
+            "생명력 증가 +8.4%",
+            "재생 +8.4%"
+          ],
+          "시간[시엘]": [
+            "전투 속도 +15.7%",
+            "강타 저항 +15.7%"
+          ],
+          "파괴[지켈]": [
+            "공격력 증가 +16.2%",
+            "완벽 저항 +16.2%"
+          ],
+          "죽음[트리니엘]": [
+            "치명타 증가 +12.6%",
+            "재생 관통 +12.6%"
+          ],
+          "지혜[루미엘]": [
+            "정신력 소모량 -9.6%",
+            "강타 +9.6%"
+          ],
+          "운명[마르쿠탄]": [
+            "정신력 증가 +8.3%",
+            "철벽 +8.3%"
+          ],
+          "공간[이스라펠]": [
+            "이동 속도 +8.4%",
+            "막기 증가 +8.4%"
+          ]
         },
         "gear": [
           {
@@ -9705,12 +9916,21 @@
         "title_total": 490,
         "pet": "달님",
         "wing": "아크 데바의 태동하는 날개",
+        "pet_info": {
+          "level": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Pajama_01.png"
+        },
+        "wing_info": {
+          "enchantLevel": 0,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_037.png"
+        },
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-30 04:16:20"
+        "item_details_observed_at": "2026-12-30 05:07:36"
       },
       "nc_series": [
         {
@@ -11000,6 +11220,10 @@
         {
           "at": "2026-12-30 04:15:26",
           "power": 486743
+        },
+        {
+          "at": "2026-12-30 05:06:42",
+          "power": 486743
         }
       ],
       "legacy_tasks": [
@@ -11087,7 +11311,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-30 04:16:20",
+        "observed_at": "2026-12-30 05:07:36",
         "items": [
           {
             "slot": 1,
@@ -13199,7 +13423,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-30 04:16:25",
+      "updated_after": "2026-12-30 05:07:41",
       "previous_power": 473779,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -14194,7 +14418,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-30 04:16:25",
+        "observed_at": "2026-12-30 05:07:41",
         "name": "고려은단",
         "role": "치유성",
         "power": 473779,
@@ -14220,6 +14444,104 @@
           "운명[마르쿠탄]": 77,
           "공간[이스라펠]": 94,
           "아이템레벨": 4875
+        },
+        "item_icons": {
+          "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MA_0115_T05.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_009.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Torso.png",
+          "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Pants.png",
+          "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Helmet.png",
+          "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Shoulder.png",
+          "7": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Gloves.png",
+          "8": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Boots.png",
+          "19": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Cape.png",
+          "17": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
+          "10": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Beads_03.png",
+          "12": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png",
+          "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png",
+          "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png",
+          "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
+          "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
+          "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "24": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "22": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
+          "9": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png",
+          "41": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
+          "42": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
+          "43": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+          "44": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+          "45": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
+          "46": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+          "47": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png",
+          "48": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png",
+          "49": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png",
+          "50": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        },
+        "stat_effects": {
+          "위력": [
+            "공격력 증가 +26.6%"
+          ],
+          "민첩": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ],
+          "지식": [
+            "상태이상 적중 +15.9%"
+          ],
+          "체력": [
+            "생명력 증가 +5.5%"
+          ],
+          "정확": [
+            "명중 증가 +12.3%",
+            "치명타 증가 +12.3%"
+          ],
+          "의지": [
+            "상태이상 저항 +11%"
+          ],
+          "정의[네자칸]": [
+            "방어력 증가 +11.8%",
+            "완벽 +11.8%"
+          ],
+          "자유[바이젤]": [
+            "명중 증가 +6.4%",
+            "회피 증가 +6.4%"
+          ],
+          "환상[카이시넬]": [
+            "재시전 시간 -9.5%",
+            "철벽 관통 +9.5%"
+          ],
+          "생명[유스티엘]": [
+            "생명력 증가 +8.4%",
+            "재생 +8.4%"
+          ],
+          "시간[시엘]": [
+            "전투 속도 +16.1%",
+            "강타 저항 +16.1%"
+          ],
+          "파괴[지켈]": [
+            "공격력 증가 +16.8%",
+            "완벽 저항 +16.8%"
+          ],
+          "죽음[트리니엘]": [
+            "치명타 증가 +9.4%",
+            "재생 관통 +9.4%"
+          ],
+          "지혜[루미엘]": [
+            "정신력 소모량 -13.6%",
+            "강타 +13.6%"
+          ],
+          "운명[마르쿠탄]": [
+            "정신력 증가 +7.7%",
+            "철벽 +7.7%"
+          ],
+          "공간[이스라펠]": [
+            "이동 속도 +9.4%",
+            "막기 증가 +9.4%"
+          ]
         },
         "gear": [
           {
@@ -14508,12 +14830,21 @@
         "title_total": 490,
         "pet": "푸른 불꽃 구미호",
         "wing": "드라마타 둥지의 날개",
+        "pet_info": {
+          "level": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Gumiho_01.png"
+        },
+        "wing_info": {
+          "enchantLevel": 0,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_007A.png"
+        },
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-30 04:17:19"
+        "item_details_observed_at": "2026-12-30 05:08:35"
       },
       "nc_series": [
         {
@@ -15803,6 +16134,10 @@
         {
           "at": "2026-12-30 04:16:25",
           "power": 473779
+        },
+        {
+          "at": "2026-12-30 05:07:41",
+          "power": 473779
         }
       ],
       "legacy_tasks": [
@@ -15921,7 +16256,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-30 04:17:19",
+        "observed_at": "2026-12-30 05:08:35",
         "items": [
           {
             "slot": 1,
@@ -17866,7 +18201,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2026-12-30 04:17:24",
+      "updated_after": "2026-12-30 05:08:40",
       "previous_power": 503371,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -18934,7 +19269,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-30 04:17:24",
+        "observed_at": "2026-12-30 05:08:40",
         "name": "히메지마",
         "role": "수호성",
         "power": 503371,
@@ -18960,6 +19295,104 @@
           "운명[마르쿠탄]": 80,
           "공간[이스라펠]": 86,
           "아이템레벨": 5023
+        },
+        "item_icons": {
+          "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_SW_0116_T05.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Torso.png",
+          "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Pants.png",
+          "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Helmet.png",
+          "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Shoulder.png",
+          "7": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Gloves.png",
+          "8": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Boots.png",
+          "19": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Cape.png",
+          "17": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
+          "10": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0043.png",
+          "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png",
+          "12": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png",
+          "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png",
+          "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
+          "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
+          "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "24": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "22": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png",
+          "9": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png",
+          "41": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
+          "42": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
+          "43": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+          "44": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+          "45": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
+          "46": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+          "47": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png",
+          "48": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png",
+          "49": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png",
+          "50": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        },
+        "stat_effects": {
+          "위력": [
+            "공격력 증가 +26.8%"
+          ],
+          "민첩": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ],
+          "지식": [
+            "상태이상 적중 +15.9%"
+          ],
+          "체력": [
+            "생명력 증가 +5.5%"
+          ],
+          "정확": [
+            "명중 증가 +12.3%",
+            "치명타 증가 +12.3%"
+          ],
+          "의지": [
+            "상태이상 저항 +11%"
+          ],
+          "정의[네자칸]": [
+            "방어력 증가 +11.8%",
+            "완벽 +11.8%"
+          ],
+          "자유[바이젤]": [
+            "명중 증가 +7.6%",
+            "회피 증가 +7.6%"
+          ],
+          "환상[카이시넬]": [
+            "재시전 시간 -9.4%",
+            "철벽 관통 +9.4%"
+          ],
+          "생명[유스티엘]": [
+            "생명력 증가 +8%",
+            "재생 +8%"
+          ],
+          "시간[시엘]": [
+            "전투 속도 +16.3%",
+            "강타 저항 +16.3%"
+          ],
+          "파괴[지켈]": [
+            "공격력 증가 +16.8%",
+            "완벽 저항 +16.8%"
+          ],
+          "죽음[트리니엘]": [
+            "치명타 증가 +10.6%",
+            "재생 관통 +10.6%"
+          ],
+          "지혜[루미엘]": [
+            "정신력 소모량 -13.5%",
+            "강타 +13.5%"
+          ],
+          "운명[마르쿠탄]": [
+            "정신력 증가 +8%",
+            "철벽 +8%"
+          ],
+          "공간[이스라펠]": [
+            "이동 속도 +8.6%",
+            "막기 증가 +8.6%"
+          ]
         },
         "gear": [
           {
@@ -19248,6 +19681,15 @@
         "title_total": 490,
         "pet": "날쌘 루기",
         "wing": "아크 데바의 태동하는 날개",
+        "pet_info": {
+          "level": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ShugoBeast_01.png"
+        },
+        "wing_info": {
+          "enchantLevel": 0,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_037.png"
+        },
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
@@ -20542,6 +20984,10 @@
         },
         {
           "at": "2026-12-30 04:17:24",
+          "power": 503371
+        },
+        {
+          "at": "2026-12-30 05:08:40",
           "power": 503371
         }
       ],
@@ -22951,7 +23397,7 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2026-12-30 04:15:21",
+      "updated_after": "2026-12-30 05:06:37",
       "previous_power": 685434,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -24210,7 +24656,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-30 04:15:21",
+        "observed_at": "2026-12-30 05:06:37",
         "name": "올리브영",
         "role": "정령성",
         "power": 685434,
@@ -24236,6 +24682,106 @@
           "운명[마르쿠탄]": 84,
           "공간[이스라펠]": 84,
           "아이템레벨": 5708
+        },
+        "item_icons": {
+          "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_Dream_01.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_ErosionPurifier.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Torso.png",
+          "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Pants.png",
+          "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Zikel_01_Helmet.png",
+          "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Shoulder.png",
+          "7": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Zikel_01_Gloves.png",
+          "8": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Zikel_01_Boots.png",
+          "19": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Cape.png",
+          "17": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
+          "10": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0015.png",
+          "12": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0015.png",
+          "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png",
+          "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0015.png",
+          "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png",
+          "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
+          "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "26": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_r_001.png",
+          "25": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_r_001.png",
+          "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "24": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "22": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
+          "9": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png",
+          "41": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
+          "42": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
+          "43": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+          "44": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+          "45": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
+          "46": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+          "47": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png",
+          "48": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png",
+          "49": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png",
+          "50": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        },
+        "stat_effects": {
+          "위력": [
+            "공격력 증가 +30.1%"
+          ],
+          "민첩": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ],
+          "지식": [
+            "상태이상 적중 +15.9%"
+          ],
+          "체력": [
+            "생명력 증가 +5.5%"
+          ],
+          "정확": [
+            "명중 증가 +29.9%",
+            "치명타 증가 +29.9%"
+          ],
+          "의지": [
+            "상태이상 저항 +11%"
+          ],
+          "정의[네자칸]": [
+            "방어력 증가 +11.9%",
+            "완벽 +11.9%"
+          ],
+          "자유[바이젤]": [
+            "명중 증가 +6.4%",
+            "회피 증가 +6.4%"
+          ],
+          "환상[카이시넬]": [
+            "재시전 시간 -11.5%",
+            "철벽 관통 +11.5%"
+          ],
+          "생명[유스티엘]": [
+            "생명력 증가 +8.4%",
+            "재생 +8.4%"
+          ],
+          "시간[시엘]": [
+            "전투 속도 +16.4%",
+            "강타 저항 +16.4%"
+          ],
+          "파괴[지켈]": [
+            "공격력 증가 +16.9%",
+            "완벽 저항 +16.9%"
+          ],
+          "죽음[트리니엘]": [
+            "치명타 증가 +10.4%",
+            "재생 관통 +10.4%"
+          ],
+          "지혜[루미엘]": [
+            "정신력 소모량 -14.5%",
+            "강타 +14.5%"
+          ],
+          "운명[마르쿠탄]": [
+            "정신력 증가 +8.4%",
+            "철벽 +8.4%"
+          ],
+          "공간[이스라펠]": [
+            "이동 속도 +8.4%",
+            "막기 증가 +8.4%"
+          ]
         },
         "gear": [
           {
@@ -24538,6 +25084,15 @@
         "title_total": 490,
         "pet": "달님",
         "wing": "공허의 탈리스라 날개",
+        "pet_info": {
+          "level": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Pajama_01.png"
+        },
+        "wing_info": {
+          "enchantLevel": 0,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+        },
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
@@ -25832,6 +26387,10 @@
         },
         {
           "at": "2026-12-30 04:15:21",
+          "power": 685434
+        },
+        {
+          "at": "2026-12-30 05:06:37",
           "power": 685434
         }
       ],
@@ -28141,7 +28700,7 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2026-12-30 04:17:29",
+      "updated_after": "2026-12-30 05:08:45",
       "previous_power": 392767,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -29165,7 +29724,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-30 04:17:29",
+        "observed_at": "2026-12-30 05:08:45",
         "name": "안다르",
         "role": "권성",
         "power": 392767,
@@ -29191,6 +29750,100 @@
           "운명[마르쿠탄]": 45,
           "공간[이스라펠]": 86,
           "아이템레벨": 4322
+        },
+        "item_icons": {
+          "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GT_0131_T05.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
+          "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Pants.png",
+          "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Helmet.png",
+          "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Shoulder.png",
+          "7": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Gloves.png",
+          "8": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Boots.png",
+          "19": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0161_T03_Cape.png",
+          "17": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
+          "10": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0104.png",
+          "12": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0104.png",
+          "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0104.png",
+          "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0104.png",
+          "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0104.png",
+          "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
+          "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "24": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "22": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
+          "9": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png",
+          "41": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
+          "42": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
+          "43": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+          "44": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+          "45": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
+          "46": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png"
+        },
+        "stat_effects": {
+          "위력": [
+            "공격력 증가 +22.5%"
+          ],
+          "민첩": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ],
+          "지식": [
+            "상태이상 적중 +15.9%"
+          ],
+          "체력": [
+            "생명력 증가 +6.4%"
+          ],
+          "정확": [
+            "명중 증가 +8.8%",
+            "치명타 증가 +8.8%"
+          ],
+          "의지": [
+            "상태이상 저항 +14.4%"
+          ],
+          "정의[네자칸]": [
+            "방어력 증가 +5.4%",
+            "완벽 +5.4%"
+          ],
+          "자유[바이젤]": [
+            "명중 증가 +7.6%",
+            "회피 증가 +7.6%"
+          ],
+          "환상[카이시넬]": [
+            "재시전 시간 -5.9%",
+            "철벽 관통 +5.9%"
+          ],
+          "생명[유스티엘]": [
+            "생명력 증가 +8.9%",
+            "재생 +8.9%"
+          ],
+          "시간[시엘]": [
+            "전투 속도 +14.4%",
+            "강타 저항 +14.4%"
+          ],
+          "파괴[지켈]": [
+            "공격력 증가 +14.1%",
+            "완벽 저항 +14.1%"
+          ],
+          "죽음[트리니엘]": [
+            "치명타 증가 +10.6%",
+            "재생 관통 +10.6%"
+          ],
+          "지혜[루미엘]": [
+            "정신력 소모량 -13.4%",
+            "강타 +13.4%"
+          ],
+          "운명[마르쿠탄]": [
+            "정신력 증가 +4.5%",
+            "철벽 +4.5%"
+          ],
+          "공간[이스라펠]": [
+            "이동 속도 +8.6%",
+            "막기 증가 +8.6%"
+          ]
         },
         "gear": [
           {
@@ -29451,12 +30104,21 @@
         "title_total": 490,
         "pet": "달님",
         "wing": "어둠의 장막 날개",
+        "pet_info": {
+          "level": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Pajama_01.png"
+        },
+        "wing_info": {
+          "enchantLevel": 0,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png"
+        },
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2026-12-30 04:18:23"
+        "item_details_observed_at": "2026-12-30 05:09:39"
       },
       "nc_series": [
         {
@@ -30746,6 +31408,10 @@
         {
           "at": "2026-12-30 04:17:29",
           "power": 392767
+        },
+        {
+          "at": "2026-12-30 05:08:45",
+          "power": 392767
         }
       ],
       "legacy_tasks": [
@@ -30848,7 +31514,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2026-12-30 04:18:23",
+        "observed_at": "2026-12-30 05:09:39",
         "items": [
           {
             "slot": 1,
@@ -33371,7 +34037,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2026-12-30 04:15:12",
+      "updated_after": "2026-12-30 05:06:27",
       "previous_power": 867312,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -34753,7 +35419,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2026-12-30 04:15:12",
+        "observed_at": "2026-12-30 05:06:27",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 867312,
@@ -34779,6 +35445,106 @@
           "운명[마르쿠탄]": 80,
           "공간[이스라펠]": 98,
           "아이템레벨": 6268
+        },
+        "item_icons": {
+          "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_SW_0117_T05.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_011.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Torso.png",
+          "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Pants.png",
+          "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png",
+          "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Shoulder.png",
+          "7": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Gloves.png",
+          "8": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Boots.png",
+          "19": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png",
+          "17": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png",
+          "10": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0025.png",
+          "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0025.png",
+          "12": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0075.png",
+          "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0025.png",
+          "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0036.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png",
+          "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png",
+          "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
+          "25": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png",
+          "26": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png",
+          "24": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "22": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png",
+          "9": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png",
+          "41": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
+          "42": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
+          "43": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+          "44": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png",
+          "45": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png",
+          "46": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+          "47": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png",
+          "48": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png",
+          "49": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PveSet1.png",
+          "50": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PveSet1.png"
+        },
+        "stat_effects": {
+          "위력": [
+            "공격력 증가 +31.2%"
+          ],
+          "민첩": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ],
+          "지식": [
+            "상태이상 적중 +21.7%"
+          ],
+          "체력": [
+            "생명력 증가 +11.3%"
+          ],
+          "정확": [
+            "명중 증가 +31%",
+            "치명타 증가 +31%"
+          ],
+          "의지": [
+            "상태이상 저항 +16.8%"
+          ],
+          "정의[네자칸]": [
+            "방어력 증가 +3.5%",
+            "완벽 +3.5%"
+          ],
+          "자유[바이젤]": [
+            "명중 증가 +11.8%",
+            "회피 증가 +11.8%"
+          ],
+          "환상[카이시넬]": [
+            "재시전 시간 -11.3%",
+            "철벽 관통 +11.3%"
+          ],
+          "생명[유스티엘]": [
+            "생명력 증가 +9.3%",
+            "재생 +9.3%"
+          ],
+          "시간[시엘]": [
+            "전투 속도 +17%",
+            "강타 저항 +17%"
+          ],
+          "파괴[지켈]": [
+            "공격력 증가 +17.5%",
+            "완벽 저항 +17.5%"
+          ],
+          "죽음[트리니엘]": [
+            "치명타 증가 +14.8%",
+            "재생 관통 +14.8%"
+          ],
+          "지혜[루미엘]": [
+            "정신력 소모량 -19.7%",
+            "강타 +19.7%"
+          ],
+          "운명[마르쿠탄]": [
+            "정신력 증가 +8%",
+            "철벽 +8%"
+          ],
+          "공간[이스라펠]": [
+            "이동 속도 +9.8%",
+            "막기 증가 +9.8%"
+          ]
         },
         "gear": [
           {
@@ -35081,6 +35847,15 @@
         "title_total": 490,
         "pet": "날쌘 루기",
         "wing": "공허의 탈리스라 날개",
+        "pet_info": {
+          "level": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ShugoBeast_01.png"
+        },
+        "wing_info": {
+          "enchantLevel": 10,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+        },
         "missing": [
           "최종 공격력·피증·무피증·전속·강타",
           "스티그마 샤드",
@@ -36379,6 +37154,10 @@
         },
         {
           "at": "2026-12-30 04:15:12",
+          "power": 867312
+        },
+        {
+          "at": "2026-12-30 05:06:27",
           "power": 867312
         }
       ],
@@ -38392,7 +39171,7 @@
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2026-12-30 04:18:23",
+  "nc_last_cycle": "2026-12-30 05:09:39",
   "nc_count": 7,
   "nc_detail_count": 3,
   "target_power": 1000000,
