@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2027-01-02 17:58:42",
+      "updated_after": "2027-01-02 18:54:50",
       "previous_power": 909726,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1894,7 +1894,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 17:58:42",
+        "observed_at": "2027-01-02 18:54:50",
         "name": "미아",
         "role": "호법성",
         "power": 909726,
@@ -3929,6 +3929,10 @@
         },
         {
           "at": "2027-01-02 17:58:42",
+          "power": 909726
+        },
+        {
+          "at": "2027-01-02 18:54:50",
           "power": 909726
         }
       ],
@@ -8429,7 +8433,7 @@
     {
       "name": "아이시스",
       "role": "검성",
-      "power": 467919,
+      "power": 507382,
       "details": {
         "stats": {
           "공격력": 3567,
@@ -8789,8 +8793,8 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2027-01-02 17:59:50",
-      "previous_power": 493768,
+      "updated_after": "2027-01-02 18:55:00",
+      "previous_power": 467919,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -9283,121 +9287,246 @@
       },
       "tasks": [
         {
-          "id": "nc_stigma_검성",
-          "title": "스티그마 부족 레벨 확인",
-          "act": "파동의 갑주 21→25 · 흡혈의 검 20→23",
-          "rank": 12,
+          "id": "m1_cards_73ff211654",
+          "title": "보유 아르카나 +5 보완",
+          "act": "수호의 주사위 +0→+5 · 수호의 등불 +0→+5",
+          "rank": 2,
           "mode": "보유 재료 우선",
-          "desc": "가이드의 해당 직업 목표치. 현 장착·특화·샤드 및 실제 비용 확인. 2487",
-          "priority": "후보"
+          "desc": "기존 아르카나 세트와 주요 스킬 옵션을 보존. 재연성 및 구매는 별도 판단.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [],
+          "slot_notes": {},
+          "source": "https://m.inven.co.kr/board/aion2/6444/2484"
         },
         {
-          "id": "nc_passive",
-          "title": "직업 핵심 패시브 보완",
-          "act": "노련한 반격 31→36 · 살기 파열 25→33 · 충격 적중 15→27",
-          "rank": 13,
-          "mode": "보유 재료·교체 시",
-          "desc": "2484 클래스별 최종 목표. 500K 필수조건은 아니며 조율·아르카나 중 실제 부족한 원인을 우선 비교.",
-          "priority": "후보"
-        },
-        {
-          "id": "nc_active_검성",
-          "title": "주력 액티브 부족 레벨 확인",
-          "act": "절단의 맹타 16→20 · 파멸의 맹타 16→20 · 내려찍기 16→20",
-          "rank": 16,
-          "mode": "보유 재료 우선",
-          "desc": "가이드의 해당 직업 목표치. 현 장착·특화·샤드 및 실제 비용 확인. 2484",
-          "priority": "후보"
-        },
-        {
-          "id": "nc_bind_1_83.3",
-          "title": "무기 영각 점검",
-          "act": "나트하라의 양손검 · 영각 83.3% → 재료·비용 확인",
-          "rank": 18,
-          "mode": "비용 확인 후",
-          "desc": "영각율 부족 확인. 성공률·상승량·소모량 미확인.",
-          "priority": "후보"
-        },
-        {
-          "id": "nc_empty_special",
-          "title": "빈 특수 장비 슬롯 확인",
-          "act": "인장1 / 인장2",
-          "rank": 28,
+          "id": "m1_empty_9909a253c1",
+          "title": "빈 브로치·인장 채우기",
+          "act": "인장1 · 인장2 · 가성비 장착품 비교",
+          "rank": 3,
           "mode": "파밍·가격 비교",
-          "desc": "직접 제작/파밍과 거래소 가격 비교. 세공 선투자 금지.",
-          "priority": "후보"
+          "desc": "빈 슬롯을 먼저 채우되 무스펠 브로치 일괄 구매나 혈투 장비 재사용을 전제로 하지 않음.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [
+            25,
+            26
+          ],
+          "slot_notes": {
+            "25": "빈 특수 슬롯 · 우선 확보 검토",
+            "26": "빈 특수 슬롯 · 우선 확보 검토"
+          },
+          "source": null
         },
         {
-          "id": "nc_tune_5_노련한 반격-살기 파열-충격 적중",
-          "title": "흉갑 패시브 조율",
-          "act": "나트하라의 흉갑 · 노련한 반격 비교 후보",
-          "rank": 55,
-          "mode": "교체 시 비교",
-          "desc": "보존: — · 다른 후보: 노련한 반격 / 살기 파열 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
-          "priority": "후보"
+          "id": "m1_special_22_b33244dc18",
+          "title": "아뮬렛 영웅 +10 비교",
+          "act": "계시의 아뮬렛 · 영웅 +0 → 영웅 +10 검토",
+          "rank": 4,
+          "mode": "보유 재료·비용 확인",
+          "desc": "12/1 신규·복귀 가이드의 첫 성장 목표. 등급 전환 및 강화 재료·성공률 확인 후 단계별 진행. 1M 필수 조건 아님.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [
+            22
+          ],
+          "slot_notes": {
+            "22": "영웅 +10 비교 후보"
+          },
+          "source": "https://m.inven.co.kr/webzine/wznews.php?idx=324029"
         },
         {
-          "id": "nc_tune_6_노련한 반격-살기 파열-충격 적중",
-          "title": "각반 패시브 조율",
-          "act": "깨어난 알투라돈의 각반 · 노련한 반격 비교 후보",
-          "rank": 55,
-          "mode": "교체 시 비교",
-          "desc": "보존: — · 다른 후보: 노련한 반격 / 살기 파열 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
-          "priority": "후보"
+          "id": "m1_special_17_c4165d6d45",
+          "title": "허리띠 영웅 +10 비교",
+          "act": "고결의 허리띠 · 유일 +0 → 영웅 +10 검토",
+          "rank": 8,
+          "mode": "보유 재료·비용 확인",
+          "desc": "12/1 신규·복귀 가이드의 첫 성장 목표. 등급 전환 및 강화 재료·성공률 확인 후 단계별 진행. 1M 필수 조건 아님.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [
+            17
+          ],
+          "slot_notes": {
+            "17": "영웅 +10 비교 후보"
+          },
+          "source": "https://m.inven.co.kr/webzine/wznews.php?idx=324029"
         },
         {
-          "id": "nc_tune_3_노련한 반격-살기 파열-충격 적중",
-          "title": "투구 패시브 조율",
-          "act": "깨어난 알투라돈의 투구 · 노련한 반격 비교 후보",
-          "rank": 55,
-          "mode": "교체 시 비교",
-          "desc": "보존: — · 다른 후보: 노련한 반격 / 살기 파열 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
-          "priority": "후보"
+          "id": "m1_weapon_transition_488e01c069",
+          "title": "무기·가더 영웅 전환 비교",
+          "act": "무기 나트하라의 양손검 +15 / 3돌 · 가더 깨어난 알투라돈의 가더 +15 / 3돌",
+          "rank": 10,
+          "mode": "파밍·교체 견적",
+          "desc": "원정/성역 획득 후보와 현 장비의 강화·돌파·유효 옵션을 함께 비교. 유일 고돌 장비가 영웅 저강화보다 나을 수 있어 등급만으로 즉시 교체하지 않음. 가능한 계승 및 비용 별도 확인.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [
+            1,
+            2
+          ],
+          "slot_notes": {
+            "1": "현 장비 유지 vs 영웅 교체",
+            "2": "현 장비 유지 vs 영웅 교체"
+          },
+          "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=104668"
         },
         {
-          "id": "nc_tune_4_노련한 반격-살기 파열-충격 적중",
-          "title": "견갑 패시브 조율",
-          "act": "바실루스의 견갑 · 노련한 반격 비교 후보",
-          "rank": 55,
-          "mode": "교체 시 비교",
-          "desc": "보존: — · 다른 후보: 노련한 반격 / 살기 파열 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
-          "priority": "후보"
+          "id": "m1_inner_ce9dd1cb44",
+          "title": "내실·타이틀·데바니온 점검",
+          "act": "주신 스탯 1039 · 타이틀 342/490 · 보유 재료와 미완료 항목 확인",
+          "rank": 14,
+          "mode": "무료·보유 재료 우선",
+          "desc": "만신전·펫 이해도·데바니온은 NC에서 모든 세부 조건이 보이지 않음. 게임에서 실제 미완료 및 증가치를 확인하고 무료·보유 재료부터 진행.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [],
+          "slot_notes": {},
+          "source": null
         },
         {
-          "id": "nc_tune_7_노련한 반격-살기 파열-충격 적중",
-          "title": "장갑 패시브 조율",
-          "act": "나트하라의 장갑 · 노련한 반격 비교 후보",
-          "rank": 55,
-          "mode": "교체 시 비교",
-          "desc": "보존: — · 다른 후보: 노련한 반격 / 살기 파열 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
-          "priority": "후보"
+          "id": "m1_accessory_transition_bd97b1506d",
+          "title": "공격 장신구 영웅 전환 비교",
+          "act": "목걸이 흩어진 광휘의 목걸이 +12 / 0돌 · 귀걸이1 아티엘의 귀걸이 +12 / 0돌 · 귀걸이2 흩어진 광휘의 귀걸이 +12 / 0돌 · 반지1 흩어진 광휘의 반지 +12 / 0돌 · 반지2 흩어진 광휘의 반지 +12 / 0돌 · 팔찌1 심연의 팔찌 +12 / 0돌 · 팔찌2 심연의 팔찌 +12 / 0돌",
+          "rank": 15,
+          "mode": "파밍·교체 견적",
+          "desc": "원정/성역 획득 후보와 현 장비의 강화·돌파·유효 옵션을 함께 비교. 유일 고돌 장비가 영웅 저강화보다 나을 수 있어 등급만으로 즉시 교체하지 않음. 가능한 계승 및 비용 별도 확인.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "slot_notes": {
+            "10": "현 장비 유지 vs 영웅 교체",
+            "11": "현 장비 유지 vs 영웅 교체",
+            "12": "현 장비 유지 vs 영웅 교체",
+            "13": "현 장비 유지 vs 영웅 교체",
+            "14": "현 장비 유지 vs 영웅 교체",
+            "15": "현 장비 유지 vs 영웅 교체",
+            "16": "현 장비 유지 vs 영웅 교체"
+          },
+          "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=104668"
         },
         {
-          "id": "nc_tune_8_노련한 반격-살기 파열-충격 적중",
-          "title": "장화 패시브 조율",
-          "act": "나트하라의 장화 · 노련한 반격 비교 후보",
-          "rank": 55,
-          "mode": "교체 시 비교",
-          "desc": "보존: — · 다른 후보: 노련한 반격 / 살기 파열 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
-          "priority": "후보"
+          "id": "m1_armor_transition_17b6de7aad",
+          "title": "방어구 영웅 전환 비교",
+          "act": "투구 깨어난 알투라돈의 투구 +5 / 0돌 · 견갑 바실루스의 견갑 +5 / 0돌 · 흉갑 나트하라의 흉갑 +5 / 0돌 · 각반 깨어난 알투라돈의 각반 +5 / 0돌 · 장갑 나트하라의 장갑 +5 / 0돌 · 장화 나트하라의 장화 +5 / 0돌 · 망토 깨어난 알투라돈의 망토 +5 / 0돌",
+          "rank": 18,
+          "mode": "파밍·교체 견적",
+          "desc": "원정/성역 획득 후보와 현 장비의 강화·돌파·유효 옵션을 함께 비교. 유일 고돌 장비가 영웅 저강화보다 나을 수 있어 등급만으로 즉시 교체하지 않음. 가능한 계승 및 비용 별도 확인.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            19
+          ],
+          "slot_notes": {
+            "3": "현 장비 유지 vs 영웅 교체",
+            "4": "현 장비 유지 vs 영웅 교체",
+            "5": "현 장비 유지 vs 영웅 교체",
+            "6": "현 장비 유지 vs 영웅 교체",
+            "7": "현 장비 유지 vs 영웅 교체",
+            "8": "현 장비 유지 vs 영웅 교체",
+            "19": "현 장비 유지 vs 영웅 교체"
+          },
+          "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=104668"
         },
         {
-          "id": "nc_tune_19_노련한 반격-살기 파열-충격 적중",
-          "title": "망토 패시브 조율",
-          "act": "깨어난 알투라돈의 망토 · 노련한 반격 비교 후보",
-          "rank": 55,
-          "mode": "교체 시 비교",
-          "desc": "보존: — · 다른 후보: 노련한 반격 / 살기 파열 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
-          "priority": "후보"
+          "id": "m1_skill_passive_af460b85b3",
+          "title": "직업 핵심 패시브 목표 비교",
+          "act": "노련한 반격 35→36 · 살기 파열 29→33 · 충격 적중 19→27",
+          "rank": 19,
+          "mode": "보유 재료·유효 옵션 보호",
+          "desc": "직업별 확인된 기존 가이드 목표. 실제 장착·스킬 특화·샤드·아르카나·조율의 동일 효과 중복 없이 검토. 데미지·생존 목적에 따라 우선순위 조정.",
+          "priority": "비교",
+          "phase": "short",
+          "slots": [],
+          "slot_notes": {},
+          "source": "https://m.inven.co.kr/board/aion2/6444/2484"
         },
         {
-          "id": "nc_hold",
-          "title": "고비용 돌파·방어구 재조율 보류",
-          "act": "실측 효율 또는 보유 재료 확인 전 지출 보류",
-          "rank": 999,
-          "mode": "보류",
-          "desc": "전투력 상승/키나 미확인. 추천 순서는 보유재료·입장 조건·가이드 기반 후보 순서.",
-          "priority": "보류"
+          "id": "m1_bind_1_1802c70410",
+          "title": "무기 영각 보완 비교",
+          "act": "나트하라의 양손검 · 영각 83.3%",
+          "rank": 20,
+          "mode": "재료·비용 확인",
+          "desc": "영각 수치가 100% 미만인 현재 장비만 표시. 실제 성장량은 다음 관측으로 확인.",
+          "priority": "비교",
+          "phase": "mid",
+          "slots": [
+            1
+          ],
+          "slot_notes": {
+            "1": "영각 83.3% · 비교"
+          },
+          "source": "https://www.inven.co.kr/board/aion2/6444/2458"
+        },
+        {
+          "id": "m1_skill_active_67e611576e",
+          "title": "주력 액티브 목표 비교",
+          "act": "유린의 검 14→16 · 검기 난무 14→16",
+          "rank": 23,
+          "mode": "보유 재료·유효 옵션 보호",
+          "desc": "직업별 확인된 기존 가이드 목표. 실제 장착·스킬 특화·샤드·아르카나·조율의 동일 효과 중복 없이 검토. 데미지·생존 목적에 따라 우선순위 조정.",
+          "priority": "비교",
+          "phase": "long",
+          "slots": [],
+          "slot_notes": {},
+          "source": "https://m.inven.co.kr/board/aion2/6444/2484"
+        },
+        {
+          "id": "m1_skill_stigma_2c623ef4e9",
+          "title": "스티그마 목표 비교",
+          "act": "파동의 갑주 21→25 · 흡혈의 검 20→23",
+          "rank": 24,
+          "mode": "보유 재료·유효 옵션 보호",
+          "desc": "직업별 확인된 기존 가이드 목표. 실제 장착·스킬 특화·샤드·아르카나·조율의 동일 효과 중복 없이 검토. 데미지·생존 목적에 따라 우선순위 조정.",
+          "priority": "비교",
+          "phase": "long",
+          "slots": [],
+          "slot_notes": {},
+          "source": "https://m.inven.co.kr/board/aion2/6444/2487"
+        },
+        {
+          "id": "m1_pendant_476f9a0a86",
+          "title": "펜던트 성장 비교",
+          "act": "드라코닉 펜던트 +5 · 다음 강화 및 등급 전환 조건 확인",
+          "rank": 27,
+          "mode": "보유 재료·비용 확인",
+          "desc": "펜던트 성장 및 등급 전환은 장기 후보. 정확한 단계별 비용·성공률 및 전투력 적용 확인.",
+          "priority": "비교",
+          "phase": "mid",
+          "slots": [
+            9
+          ],
+          "slot_notes": {
+            "9": "펜던트 성장·비용 검토"
+          },
+          "source": "https://m.inven.co.kr/webzine/wznews.php?idx=323129"
+        },
+        {
+          "id": "m1_profile_c80aa350e3",
+          "title": "날개·펫·만신전 성장 확인",
+          "act": "날개 아크 데바의 태동하는 날개 · 펫 달님",
+          "rank": 40,
+          "mode": "수동 확인",
+          "desc": "장착 이름만 확인된 항목. 보유 효과와 성장 수치 및 비용을 게임 내에서 확인. 임의의 전투력 증가량을 합산하지 않음.",
+          "priority": "비교",
+          "phase": "long",
+          "slots": [],
+          "slot_notes": {},
+          "source": null
         }
       ],
       "growth_events": [],
@@ -9768,12 +9897,12 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 17:59:50",
+        "observed_at": "2027-01-02 18:55:00",
         "name": "아이시스",
         "role": "검성",
-        "power": 467919,
+        "power": 507382,
         "stats": {
-          "아이템 레벨": 4209,
+          "아이템 레벨": 5046,
           "주신 스탯": 1039
         },
         "stat_components": {
@@ -9793,7 +9922,7 @@
           "지혜[루미엘]": 96,
           "운명[마르쿠탄]": 113,
           "공간[이스라펠]": 84,
-          "아이템레벨": 4209
+          "아이템레벨": 5046
         },
         "item_icons": {
           "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GS_0115_T05.png",
@@ -10129,28 +10258,28 @@
           }
         ],
         "skills": {
-          "예리한 일격": 12,
-          "절단의 맹타": 16,
-          "도약 찍기": 11,
-          "유린의 검": 10,
-          "내려찍기": 16,
-          "검기 난무": 10,
-          "발목 베기": 11,
-          "분쇄 파동": 12,
-          "돌진 일격": 12,
-          "공중 결박": 10,
-          "파멸의 맹타": 16,
-          "충격 해제": 4,
-          "생존 자세": 12,
-          "보호의 갑옷": 1,
-          "피의 흡수": 12,
-          "약점 파악": 11,
-          "공격 준비": 15,
-          "충격 적중": 15,
-          "파괴 충동": 1,
-          "노련한 반격": 31,
-          "생존 의지": 11,
-          "살기 파열": 25,
+          "예리한 일격": 16,
+          "절단의 맹타": 20,
+          "도약 찍기": 15,
+          "유린의 검": 14,
+          "내려찍기": 20,
+          "검기 난무": 14,
+          "발목 베기": 15,
+          "분쇄 파동": 16,
+          "돌진 일격": 16,
+          "공중 결박": 14,
+          "파멸의 맹타": 20,
+          "충격 해제": 8,
+          "생존 자세": 16,
+          "보호의 갑옷": 5,
+          "피의 흡수": 16,
+          "약점 파악": 15,
+          "공격 준비": 19,
+          "충격 적중": 19,
+          "파괴 충동": 5,
+          "노련한 반격": 35,
+          "생존 의지": 15,
+          "살기 파열": 29,
           "분노의 파동": 0,
           "돌격 자세": 25,
           "지켈의 축복": 25,
@@ -10166,11 +10295,11 @@
           "분쇄 돌진": 0
         },
         "deva": {
-          "네자칸": 0,
-          "지켈": 0,
-          "바이젤": 0,
-          "트리니엘": 0,
-          "루미엘": 0,
+          "네자칸": 124,
+          "지켈": 122,
+          "바이젤": 121,
+          "트리니엘": 115,
+          "루미엘": 111,
           "아리엘": 152,
           "아스펠": 42,
           "마르쿠탄": 152,
@@ -11788,6 +11917,10 @@
         {
           "at": "2027-01-02 17:59:50",
           "power": 467919
+        },
+        {
+          "at": "2027-01-02 18:55:00",
+          "power": 507382
         }
       ],
       "legacy_tasks": [
@@ -14117,7 +14250,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2027-01-02 18:00:49",
+      "updated_after": "2027-01-02 18:55:06",
       "previous_power": 493756,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -15112,7 +15245,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 18:00:49",
+        "observed_at": "2027-01-02 18:55:06",
         "name": "고려은단",
         "role": "치유성",
         "power": 493756,
@@ -15538,7 +15671,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2027-01-02 18:01:43"
+        "item_details_observed_at": "2027-01-02 18:56:03"
       },
       "nc_series": [
         {
@@ -17132,6 +17265,10 @@
         {
           "at": "2027-01-02 18:00:49",
           "power": 493756
+        },
+        {
+          "at": "2027-01-02 18:55:06",
+          "power": 493756
         }
       ],
       "legacy_tasks": [
@@ -17250,7 +17387,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2027-01-02 18:01:43",
+        "observed_at": "2027-01-02 18:56:03",
         "items": [
           {
             "slot": 1,
@@ -19179,7 +19316,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2027-01-02 18:01:48",
+      "updated_after": "2027-01-02 18:56:08",
       "previous_power": 506245,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -20247,7 +20384,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 18:01:48",
+        "observed_at": "2027-01-02 18:56:08",
         "name": "히메지마",
         "role": "수호성",
         "power": 506245,
@@ -22266,6 +22403,10 @@
         },
         {
           "at": "2027-01-02 18:01:48",
+          "power": 506245
+        },
+        {
+          "at": "2027-01-02 18:56:08",
           "power": 506245
         }
       ],
@@ -24692,7 +24833,7 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2027-01-02 17:59:46",
+      "updated_after": "2027-01-02 18:54:55",
       "previous_power": 685683,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -25951,7 +26092,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 17:59:46",
+        "observed_at": "2027-01-02 18:54:55",
         "name": "올리브영",
         "role": "정령성",
         "power": 685683,
@@ -27987,6 +28128,10 @@
         {
           "at": "2027-01-02 17:59:46",
           "power": 685683
+        },
+        {
+          "at": "2027-01-02 18:54:55",
+          "power": 685683
         }
       ],
       "legacy_tasks": [
@@ -29970,7 +30115,7 @@
     {
       "name": "안다르",
       "role": "권성",
-      "power": 392785,
+      "power": 402779,
       "details": {
         "stats": {
           "공격력": 1685,
@@ -30324,7 +30469,7 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2027-01-02 18:01:53",
+      "updated_after": "2027-01-02 18:56:13",
       "previous_power": 392785,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -30815,6 +30960,15 @@
       },
       "tasks": [
         {
+          "id": "nc_new_cards",
+          "title": "추가 아르카나 파밍",
+          "act": "현재 6개 → 빈 슬롯 확보",
+          "rank": 1,
+          "mode": "파밍 우선",
+          "desc": "400K 통과 후 게임 내 실제 입장 가능 여부 확인.",
+          "priority": "후보"
+        },
+        {
           "id": "nc_cards_44-1_45-4",
           "title": "기초 아르카나 강화",
           "act": "징벌의 종 +1→+5 · 징벌의 거울 +4→+5",
@@ -30907,7 +31061,7 @@
         {
           "id": "nc_tune_5_위세-폭주 증폭-충격 적중",
           "title": "흉갑 패시브 조율",
-          "act": "바크론의 흉갑 · 위세 비교 후보",
+          "act": "두르바티의 흉갑 · 위세 비교 후보",
           "rank": 55,
           "mode": "교체 시 비교",
           "desc": "보존: — · 다른 후보: 위세 / 폭주 증폭 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
@@ -30966,15 +31120,6 @@
           "mode": "교체 시 비교",
           "desc": "보존: — · 다른 후보: 위세 / 폭주 증폭 / 충격 적중 · 등급·제작/던전별 가능 옵션과 비용 확인 전 재조율 금지.",
           "priority": "후보"
-        },
-        {
-          "id": "gate",
-          "title": "400K 이후 추가 아르카나",
-          "act": "400K까지 7,215 · 입장 조건 확인",
-          "rank": 999,
-          "mode": "잠김",
-          "desc": "400K 목표를 먼저 달성.",
-          "priority": "잠김"
         },
         {
           "id": "nc_hold",
@@ -31348,13 +31493,13 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 18:01:53",
+        "observed_at": "2027-01-02 18:56:13",
         "name": "안다르",
         "role": "권성",
-        "power": 392785,
+        "power": 402779,
         "stats": {
-          "아이템 레벨": 4322,
-          "주신 스탯": 934
+          "아이템 레벨": 4382,
+          "주신 스탯": 1029
         },
         "stat_components": {
           "위력": 225,
@@ -31362,23 +31507,23 @@
           "지식": 160,
           "체력": 64,
           "정확": 88,
-          "의지": 144,
-          "정의[네자칸]": 54,
+          "의지": 110,
+          "정의[네자칸]": 73,
           "자유[바이젤]": 76,
-          "환상[카이시넬]": 59,
+          "환상[카이시넬]": 78,
           "생명[유스티엘]": 89,
-          "시간[시엘]": 144,
-          "파괴[지켈]": 141,
+          "시간[시엘]": 163,
+          "파괴[지켈]": 160,
           "죽음[트리니엘]": 106,
-          "지혜[루미엘]": 134,
+          "지혜[루미엘]": 153,
           "운명[마르쿠탄]": 45,
           "공간[이스라펠]": 86,
-          "아이템레벨": 4322
+          "아이템레벨": 4382
         },
         "item_icons": {
           "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GT_0131_T05.png",
           "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
-          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Torso.png",
+          "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Torso.png",
           "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Pants.png",
           "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Helmet.png",
           "4": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Shoulder.png",
@@ -31391,8 +31536,8 @@
           "11": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0104.png",
           "13": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0104.png",
           "14": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0104.png",
+          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
           "15": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
-          "16": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
           "20": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
           "18": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png",
           "23": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
@@ -31426,39 +31571,39 @@
             "치명타 증가 +8.8%"
           ],
           "의지": [
-            "상태이상 저항 +14.4%"
+            "상태이상 저항 +11%"
           ],
           "정의[네자칸]": [
-            "방어력 증가 +5.4%",
-            "완벽 +5.4%"
+            "방어력 증가 +7.3%",
+            "완벽 +7.3%"
           ],
           "자유[바이젤]": [
             "명중 증가 +7.6%",
             "회피 증가 +7.6%"
           ],
           "환상[카이시넬]": [
-            "재시전 시간 -5.9%",
-            "철벽 관통 +5.9%"
+            "재시전 시간 -7.8%",
+            "철벽 관통 +7.8%"
           ],
           "생명[유스티엘]": [
             "생명력 증가 +8.9%",
             "재생 +8.9%"
           ],
           "시간[시엘]": [
-            "전투 속도 +14.4%",
-            "강타 저항 +14.4%"
+            "전투 속도 +16.3%",
+            "강타 저항 +16.3%"
           ],
           "파괴[지켈]": [
-            "공격력 증가 +14.1%",
-            "완벽 저항 +14.1%"
+            "공격력 증가 +16%",
+            "완벽 저항 +16%"
           ],
           "죽음[트리니엘]": [
             "치명타 증가 +10.6%",
             "재생 관통 +10.6%"
           ],
           "지혜[루미엘]": [
-            "정신력 소모량 -13.4%",
-            "강타 +13.4%"
+            "정신력 소모량 -15.3%",
+            "강타 +15.3%"
           ],
           "운명[마르쿠탄]": [
             "정신력 증가 +4.5%",
@@ -31485,7 +31630,7 @@
             "grade": "Unique"
           },
           {
-            "name": "바크론의 흉갑",
+            "name": "두르바티의 흉갑",
             "level": 0,
             "breakthrough": 0,
             "slot": 5,
@@ -31577,17 +31722,17 @@
           },
           {
             "name": "루드라의 팔찌",
+            "level": 9,
+            "breakthrough": 0,
+            "slot": 16,
+            "grade": "Epic"
+          },
+          {
+            "name": "루드라의 팔찌",
             "level": 10,
             "breakthrough": 0,
             "slot": 15,
             "grade": "Epic"
-          },
-          {
-            "name": "각성의 팔찌",
-            "level": 0,
-            "breakthrough": 0,
-            "slot": 16,
-            "grade": "Unique"
           },
           {
             "name": "칼드릭스의 브로치",
@@ -31689,7 +31834,7 @@
           "폭렬권": 21,
           "승천타": 15,
           "충격 해제": 5,
-          "정신 전환": 17,
+          "정신 전환": 16,
           "전선 유지": 9,
           "정면 돌파": 16,
           "위세": 26,
@@ -31742,7 +31887,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2027-01-02 18:02:48"
+        "item_details_observed_at": "2027-01-02 18:57:10"
       },
       "nc_series": [
         {
@@ -33336,6 +33481,10 @@
         {
           "at": "2027-01-02 18:01:53",
           "power": 392785
+        },
+        {
+          "at": "2027-01-02 18:56:13",
+          "power": 402779
         }
       ],
       "legacy_tasks": [
@@ -33438,7 +33587,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2027-01-02 18:02:48",
+        "observed_at": "2027-01-02 18:57:10",
         "items": [
           {
             "slot": 1,
@@ -33623,28 +33772,34 @@
           {
             "slot": 5,
             "slot_name": "흉갑",
-            "name": "바크론의 흉갑",
+            "name": "두르바티의 흉갑",
             "level": 0,
             "breakthrough": 0,
             "grade": "Unique",
-            "soul_bind_rate": "61.7",
+            "soul_bind_rate": "35.1",
             "sub_stats": [
-              {
-                "id": "WIS",
-                "name": "의지",
-                "value": "34",
-                "added": false
-              },
               {
                 "id": "MPRegen",
                 "name": "정신력 자연 회복",
-                "value": "17",
+                "value": "21",
                 "added": false
               },
               {
-                "id": "WeaponAccuracy",
-                "name": "명중",
-                "value": "35",
+                "id": "Block",
+                "name": "막기",
+                "value": "29",
+                "added": false
+              },
+              {
+                "id": "CriticalDamageDefense",
+                "name": "치명타 방어력",
+                "value": "196",
+                "added": false
+              },
+              {
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "121",
                 "added": false
               }
             ],
@@ -33652,13 +33807,13 @@
               {
                 "id": "ArmorDefense",
                 "name": "방어력",
-                "value": "377",
+                "value": "456",
                 "extra": "0"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
-                "value": "216",
+                "value": "260",
                 "extra": "0"
               }
             ],
@@ -34314,6 +34469,63 @@
             "god_stones": null
           },
           {
+            "slot": 16,
+            "slot_name": "팔찌2",
+            "name": "루드라의 팔찌",
+            "level": 9,
+            "breakthrough": 0,
+            "grade": "Epic",
+            "soul_bind_rate": "100",
+            "sub_stats": [
+              {
+                "id": "Illusion",
+                "name": "환상[카이시넬]",
+                "value": "19",
+                "added": false
+              },
+              {
+                "id": "Destruction",
+                "name": "파괴[지켈]",
+                "value": "19",
+                "added": false
+              },
+              {
+                "id": "Justice",
+                "name": "정의[네자칸]",
+                "value": "19",
+                "added": false
+              },
+              {
+                "id": "Wisdom",
+                "name": "지혜[루미엘]",
+                "value": "19",
+                "added": false
+              },
+              {
+                "id": "Time",
+                "name": "시간[시엘]",
+                "value": "19",
+                "added": false
+              }
+            ],
+            "main_stats": [
+              {
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "74",
+                "extra": "45"
+              },
+              {
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "260",
+                "extra": "90"
+              }
+            ],
+            "magic_stones": null,
+            "god_stones": null
+          },
+          {
             "slot": 15,
             "slot_name": "팔찌1",
             "name": "루드라의 팔찌",
@@ -34404,61 +34616,6 @@
                 "slotPos": 4
               }
             ],
-            "god_stones": null
-          },
-          {
-            "slot": 16,
-            "slot_name": "팔찌2",
-            "name": "각성의 팔찌",
-            "level": 0,
-            "breakthrough": 0,
-            "grade": "Unique",
-            "soul_bind_rate": "100",
-            "sub_stats": [
-              {
-                "id": "ArmorEvasion",
-                "name": "회피",
-                "value": "12",
-                "added": false,
-                "minValue": "12"
-              },
-              {
-                "id": "Critical",
-                "name": "치명타",
-                "value": "9",
-                "added": false,
-                "minValue": "9"
-              },
-              {
-                "id": "MPMax",
-                "name": "정신력",
-                "value": "26",
-                "added": false,
-                "minValue": "26"
-              },
-              {
-                "id": "MPRegen",
-                "name": "정신력 자연 회복",
-                "value": "9",
-                "added": false,
-                "minValue": "9"
-              }
-            ],
-            "main_stats": [
-              {
-                "id": "WeaponFixingDamage",
-                "name": "공격력",
-                "value": "48",
-                "extra": "0"
-              },
-              {
-                "id": "ArmorDefense",
-                "name": "방어력",
-                "value": "168",
-                "extra": "0"
-              }
-            ],
-            "magic_stones": null,
             "god_stones": null
           },
           {
@@ -34740,6 +34897,49 @@
       "nc_gear_history": {
         "from": "2026-12-14 10:43:55",
         "events": [
+          {
+            "at": "2027-01-02 18:56:13",
+            "before": 392785,
+            "after": 402779,
+            "delta": 9994,
+            "changes": [
+              {
+                "slot": 5,
+                "before": {
+                  "name": "바크론의 흉갑",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "두르바티의 흉갑",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 5,
+                  "grade": "Unique"
+                }
+              },
+              {
+                "slot": 16,
+                "before": {
+                  "name": "각성의 팔찌",
+                  "level": 0,
+                  "breakthrough": 0,
+                  "slot": 16,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "루드라의 팔찌",
+                  "level": 9,
+                  "breakthrough": 0,
+                  "slot": 16,
+                  "grade": "Epic"
+                }
+              }
+            ],
+            "other_changes": 11
+          },
           {
             "at": "2026-12-29 15:44:01",
             "before": 386976,
@@ -35312,117 +35512,6 @@
               }
             ],
             "other_changes": 16
-          },
-          {
-            "at": "2026-12-16 19:30:41",
-            "before": 178577,
-            "after": 281564,
-            "delta": 102987,
-            "changes": [
-              {
-                "slot": 1,
-                "before": {
-                  "name": "천상의 계승자 권갑",
-                  "level": 10,
-                  "breakthrough": 0,
-                  "slot": 1,
-                  "grade": "Unique"
-                },
-                "after": {
-                  "name": "천상의 계승자 권갑",
-                  "level": 11,
-                  "breakthrough": 0,
-                  "slot": 1,
-                  "grade": "Unique"
-                }
-              },
-              {
-                "slot": 10,
-                "before": {
-                  "name": "천상의 계승자 목걸이",
-                  "level": 3,
-                  "breakthrough": 0,
-                  "slot": 10,
-                  "grade": "Unique"
-                },
-                "after": {
-                  "name": "천상의 계승자 목걸이",
-                  "level": 7,
-                  "breakthrough": 0,
-                  "slot": 10,
-                  "grade": "Unique"
-                }
-              },
-              {
-                "slot": 11,
-                "before": {
-                  "name": "천상의 계승자 귀걸이",
-                  "level": 3,
-                  "breakthrough": 0,
-                  "slot": 11,
-                  "grade": "Unique"
-                },
-                "after": {
-                  "name": "천상의 계승자 귀걸이",
-                  "level": 7,
-                  "breakthrough": 0,
-                  "slot": 11,
-                  "grade": "Unique"
-                }
-              },
-              {
-                "slot": 12,
-                "before": {
-                  "name": "천상의 계승자 귀걸이",
-                  "level": 3,
-                  "breakthrough": 0,
-                  "slot": 12,
-                  "grade": "Unique"
-                },
-                "after": {
-                  "name": "천상의 계승자 귀걸이",
-                  "level": 7,
-                  "breakthrough": 0,
-                  "slot": 12,
-                  "grade": "Unique"
-                }
-              },
-              {
-                "slot": 13,
-                "before": {
-                  "name": "천상의 계승자 반지",
-                  "level": 3,
-                  "breakthrough": 0,
-                  "slot": 13,
-                  "grade": "Unique"
-                },
-                "after": {
-                  "name": "천상의 계승자 반지",
-                  "level": 7,
-                  "breakthrough": 0,
-                  "slot": 13,
-                  "grade": "Unique"
-                }
-              },
-              {
-                "slot": 14,
-                "before": {
-                  "name": "천상의 계승자 반지",
-                  "level": 3,
-                  "breakthrough": 0,
-                  "slot": 14,
-                  "grade": "Unique"
-                },
-                "after": {
-                  "name": "천상의 계승자 반지",
-                  "level": 7,
-                  "breakthrough": 0,
-                  "slot": 14,
-                  "grade": "Unique"
-                }
-              }
-            ],
-            "other_changes": 10
           }
         ]
       }
@@ -35961,7 +36050,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2027-01-02 17:58:37",
+      "updated_after": "2027-01-02 18:54:45",
       "previous_power": 865236,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -37343,7 +37432,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 17:58:37",
+        "observed_at": "2027-01-02 18:54:45",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 865236,
@@ -39383,6 +39472,10 @@
         {
           "at": "2027-01-02 17:58:37",
           "power": 865236
+        },
+        {
+          "at": "2027-01-02 18:54:45",
+          "power": 865236
         }
       ],
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pci13_-MAmuG69MDNYdwNKVQ=",
@@ -41389,15 +41482,15 @@
   "last_cycle": "2026-12-14T10:16:47",
   "running": false,
   "next_run": null,
-  "message": "NC 원본 조회 7/7명 · 장비 상세 4명 확인",
+  "message": "NC 원본 조회 7/7명 · 장비 상세 2명 확인",
   "paused": false,
   "last_attempt_at": "2026-12-14T10:16:49",
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2027-01-02 18:02:48",
+  "nc_last_cycle": "2027-01-02 18:57:10",
   "nc_count": 7,
-  "nc_detail_count": 4,
+  "nc_detail_count": 2,
   "target_power": 1000000,
   "milestones": [
     400000,
