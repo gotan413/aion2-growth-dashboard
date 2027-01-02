@@ -3,7 +3,7 @@
     {
       "name": "미아",
       "role": "호법성",
-      "power": 909726,
+      "power": 928272,
       "details": {
         "stats": {
           "공격력": 7852,
@@ -533,7 +533,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2027-01-02 19:50:59",
+      "updated_after": "2027-01-02 20:48:27",
       "previous_power": 909726,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -1135,23 +1135,6 @@
           "source": "https://www.inven.co.kr/board/aion2/6444/2458"
         },
         {
-          "id": "m1_bind_2_ca5018a1f0",
-          "title": "가더 영각 보완 비교",
-          "act": "빛나는 응룡왕의 가더 · 영각 87.7%",
-          "rank": 20,
-          "mode": "재료·비용 확인",
-          "desc": "영각 수치가 100% 미만인 현재 장비만 표시. 실제 성장량은 다음 관측으로 확인.",
-          "priority": "비교",
-          "phase": "mid",
-          "slots": [
-            2
-          ],
-          "slot_notes": {
-            "2": "영각 87.7% · 비교"
-          },
-          "source": "https://www.inven.co.kr/board/aion2/6444/2458"
-        },
-        {
           "id": "m1_skill_active_9f9c573dc8",
           "title": "주력 액티브 목표 비교",
           "act": "타격쇄 15→16",
@@ -1165,9 +1148,9 @@
           "source": "https://m.inven.co.kr/board/aion2/6444/2484"
         },
         {
-          "id": "m1_pendant_99ba6a25d3",
+          "id": "m1_pendant_3705fb018a",
           "title": "펜던트 성장 비교",
-          "act": "드라코닉 펜던트 +11 · 다음 강화 및 등급 전환 조건 확인",
+          "act": "드라코닉 펜던트 +16 · 다음 강화 및 등급 전환 조건 확인",
           "rank": 27,
           "mode": "보유 재료·비용 확인",
           "desc": "펜던트 성장 및 등급 전환은 장기 후보. 정확한 단계별 비용·성공률 및 전투력 적용 확인.",
@@ -1195,9 +1178,9 @@
           "source": null
         },
         {
-          "id": "m1_highbreak_8e4c3cfb0a",
+          "id": "m1_highbreak_ec0bf5487b",
           "title": "무기·가더 6~7돌 후순위 비교",
-          "act": "무기 빛나는 창룡왕의 법봉 +20 / 5돌 · 가더 빛나는 응룡왕의 가더 +20 / 5돌 · 다음 1단계만 검토",
+          "act": "무기 빛나는 창룡왕의 법봉 +20 / 5돌 · 가더 빛나는 창룡왕의 가더 +20 / 5돌 · 다음 1단계만 검토",
           "rank": 80,
           "mode": "고비용 · 마지막 후보",
           "desc": "7돌파 확장 이후 추가 재료 수급이 필요. 하위 단계 강화·내실·교체 대비 키나 효율을 실측한 뒤 검토. 기본 경로에 합산하지 않음.",
@@ -1894,20 +1877,20 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcmjoJYZZt_SH9KqnegNCvOs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 19:50:59",
+        "observed_at": "2027-01-02 20:48:27",
         "name": "미아",
         "role": "호법성",
-        "power": 909726,
+        "power": 928272,
         "stats": {
-          "아이템 레벨": 6370,
+          "아이템 레벨": 6403,
           "주신 스탯": 1230
         },
         "stat_components": {
-          "위력": 312,
+          "위력": 320,
           "민첩": 113,
           "지식": 160,
           "체력": 113,
-          "정확": 310,
+          "정확": 318,
           "의지": 110,
           "정의[네자칸]": 55,
           "자유[바이젤]": 118,
@@ -1919,11 +1902,11 @@
           "지혜[루미엘]": 154,
           "운명[마르쿠탄]": 109,
           "공간[이스라펠]": 98,
-          "아이템레벨": 6370
+          "아이템레벨": 6403
         },
         "item_icons": {
           "1": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0117_T05.png",
-          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_011.png",
+          "2": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_0117_T05.png",
           "5": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Torso.png",
           "6": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Pants.png",
           "3": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png",
@@ -1960,7 +1943,7 @@
         },
         "stat_effects": {
           "위력": [
-            "공격력 증가 +31.2%"
+            "공격력 증가 +32%"
           ],
           "민첩": [
             "회피 증가 +11.3%",
@@ -1974,8 +1957,8 @@
             "생명력 증가 +11.3%"
           ],
           "정확": [
-            "명중 증가 +31%",
-            "치명타 증가 +31%"
+            "명중 증가 +31.8%",
+            "치명타 증가 +31.8%"
           ],
           "의지": [
             "상태이상 저항 +11%"
@@ -2030,7 +2013,7 @@
             "grade": "Epic"
           },
           {
-            "name": "빛나는 응룡왕의 가더",
+            "name": "빛나는 창룡왕의 가더",
             "level": 20,
             "breakthrough": 5,
             "slot": 2,
@@ -2192,7 +2175,7 @@
           },
           {
             "name": "드라코닉 펜던트",
-            "level": 11,
+            "level": 16,
             "breakthrough": 0,
             "slot": 9,
             "grade": "Unique"
@@ -2336,7 +2319,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2027-01-02 17:59:41"
+        "item_details_observed_at": "2027-01-02 20:49:27"
       },
       "nc_series": [
         {
@@ -3938,6 +3921,10 @@
         {
           "at": "2027-01-02 19:50:59",
           "power": 909726
+        },
+        {
+          "at": "2027-01-02 20:48:27",
+          "power": 928272
         }
       ],
       "legacy_tasks": [
@@ -3951,7 +3938,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2027-01-02 17:59:41",
+        "observed_at": "2027-01-02 20:49:27",
         "items": [
           {
             "slot": 1,
@@ -4087,54 +4074,60 @@
           {
             "slot": 2,
             "slot_name": "가더",
-            "name": "빛나는 응룡왕의 가더",
+            "name": "빛나는 창룡왕의 가더",
             "level": 20,
             "breakthrough": 5,
             "grade": "Epic",
-            "soul_bind_rate": "87.7",
+            "soul_bind_rate": "100",
             "sub_stats": [
               {
                 "id": "STR",
                 "name": "위력",
-                "value": "76",
+                "value": "84",
                 "added": false
               },
               {
                 "id": "CombatSpeed",
                 "name": "전투 속도",
-                "value": "11.9%",
+                "value": "13.3%",
                 "added": false
               },
               {
                 "id": "AGI",
                 "name": "정확",
-                "value": "76",
+                "value": "84",
                 "added": false
               },
               {
                 "id": "AmplifyAllDamage",
                 "name": "피해 증폭",
-                "value": "4.8%",
+                "value": "5.4%",
                 "added": false
               },
               {
                 "id": "AdditionalHitRate",
                 "name": "다단 히트 적중",
-                "value": "8.5%",
+                "value": "9.4%",
                 "added": false
               },
               {
                 "id": "AmplifyWeaponDamage",
                 "name": "무기 피해 증폭",
-                "value": "11.7%",
+                "value": "14.4%",
                 "added": false
+              },
+              {
+                "id": "FrontAttackDamage",
+                "name": "전방 공격력",
+                "value": "56",
+                "added": true
               }
             ],
             "main_stats": [
               {
                 "id": "WeaponFixingDamage",
                 "name": "공격력",
-                "value": "144",
+                "value": "169",
                 "extra": "350"
               },
               {
@@ -4158,42 +4151,49 @@
             ],
             "magic_stones": [
               {
-                "id": "HPMax",
-                "name": "생명력",
-                "value": "+50",
-                "grade": "Rare",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+5",
+                "grade": "Legend",
                 "slotPos": 0
               },
               {
-                "id": "Evasion",
-                "name": "추가 회피",
-                "value": "+7",
-                "grade": "Rare",
+                "id": "HPMax",
+                "name": "생명력",
+                "value": "+160",
+                "grade": "Unique",
                 "slotPos": 1
               },
               {
-                "id": "Block",
-                "name": "막기",
-                "value": "+15",
+                "id": "ArmorDefense",
+                "name": "방어력",
+                "value": "+50",
                 "grade": "Legend",
                 "slotPos": 2
               },
               {
-                "id": "AmplifyFrontBackAttack",
-                "name": "전후방 피해 증폭",
-                "value": "+10",
+                "id": "WeaponFixingDamage",
+                "name": "공격력",
+                "value": "+3",
                 "grade": "Rare",
                 "slotPos": 3
               },
               {
-                "id": "AmplifyFrontBackAttack",
-                "name": "전후방 피해 증폭",
+                "id": "AmplifyCriticalDamage",
+                "name": "치명타 피해 증폭",
                 "value": "+100",
                 "grade": "Unique",
                 "slotPos": 4
               }
             ],
-            "god_stones": null
+            "god_stones": [
+              {
+                "name": "신석: 트라우프니르의 용기",
+                "grade": "Legend",
+                "desc": "공격 시, 1% 확률로 단일 대상에게 불 속성 대미지 10000 부여\n효과 발동 쿨타임 : 1초\n동일한 신석을 여러 개 착용 시 한 개의 효과만 적용됩니다.",
+                "slotPos": 0
+              }
+            ]
           },
           {
             "slot": 5,
@@ -5887,7 +5887,7 @@
             "slot": 9,
             "slot_name": "펜던트",
             "name": "드라코닉 펜던트",
-            "level": 11,
+            "level": 16,
             "breakthrough": 0,
             "grade": "Unique",
             "soul_bind_rate": "100",
@@ -5897,37 +5897,43 @@
                 "id": "Critical",
                 "name": "치명타",
                 "value": "10",
-                "extra": "100"
+                "extra": "150"
               },
               {
                 "id": "CriticalResist",
                 "name": "치명타 저항",
                 "value": "10",
-                "extra": "100"
+                "extra": "150"
               },
               {
                 "id": "HPMax",
                 "name": "생명력",
                 "value": "300",
-                "extra": "110"
+                "extra": "160"
               },
               {
                 "id": "FixingDamage",
                 "name": "추가 공격력",
                 "value": "100",
-                "extra": "55"
+                "extra": "80"
               },
               {
                 "id": "Defense",
                 "name": "추가 방어력",
                 "value": "1000",
-                "extra": "550"
+                "extra": "800"
               },
               {
                 "id": "Perfect",
                 "name": "완벽",
                 "value": "0%",
-                "extra": "1.5%"
+                "extra": "4%"
+              },
+              {
+                "id": "Hardhit",
+                "name": "강타",
+                "value": "0%",
+                "extra": "2%"
               }
             ],
             "magic_stones": null,
@@ -5940,6 +5946,49 @@
       "nc_gear_history": {
         "from": "2026-12-14 10:43:18",
         "events": [
+          {
+            "at": "2027-01-02 20:48:27",
+            "before": 909726,
+            "after": 928272,
+            "delta": 18546,
+            "changes": [
+              {
+                "slot": 2,
+                "before": {
+                  "name": "빛나는 응룡왕의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                },
+                "after": {
+                  "name": "빛나는 창룡왕의 가더",
+                  "level": 20,
+                  "breakthrough": 5,
+                  "slot": 2,
+                  "grade": "Epic"
+                }
+              },
+              {
+                "slot": 9,
+                "before": {
+                  "name": "드라코닉 펜던트",
+                  "level": 11,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                },
+                "after": {
+                  "name": "드라코닉 펜던트",
+                  "level": 16,
+                  "breakthrough": 0,
+                  "slot": 9,
+                  "grade": "Unique"
+                }
+              }
+            ],
+            "other_changes": 7
+          },
           {
             "at": "2026-12-27 22:57:32",
             "before": 673165,
@@ -8387,49 +8436,6 @@
               }
             ],
             "other_changes": 7
-          },
-          {
-            "at": "2026-12-19 05:53:53",
-            "before": 855279,
-            "after": 859398,
-            "delta": 4119,
-            "changes": [
-              {
-                "slot": 23,
-                "before": {
-                  "name": "격돌의 룬",
-                  "level": 6,
-                  "breakthrough": 0,
-                  "slot": 23,
-                  "grade": "Special"
-                },
-                "after": {
-                  "name": "격돌의 룬",
-                  "level": 7,
-                  "breakthrough": 0,
-                  "slot": 23,
-                  "grade": "Special"
-                }
-              },
-              {
-                "slot": 24,
-                "before": {
-                  "name": "격돌의 룬",
-                  "level": 6,
-                  "breakthrough": 0,
-                  "slot": 24,
-                  "grade": "Special"
-                },
-                "after": {
-                  "name": "격돌의 룬",
-                  "level": 7,
-                  "breakthrough": 0,
-                  "slot": 24,
-                  "grade": "Special"
-                }
-              }
-            ],
-            "other_changes": 1
           }
         ]
       }
@@ -8797,7 +8803,7 @@
           "루미엘": 5
         }
       },
-      "updated_after": "2027-01-02 19:51:09",
+      "updated_after": "2027-01-02 20:49:37",
       "previous_power": 507382,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -9901,7 +9907,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcsuwfECXSGcbFpNgbXQ4uDs=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 19:51:09",
+        "observed_at": "2027-01-02 20:49:37",
         "name": "아이시스",
         "role": "검성",
         "power": 507382,
@@ -11928,6 +11934,10 @@
         },
         {
           "at": "2027-01-02 19:51:09",
+          "power": 507382
+        },
+        {
+          "at": "2027-01-02 20:49:37",
           "power": 507382
         }
       ],
@@ -14258,7 +14268,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2027-01-02 19:51:14",
+      "updated_after": "2027-01-02 20:49:42",
       "previous_power": 493756,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -15253,7 +15263,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcoUVUVUcnlW2rNrqPaDAQnc=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 19:51:14",
+        "observed_at": "2027-01-02 20:49:42",
         "name": "고려은단",
         "role": "치유성",
         "power": 493756,
@@ -15679,7 +15689,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2027-01-02 19:52:08"
+        "item_details_observed_at": "2027-01-02 20:50:37"
       },
       "nc_series": [
         {
@@ -17281,6 +17291,10 @@
         {
           "at": "2027-01-02 19:51:14",
           "power": 493756
+        },
+        {
+          "at": "2027-01-02 20:49:42",
+          "power": 493756
         }
       ],
       "legacy_tasks": [
@@ -17399,7 +17413,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2027-01-02 19:52:08",
+        "observed_at": "2027-01-02 20:50:37",
         "items": [
           {
             "slot": 1,
@@ -19328,7 +19342,7 @@
           "루미엘": 0
         }
       },
-      "updated_after": "2027-01-02 19:52:13",
+      "updated_after": "2027-01-02 20:50:42",
       "previous_power": 506245,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -20396,7 +20410,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_PcnkxSeAFF_9S8HVsIJnBFYY=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 19:52:13",
+        "observed_at": "2027-01-02 20:50:42",
         "name": "히메지마",
         "role": "수호성",
         "power": 506245,
@@ -22423,6 +22437,10 @@
         },
         {
           "at": "2027-01-02 19:52:13",
+          "power": 506245
+        },
+        {
+          "at": "2027-01-02 20:50:42",
           "power": 506245
         }
       ],
@@ -24849,8 +24867,8 @@
           "루미엘": 100
         }
       },
-      "updated_after": "2027-01-02 19:51:04",
-      "previous_power": 685683,
+      "updated_after": "2027-01-02 20:49:32",
+      "previous_power": 691085,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -26108,7 +26126,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pck6_Kfb8Y9AElo_WcqeXxHg=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 19:51:04",
+        "observed_at": "2027-01-02 20:49:32",
         "name": "올리브영",
         "role": "정령성",
         "power": 691085,
@@ -28151,6 +28169,10 @@
         },
         {
           "at": "2027-01-02 19:51:04",
+          "power": 691085
+        },
+        {
+          "at": "2027-01-02 20:49:32",
           "power": 691085
         }
       ],
@@ -30489,8 +30511,8 @@
           "루미엘": 40
         }
       },
-      "updated_after": "2027-01-02 19:52:18",
-      "previous_power": 402779,
+      "updated_after": "2027-01-02 20:50:47",
+      "previous_power": 407058,
       "last_attempt": "NC 조회 확인",
       "series": [
         {
@@ -31513,7 +31535,7 @@
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pcv-1-scH0opQJBtjb8aXGjI=",
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 19:52:18",
+        "observed_at": "2027-01-02 20:50:47",
         "name": "안다르",
         "role": "권성",
         "power": 407058,
@@ -31907,7 +31929,7 @@
           "스티그마 샤드",
           "일부 장비 옵션 미제공"
         ],
-        "item_details_observed_at": "2027-01-02 19:53:13"
+        "item_details_observed_at": "2027-01-02 20:51:41"
       },
       "nc_series": [
         {
@@ -33509,6 +33531,10 @@
         {
           "at": "2027-01-02 19:52:18",
           "power": 407058
+        },
+        {
+          "at": "2027-01-02 20:50:47",
+          "power": 407058
         }
       ],
       "legacy_tasks": [
@@ -33611,7 +33637,7 @@
       ],
       "nc_tasks_current": true,
       "nc_detail": {
-        "observed_at": "2027-01-02 19:53:13",
+        "observed_at": "2027-01-02 20:51:41",
         "items": [
           {
             "slot": 1,
@@ -36091,7 +36117,7 @@
           "루미엘": 108
         }
       },
-      "updated_after": "2027-01-02 19:50:54",
+      "updated_after": "2027-01-02 20:48:22",
       "previous_power": 865236,
       "last_attempt": "NC 조회 확인",
       "series": [
@@ -37473,7 +37499,7 @@
       },
       "nc_observation": {
         "source": "NC 공식 홈페이지 원본 조회",
-        "observed_at": "2027-01-02 19:50:54",
+        "observed_at": "2027-01-02 20:48:22",
         "name": "쿠아시지",
         "role": "수호성",
         "power": 865236,
@@ -39521,6 +39547,10 @@
         {
           "at": "2027-01-02 19:50:54",
           "power": 865236
+        },
+        {
+          "at": "2027-01-02 20:48:22",
+          "power": 865236
         }
       ],
       "nc_character_id": "MZVZomoYnH1ds8JF2K_Pci13_-MAmuG69MDNYdwNKVQ=",
@@ -41527,15 +41557,15 @@
   "last_cycle": "2026-12-14T10:16:47",
   "running": false,
   "next_run": null,
-  "message": "NC 원본 조회 7/7명 · 장비 상세 2명 확인",
+  "message": "NC 원본 조회 7/7명 · 장비 상세 3명 확인",
   "paused": false,
   "last_attempt_at": "2026-12-14T10:16:49",
   "last_success_at": "2026-12-12 09:42:27",
   "collector_enabled": true,
   "confirmed_count": 0,
-  "nc_last_cycle": "2027-01-02 19:53:13",
+  "nc_last_cycle": "2027-01-02 20:51:41",
   "nc_count": 7,
-  "nc_detail_count": 2,
+  "nc_detail_count": 3,
   "target_power": 1000000,
   "milestones": [
     400000,
